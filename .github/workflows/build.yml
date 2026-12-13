@@ -1,0 +1,30 @@
+name: Build HelpGen
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      - name: Verify Maven build and tests
+        run: mvn --batch-mode clean verify
+
+      - name: Verify Gradle build and tests
+        run: ./gradlew --no-daemon clean build
+
+      - name: Confirm Java 8 bytecode
+        shell: bash
+        run: |
+          javap -verbose -classpath target/HelpGen.jar ir.devwebs.helpgen.HelpGen | grep 'major version: 52'

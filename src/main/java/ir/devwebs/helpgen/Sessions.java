@@ -91,7 +91,9 @@ final class Sessions implements Listener {
             }
             Location npcLocation=NpcStyler.position(loc,p,r.cfg);
             if(r.npc!=null)r.npc.teleport(npcLocation);else if(!r.guideMode.equals("view"))spawn(p,r);
-            if(r.guideMode.equals("spect")&&r.npc!=null)p.setSpectatorTarget(r.npc);
+            if(r.guideMode.equals("spect")&&r.npc!=null){
+                try{setSpectatorTarget(p,r.npc);}catch(ReflectiveOperationException ignored){}
+            }
         }
     }
     void spawn(Player p,Run r){
@@ -104,14 +106,14 @@ final class Sessions implements Listener {
             if(kind==null||!LivingEntity.class.isAssignableFrom(kind))return;
             java.util.function.Consumer<LivingEntity> init=e->{
                 try{
-                    Entity.class.getMethod("setVisibleByDefault",boolean.class).invoke(e,false);
+                    try{Entity.class.getMethod("setVisibleByDefault",boolean.class).invoke(e,false);}
+                    catch(ReflectiveOperationException unavailable){/* Older compatible forks may lack private visibility. */}
                     NpcStyler.apply(e,r.cfg);
                 }catch(Exception ex){throw new IllegalStateException(ex);}
             };
             try{
                 java.lang.reflect.Method show=Player.class.getMethod("showEntity",org.bukkit.plugin.Plugin.class,Entity.class);
-                r.npc=(LivingEntity)World.class.getMethod("spawn",Location.class,Class.class,java.util.function.Consumer.class)
-                    .invoke(spawnLocation.getWorld(),spawnLocation,kind,init);
+                r.npc=spawnPrivately(spawnLocation,kind,init);
                 show.invoke(p,plugin,r.npc);
             }catch(NoSuchMethodException legacyServer){
                 // Spigot 1.8 has no per-player entity visibility API or Consumer spawn overload.
@@ -127,6 +129,19 @@ final class Sessions implements Listener {
                 }else spawned.remove();
             }
         }catch(ReflectiveOperationException ex){if(r.npc!=null){r.npc.remove();r.npc=null;}}
+    }
+    private LivingEntity spawnPrivately(Location location,Class<?> kind,java.util.function.Consumer<LivingEntity> initializer)
+            throws ReflectiveOperationException {
+        try{
+            java.lang.reflect.Method spawn=World.class.getMethod("spawn",Location.class,Class.class,java.util.function.Consumer.class);
+            return (LivingEntity)spawn.invoke(location.getWorld(),location,kind,initializer);
+        }catch(NoSuchMethodException paperApi){
+            Class<?> reasonType=Class.forName("org.bukkit.event.entity.CreatureSpawnEvent$SpawnReason");
+            @SuppressWarnings({"rawtypes","unchecked"})
+            Object custom=Enum.valueOf((Class<? extends Enum>)reasonType.asSubclass(Enum.class),"CUSTOM");
+            java.lang.reflect.Method spawn=World.class.getMethod("spawn",Location.class,Class.class,reasonType,boolean.class,java.util.function.Consumer.class);
+            return (LivingEntity)spawn.invoke(location.getWorld(),location,kind,custom,true,initializer);
+        }
     }
     void drive(Player p,Run r,Location l){
         r.driving=true;
@@ -210,7 +225,7 @@ final class Sessions implements Listener {
             if(++r.obstacle>=Data.ticks(r.cfg.getString("blocked-time","3s")))blocked(p,r);
             return;
         }
-        r.obstacle=0;r.marker=pos;if(r.npc!=null){r.npc.teleport(NpcStyler.position(pos,p,r.cfg));if(r.guideMode.equals("spect"))p.setSpectatorTarget(r.npc);}
+        r.obstacle=0;r.marker=pos;if(r.npc!=null){r.npc.teleport(NpcStyler.position(pos,p,r.cfg));if(r.guideMode.equals("spect"))try{setSpectatorTarget(p,r.npc);}catch(ReflectiveOperationException ignored){}}
         if(d<=step && ++r.point>points.size())advance(p,r);
     }
     void blocked(Player p,Run r){r.blocked=true;HelpGen.button(p,"Retry","/helpgen:help retry");HelpGen.button(p,"Skip","/helpgen:help skip");}
@@ -259,7 +274,7 @@ final class Sessions implements Listener {
         try{id=UUID.fromString(targetId);}catch(IllegalArgumentException ex){return true;}
         for(World world:Bukkit.getWorlds())for(Entity entity:world.getEntities()){
             if(!entity.getUniqueId().equals(id))continue;
-            try{Player.class.getMethod("setSpectatorTarget",Entity.class).invoke(player,entity);}
+            try{setSpectatorTarget(player,entity);}
             catch(ReflectiveOperationException ignored){}
             return true;
         }
@@ -268,6 +283,9 @@ final class Sessions implements Listener {
         // retain an unresolvable recovery record indefinitely.
         return true;
     }
+    private void setSpectatorTarget(Player player,Entity target) throws ReflectiveOperationException {
+        Player.class.getMethod("setSpectatorTarget",Entity.class).invoke(player,target);
+    }
     void stop(Player p,boolean completed){
         Run r=active.remove(p.getUniqueId());if(r==null)return;
         hide(r);if(r.npc!=null)r.npc.remove();
@@ -275,7 +293,7 @@ final class Sessions implements Listener {
             ViewMode.removeAnchor(p,r.cameraAnchor);
             restoreGuide(p);
         }else if(!r.tour&&"spect".equals(r.guideMode)){
-            try{p.setSpectatorTarget(null);}catch(NoSuchMethodError ignored){}
+            try{setSpectatorTarget(p,null);}catch(ReflectiveOperationException ignored){}
             restoreGuide(p);
         }
         if(r.tour){if(r.board!=null)p.setScoreboard(r.board);restore(p);}
@@ -290,6 +308,12 @@ final class Sessions implements Listener {
         Run r=active.get(e.getPlayer().getUniqueId());
         if(r==null||r.driving)return;
         if(r.tour){e.setTo(e.getFrom());return;}
+        if("view".equals(r.guideMode)&&!r.cfg.getBoolean("view.allow-look",true)){
+            Location from=e.getFrom(),to=e.getTo(),anchor=r.viewAnchorLocation;
+            if(anchor!=null)e.setTo(new Location(from.getWorld(),from.getX(),from.getY(),from.getZ(),anchor.getYaw(),anchor.getPitch()));
+            else e.setTo(from);
+            return;
+        }
         if("spect".equals(r.guideMode)&&r.cfg.getBoolean("spect.lock-position",true)){
             Location from=e.getFrom(),to=e.getTo();
             boolean allowLook=r.cfg.getBoolean("spect.allow-look",true);

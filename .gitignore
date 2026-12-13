@@ -2,3 +2,5 @@ target/
 build/
 .gradle/
 *.log
+__pycache__/
+*.py[cod]

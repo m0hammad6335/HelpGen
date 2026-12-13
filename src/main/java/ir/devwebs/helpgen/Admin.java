@@ -175,6 +175,7 @@ final class Admin {
                     require(Arrays.asList("front","behind","left","right","overhead","shoulder_left","shoulder_right","orbit","offset").contains(viewPreset),root+".view.preset");
                     String viewAnchor=c.getString(root+".view.anchor","stage").toLowerCase(Locale.ROOT);
                     require(Arrays.asList("player","stage","npc").contains(viewAnchor),root+".view.anchor");
+                    if(c.contains(root+".view.allow-look"))require(c.isBoolean(root+".view.allow-look"),root+".view.allow-look must be true or false");
                     String viewFacing=c.getString(root+".view.facing","player").toLowerCase(Locale.ROOT);
                     require(Arrays.asList("player","forward","fixed").contains(viewFacing),root+".view.facing");
                     double smoothing=c.getDouble(root+".view.smoothing",.35);

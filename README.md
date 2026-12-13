@@ -76,6 +76,8 @@ The shipped `mine` entries are examples. They need real locations from your serv
 
 Source is under `src/main/java/ir/devwebs/helpgen`. Plugin metadata and default configuration live under `src/main/resources`. See [Architecture](docs/ARCHITECTURE.md) for the module responsibilities, [Compatibility](docs/COMPATIBILITY.md) for API limits, and [the Persian user guide](docs/راهنمای-فارسی.md) for an installation walkthrough.
 
+CI runs both build systems and checks that the produced plugin uses Java 8 bytecode. To run a disposable Paper smoke test locally, use `python tools/smoke_paper.py --server <paper-install> --plugin target/HelpGen.jar --java <java-21>`. A Spigot smoke test is available with `python tools/smoke_spigot.py --server <spigot.jar> --eula <accepted-eula.txt> --plugin target/HelpGen.jar --java <java-8>`; it runs only against an accepted EULA file and keeps its temporary world outside the project.
+
 ## License
 
 See [LICENSE](LICENSE) when present. Until a license file is added, all rights remain with the copyright holder.
