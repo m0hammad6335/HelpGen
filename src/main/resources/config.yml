@@ -1,6 +1,9 @@
 default-tutorial: main
 default-guide: main
 empty-help: list
+spect:
+  lock-position: true
+  allow-look: true
 tutorials:
   main:
     order: []
@@ -20,6 +23,43 @@ guides:
     order: [entrance]
     type: WARDEN
     scale: 0.7
+    mode: npc
+    spect:
+      lock-position: true
+      allow-look: true
+    view:
+      preset: shoulder_right
+      distance: 1.6
+      height: -0.15
+      side: 0.0
+      shoulder-offset: 0.65
+      shoulder-forward: 0.8
+      smoothing: 0.35
+      facing: player
+      yaw: 0.0
+      pitch: 0.0
+      orbit:
+        radius: 1.8
+        degrees-per-second: 35.0
+        start-angle: 0.0
+    npc:
+      type: WARDEN
+      name: '&bMine Guide'
+      name-visible: true
+      scale: 0.7
+      pose: standing
+      ai: false
+      gravity: false
+      invulnerable: true
+      silent: true
+      collidable: false
+      glowing: false
+      position:
+        anchor: stage
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        facing: player
     stages:
       entrance:
         message: 'This is the mine entrance.'

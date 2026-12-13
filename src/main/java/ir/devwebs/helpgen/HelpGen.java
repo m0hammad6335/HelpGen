@@ -16,17 +16,19 @@ import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.plugin.java.JavaPlugin;
 import static ir.devwebs.helpgen.Data.*;
 import ir.devwebs.helpgen.ui.HelpGenMenu;
+import ir.devwebs.helpgen.ui.ConfigMenu;
 
 public final class HelpGen extends JavaPlugin implements Listener {
     Sessions sessions;
     YamlConfiguration state;
     Admin admin;
     HelpGenMenu dashboard;
+    ConfigMenu configMenu;
     final Map<UUID,String> prompts=new java.util.concurrent.ConcurrentHashMap<>();
     final Map<UUID,Inventory> menus=new HashMap<>();
     final Map<UUID,String> rewards=new HashMap<>();
     public void onEnable(){
-        saveDefaultConfig();admin=new Admin(this);sessions=new Sessions(this);dashboard=new HelpGenMenu(this);
+        saveDefaultConfig();admin=new Admin(this);sessions=new Sessions(this);dashboard=new HelpGenMenu(this);configMenu=new ConfigMenu(this);
         state=new YamlConfiguration();
         try{File f=new File(getDataFolder(),"players.yml");if(f.exists())state.load(f);admin.validate(getConfig());}
         catch(Exception ex){throw new IllegalStateException("Invalid HelpGen data",ex);}
@@ -55,9 +57,17 @@ public final class HelpGen extends JavaPlugin implements Listener {
     public boolean onCommand(CommandSender sender,Command c,String label,String[] a){
         try{
             if(c.getName().equalsIgnoreCase("helpgen")){
-                if(a.length==0||(a.length==1&&a[0].equalsIgnoreCase("config"))){
+                if(a.length==0){
                     require(sender instanceof Player,"Player only");
                     dashboard.openAdmin((Player)sender);return true;
+                }
+                if(a.length==1&&a[0].equalsIgnoreCase("config")){
+                    require(sender instanceof Player,"Player only");
+                    configMenu.show((Player)sender,"");return true;
+                }
+                if(a.length==3&&a[0].equalsIgnoreCase("config")&&a[1].equalsIgnoreCase("browse")){
+                    require(sender instanceof Player,"Player only");
+                    configMenu.show((Player)sender,a[2]);return true;
                 }
                 if(a.length==1&&a[0].equalsIgnoreCase("help")){
                     require(sender instanceof Player,"Player only");
@@ -117,6 +127,10 @@ public final class HelpGen extends JavaPlugin implements Listener {
     }
     void menu(Player p){
         dashboard.openAdmin(p);
+    }
+    void editorMenu(Player p,boolean tutorial,String id){
+        List<String> order=getConfig().getStringList((tutorial?"tutorials.":"guides.")+id+".order");
+        dashboard.openEditor(p,tutorial,id,order);
     }
     void rewardMenu(Player p,String id){
         Inventory inv=Bukkit.createInventory(null,27,"HelpGen rewards");

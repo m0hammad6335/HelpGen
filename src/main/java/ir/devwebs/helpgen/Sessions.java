@@ -21,6 +21,10 @@ final class Sessions implements Listener {
         Scoreboard board;
         Object bar;
         LivingEntity npc;
+        ArmorStand cameraAnchor;
+        Location viewOrigin;
+        Location viewAnchorLocation;
+        int viewTicks;
         Location marker;
         GameMode previousMode;
         String guideMode;
@@ -42,6 +46,14 @@ final class Sessions implements Listener {
         r.stage=stage==null?0:r.order.indexOf(stage);Data.require(r.stage>=0,"Unknown stage");
         Data.require(frame>=1 && frame<=Math.max(1,Data.keys(c,path(r)+".frames").size()),"Unknown frame");
         r.frame=frame;stop(p,false);
+        String savedKey=p.getUniqueId()+".guide-restore";
+        String configuredMode=tour?"":c.getString("mode","npc").toLowerCase(Locale.ROOT);
+        if(!tour&&(configuredMode.equals("spect")||configuredMode.equals("view"))){
+            // Persist the pre-guide state so a disconnect or plugin reload cannot strand a player in Spectator.
+            plugin.state.set(savedKey+".loc",Data.pack(p.getLocation()));
+            plugin.state.set(savedKey+".mode",p.getGameMode().name());
+            plugin.persist();
+        }
         if(tour){
             String k=p.getUniqueId()+".restore";
             plugin.state.set(k+".loc",Data.pack(p.getLocation()));plugin.state.set(k+".mode",p.getGameMode().name());plugin.persist();
@@ -67,51 +79,49 @@ final class Sessions implements Listener {
                 if(r.previousMode==null)r.previousMode=p.getGameMode();
                 if(r.previousMode!=GameMode.SPECTATOR)p.setGameMode(GameMode.SPECTATOR);
             }
-            if(r.npc!=null)r.npc.teleport(loc);else if(!r.guideMode.equals("view"))spawn(p,r);
+            if(r.guideMode.equals("view")){
+                if(r.viewOrigin==null)r.viewOrigin=p.getLocation().clone();
+                ConfigurationSection view=r.cfg.getConfigurationSection("view");
+                if(view==null)view=r.cfg;
+                r.viewAnchorLocation=ViewMode.update(p,r.viewOrigin,view,r.viewAnchorLocation,r.viewTicks/20.0);
+                if(r.cameraAnchor==null||!r.cameraAnchor.isValid())r.cameraAnchor=ViewMode.createAnchor(p,r.viewAnchorLocation);
+                else ViewMode.moveAnchor(p,r.cameraAnchor,r.viewAnchorLocation);
+            }
+            Location npcLocation=NpcStyler.position(loc,p,r.cfg);
+            if(r.npc!=null)r.npc.teleport(npcLocation);else if(!r.guideMode.equals("view"))spawn(p,r);
             if(r.guideMode.equals("spect")&&r.npc!=null)p.setSpectatorTarget(r.npc);
         }
     }
     void spawn(Player p,Run r){
         // Default visibility must be disabled before the entity enters the world.
+        Location spawnLocation=NpcStyler.position(r.marker,p,r.cfg);
         try{
             Class<?> kind;
-            try{kind=EntityType.valueOf(r.cfg.getString("type","WARDEN").toUpperCase(Locale.ROOT)).getEntityClass();}
+            try{kind=EntityType.valueOf(r.cfg.getString("npc.type",r.cfg.getString("type","WARDEN")).toUpperCase(Locale.ROOT)).getEntityClass();}
             catch(IllegalArgumentException e){kind=Villager.class;}
             if(kind==null||!LivingEntity.class.isAssignableFrom(kind))return;
             java.util.function.Consumer<LivingEntity> init=e->{
                 try{
                     Entity.class.getMethod("setVisibleByDefault",boolean.class).invoke(e,false);
-                    LivingEntity.class.getMethod("setAI",boolean.class).invoke(e,false);
-                    Entity.class.getMethod("setInvulnerable",boolean.class).invoke(e,true);
-                    Entity.class.getMethod("setGravity",boolean.class).invoke(e,false);
-                    Entity.class.getMethod("setPersistent",boolean.class).invoke(e,false);
-                    e.setCustomName(r.cfg.getString("name","Guide"));e.setCustomNameVisible(true);
-                    try{
-                        Class<?> at=Class.forName("org.bukkit.attribute.Attribute");
-                        Object scale;
-                        try{scale=at.getField("SCALE").get(null);}catch(NoSuchFieldException ex){scale=at.getField("GENERIC_SCALE").get(null);}
-                        Object value=LivingEntity.class.getMethod("getAttribute",at).invoke(e,scale);
-                        if(value!=null)Class.forName("org.bukkit.attribute.AttributeInstance").getMethod("setBaseValue",double.class).invoke(value,r.cfg.getDouble("scale",.7));
-                    }catch(ReflectiveOperationException ignored){}
+                    NpcStyler.apply(e,r.cfg);
                 }catch(Exception ex){throw new IllegalStateException(ex);}
             };
             try{
                 java.lang.reflect.Method show=Player.class.getMethod("showEntity",org.bukkit.plugin.Plugin.class,Entity.class);
                 r.npc=(LivingEntity)World.class.getMethod("spawn",Location.class,Class.class,java.util.function.Consumer.class)
-                    .invoke(r.marker.getWorld(),r.marker,kind,init);
+                    .invoke(spawnLocation.getWorld(),spawnLocation,kind,init);
                 show.invoke(p,plugin,r.npc);
             }catch(NoSuchMethodException legacyServer){
                 // Spigot 1.8 has no per-player entity visibility API or Consumer spawn overload.
                 // Keep the guide usable there with the older spawnEntity API.
                 EntityType type;
-                try{type=EntityType.valueOf(r.cfg.getString("type","VILLAGER").toUpperCase(Locale.ROOT));}
+                try{type=EntityType.valueOf(r.cfg.getString("npc.type",r.cfg.getString("type","VILLAGER")).toUpperCase(Locale.ROOT));}
                 catch(IllegalArgumentException ex){type=EntityType.VILLAGER;}
-                Entity spawned=r.marker.getWorld().spawnEntity(r.marker,type);
+                Entity spawned=spawnLocation.getWorld().spawnEntity(spawnLocation,type);
                 if(spawned instanceof LivingEntity){
                     r.npc=(LivingEntity)spawned;
-                    r.npc.setCustomName(r.cfg.getString("name","Guide"));r.npc.setCustomNameVisible(true);
-                    try{LivingEntity.class.getMethod("setAI",boolean.class).invoke(r.npc,false);}catch(ReflectiveOperationException ignored){}
-                    try{Entity.class.getMethod("setInvulnerable",boolean.class).invoke(r.npc,true);}catch(ReflectiveOperationException ignored){}
+                    NpcStyler.apply(r.npc,r.cfg);
+                    p.sendMessage(ChatColor.YELLOW+"This server displays guide NPCs to everyone.");
                 }else spawned.remove();
             }
         }catch(ReflectiveOperationException ex){if(r.npc!=null){r.npc.remove();r.npc=null;}}
@@ -158,15 +168,20 @@ final class Sessions implements Listener {
         r.frame=1;enter(p,r);
     }
     void guide(Player p,Run r){
-        if(r.npc==null && ++r.ticks%5==0 && p.getWorld()==r.marker.getWorld()){
-            Location visual=r.marker.clone();
-            if(r.guideMode.equals("view")){
-                double forward=r.cfg.getDouble("view.forward",1.4),side=r.cfg.getDouble("view.side",0),up=r.cfg.getDouble("view.up",0.2);
-                float yaw=p.getLocation().getYaw();double radians=Math.toRadians(yaw);
-                visual.add(-Math.sin(radians)*forward-Math.cos(radians)*side,up,Math.cos(radians)*forward-Math.sin(radians)*side);
+        if("view".equals(r.guideMode)){
+            ConfigurationSection view=r.cfg.getConfigurationSection("view");
+            if(view==null)view=r.cfg;
+            r.viewTicks++;
+            r.viewAnchorLocation=ViewMode.update(p,r.viewOrigin,view,r.viewAnchorLocation,r.viewTicks/20.0);
+            if(r.cameraAnchor==null||!r.cameraAnchor.isValid()){
+                r.cameraAnchor=ViewMode.createAnchor(p,r.viewAnchorLocation);
+            }else{
+                ViewMode.moveAnchor(p,r.cameraAnchor,r.viewAnchorLocation);
             }
-            p.playEffect(visual,Effect.MOBSPAWNER_FLAMES,0);
+            if(r.viewTicks%5==0)ViewMode.render(p,r.viewAnchorLocation);
         }
+        if("trail".equals(r.guideMode)&&++r.ticks%5==0&&p.getWorld()==r.marker.getWorld())
+            p.playEffect(r.marker,Effect.MOBSPAWNER_FLAMES,0);
         if(r.blocked || p.getWorld()!=r.marker.getWorld())return;
         double distance=p.getLocation().distance(r.marker);
         if(r.waiting){
@@ -193,7 +208,7 @@ final class Sessions implements Listener {
             if(++r.obstacle>=Data.ticks(r.cfg.getString("blocked-time","3s")))blocked(p,r);
             return;
         }
-        r.obstacle=0;r.marker=pos;if(r.npc!=null){r.npc.teleport(pos);if(r.guideMode.equals("spect"))p.setSpectatorTarget(r.npc);}
+        r.obstacle=0;r.marker=pos;if(r.npc!=null){r.npc.teleport(NpcStyler.position(pos,p,r.cfg));if(r.guideMode.equals("spect"))p.setSpectatorTarget(r.npc);}
         if(d<=step && ++r.point>points.size())advance(p,r);
     }
     void blocked(Player p,Run r){r.blocked=true;HelpGen.button(p,"Retry","/helpgen:help retry");HelpGen.button(p,"Skip","/helpgen:help skip");}
@@ -204,16 +219,31 @@ final class Sessions implements Listener {
     }
     void restore(Player p){
         String k=p.getUniqueId()+".restore";if(!plugin.state.contains(k))return;
-        Location l=Data.loc(plugin.state.getString(k+".loc"));
-        p.setGameMode(GameMode.valueOf(plugin.state.getString(k+".mode")));
-        if(p.teleport(l)){plugin.state.set(k,null);plugin.persist();}
+        restoreState(p,k);
+    }
+    private void restoreGuide(Player p){
+        String k=p.getUniqueId()+".guide-restore";if(!plugin.state.contains(k))return;
+        restoreState(p,k);
+    }
+    private void restoreState(Player p,String key){
+        String mode=plugin.state.getString(key+".mode");
+        String packed=plugin.state.getString(key+".loc");
+        try{
+            if(mode!=null)p.setGameMode(GameMode.valueOf(mode));
+            if(packed==null||p.teleport(Data.loc(packed))){plugin.state.set(key,null);plugin.persist();}
+        }catch(RuntimeException ex){
+            plugin.getLogger().warning("Could not restore player state for "+p.getUniqueId()+": "+ex.getMessage());
+        }
     }
     void stop(Player p,boolean completed){
         Run r=active.remove(p.getUniqueId());if(r==null)return;
         hide(r);if(r.npc!=null)r.npc.remove();
-        if(!r.tour&&r.previousMode!=null){
-            p.setSpectatorTarget(null);
-            if(p.getGameMode()!=r.previousMode)p.setGameMode(r.previousMode);
+        if(!r.tour&&"view".equals(r.guideMode)){
+            ViewMode.removeAnchor(p,r.cameraAnchor);
+            restoreGuide(p);
+        }else if(!r.tour&&"spect".equals(r.guideMode)){
+            try{p.setSpectatorTarget(null);}catch(NoSuchMethodError ignored){}
+            restoreGuide(p);
         }
         if(r.tour){if(r.board!=null)p.setScoreboard(r.board);restore(p);}
         if(r.preview){plugin.menu(p);return;}
@@ -223,9 +253,20 @@ final class Sessions implements Listener {
                 if(guide!=null)HelpGen.button(p,"Start guide: "+guide,"/helpgen:help "+Data.id(guide));}
         }
     }
-    @EventHandler public void move(PlayerMoveEvent e){Run r=active.get(e.getPlayer().getUniqueId());if(r!=null&&r.tour&&!r.driving)e.setTo(e.getFrom());}
-    @EventHandler public void teleport(PlayerTeleportEvent e){Run r=active.get(e.getPlayer().getUniqueId());if(r!=null&&r.tour&&!r.driving)e.setCancelled(true);}
+    @EventHandler public void move(PlayerMoveEvent e){
+        Run r=active.get(e.getPlayer().getUniqueId());
+        if(r==null||r.driving)return;
+        if(r.tour){e.setTo(e.getFrom());return;}
+        if("spect".equals(r.guideMode)&&r.cfg.getBoolean("spect.lock-position",true)){
+            Location from=e.getFrom(),to=e.getTo();
+            boolean allowLook=r.cfg.getBoolean("spect.allow-look",true);
+            e.setTo(allowLook
+                    ?new Location(from.getWorld(),from.getX(),from.getY(),from.getZ(),to.getYaw(),to.getPitch())
+                    :from);
+        }
+    }
+    @EventHandler public void teleport(PlayerTeleportEvent e){Run r=active.get(e.getPlayer().getUniqueId());if(r!=null&&!r.driving&&(r.tour||("spect".equals(r.guideMode)&&r.cfg.getBoolean("spect.lock-position",true))))e.setCancelled(true);}
     @EventHandler public void interact(PlayerInteractEntityEvent e){Run r=active.get(e.getPlayer().getUniqueId());if(r!=null&&r.tour)e.setCancelled(true);}
     @EventHandler public void quit(PlayerQuitEvent e){Run r=active.get(e.getPlayer().getUniqueId());if(r!=null)r.preview=false;stop(e.getPlayer(),false);}
-    @EventHandler public void join(PlayerJoinEvent e){restore(e.getPlayer());}
+    @EventHandler public void join(PlayerJoinEvent e){restore(e.getPlayer());restoreGuide(e.getPlayer());}
 }

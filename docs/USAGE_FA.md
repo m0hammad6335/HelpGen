@@ -21,6 +21,42 @@ HelpGen دو تجربه‌ی قابل تنظیم ارائه می‌دهد. آم�
 
 `/helpgen` یا `/helpgen config` پنل مدیریت با شیشه‌ی آبی آسمانی را باز می‌کند. پنل به ویرایشگر آموزش، ویرایشگر راهنما، مستندات بازیکن، تنظیمات، پاداش و بازگردانی آخرین تغییر دسترسی دارد.
 
+## حالت‌های راهنما
+
+حالت هر راهنما با `/helpgen helper npc <guide> mode <view|spect|npc|trail>` تعیین می‌شود. تنظیمات متنی از منوی `/helpgen config` نیز قابل مرور و ویرایش‌اند.
+
+| حالت | رفتار | تنظیمات اصلی |
+|---|---|---|
+| `view` | دوربین Spectator را با یک ArmorStand نامرئی به جایگاه نسبت به پلیر می‌برد. | `guides.<guide>.view.preset`، `distance`، `side`، `height`، `smoothing`، `facing` و `orbit.*` |
+| `spect` | دوربین Spectator به NPC خصوصی قابل نمایش روی سرورهای جدید متصل می‌شود. | `guides.<guide>.spect.lock-position` و تنظیمات ظاهر NPC |
+| `npc` | مدل NPC در محل مرحله یا اطراف پلیر حرکت می‌کند. | نوع، اسم، اندازه، حالت بدن، هوش، جاذبه، برخورد، درخشندگی و موقعیت |
+| `trail` | راهنمای نقطه‌ای با ذره‌ها روی مسیر ایستگاه‌ها حرکت می‌کند. | نقاط مسیر، سرعت، فاصله‌ی انتظار و پیام هر ایستگاه |
+
+نمونه تنظیم حالت و موقعیت:
+
+```text
+/helpgen helper npc mine mode view
+/helpgen helper npc mine mode spect
+/helpgen helper npc mine mode npc
+/helpgen helper npc mine mode trail
+/helpgen helper npc mine view forward 1.8
+/helpgen helper npc mine view side 0.6
+/helpgen helper npc mine view up -0.2
+/helpgen helper npc mine type list
+/helpgen helper npc mine type VILLAGER
+/helpgen helper npc mine name &bMine Guide
+/helpgen helper npc mine scale 0.7
+/helpgen helper npc mine position anchor front
+/helpgen helper npc mine position facing player
+/helpgen helper npc mine position forward 2.0
+/helpgen helper npc mine pose standing
+/helpgen helper npc mine option glowing true
+```
+
+در حالت `view` پلیر وارد Spectator می‌شود و دوربین با موقعیت نرم‌شده در جلو، عقب، چپ، راست، بالای سر، روی شانه یا مدار اطراف نقطه‌ی شروع قرار می‌گیرد. موقعیت، گیم‌مود و ArmorStand دوربین هنگام خروج یا پایان پاک‌سازی و بازیابی می‌شوند. در حالت `spect` نیز وضعیت قبلی پلیر پس از پایان، خروج یا ورود مجدد بازیابی می‌شود.
+
+روی Spigot 1.8.9 API پایه نمایش اختصاصی موجود برای هر پلیر ندارد؛ NPC حالت‌های `npc` و `spect` ممکن است برای همه قابل دیدن باشد. اندازه و برخی حالت‌های ظاهری فقط روی نسخه‌هایی اعمال می‌شوند که API مربوط را دارند.
+
 نمونه دستورها:
 
 ```text

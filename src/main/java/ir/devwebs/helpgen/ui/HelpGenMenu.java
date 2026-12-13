@@ -13,6 +13,7 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.inventory.InventoryClickEvent;
 import org.bukkit.event.inventory.InventoryDragEvent;
+import org.bukkit.event.player.AsyncPlayerChatEvent;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
@@ -23,6 +24,7 @@ public final class HelpGenMenu implements Listener {
     private static final String HELP_TITLE = ChatColor.AQUA + "HelpGen  »  Guide";
     private final org.bukkit.plugin.Plugin plugin;
     private final Map<UUID, Inventory> openMenus = new HashMap<UUID, Inventory>();
+    private final Map<UUID, String> pendingStageCommands = new java.util.concurrent.ConcurrentHashMap<UUID, String>();
 
     public HelpGenMenu(org.bukkit.plugin.Plugin plugin) {
         this.plugin = plugin;
@@ -52,7 +54,7 @@ public final class HelpGenMenu implements Listener {
         Inventory menu = Bukkit.createInventory(null, 54, HELP_TITLE);
         glassFrame(menu);
         put(menu, 10, Material.PAPER, "Tutorials", "Cinematic camera tours. Use /tutorial <name>.", "/tutorial");
-        put(menu, 12, Material.BOOK_AND_QUILL, "Guided help", "A personal guide walks you through a feature. Use /help <name>.", "/help");
+        put(menu, 12, Material.BOOK_AND_QUILL, "Guided help", "A personal guide walks you through a feature. Use /help <name>.", "/helpgen:help");
         put(menu, 14, Material.BARRIER, "Leave current guide", "Safely stop an active tutorial or guide.", "/tutorial leave");
         put(menu, 16, Material.CHEST, "Claim pending rewards", "Collect any saved tutorial reward remainder.", "/tutorial claim");
         int slot = 19;
@@ -63,7 +65,34 @@ public final class HelpGenMenu implements Listener {
         slot = 37;
         for (String id : guideIds) {
             if (slot >= 53) break;
-            put(menu, slot++, Material.LEASH, "Guide: " + id, "Click to start a personal guide.", "/help " + id);
+            put(menu, slot++, Material.LEASH, "Guide: " + id, "Click to start a personal guide.", "/helpgen:help " + id);
+        }
+        open(player, menu);
+    }
+
+    /** Opens the stage list for one tutorial or guide. Each entry opens its YAML settings. */
+    public void openEditor(Player player, boolean tutorial, String id, List<String> stages) {
+        if (!player.hasPermission("helpgen.admin")) {
+            player.sendMessage(ChatColor.RED + "You do not have permission to edit HelpGen.");
+            return;
+        }
+        String group = tutorial ? "scene" : "helper";
+        String section = tutorial ? "tutorials" : "guides";
+        String title = ChatColor.AQUA + (tutorial ? "Tutorial" : "Guide") + " » " + id;
+        Inventory menu = Bukkit.createInventory(null, 54, title);
+        glassFrame(menu);
+        put(menu, 10, Material.COMPASS, "Preview", "Run this experience from its first stage.",
+                "/helpgen " + group + " preview " + id);
+        put(menu, 12, Material.REDSTONE_COMPARATOR, "Settings", "Browse every setting for this " + section + ".",
+                "/helpgen config browse " + section + "." + id);
+        put(menu, 14, Material.PAPER, "Add stage", "Click, then type a new stage ID in chat.",
+                "@add:" + group + ":" + id + ":" + (stages.size() + 1));
+        put(menu, 22, Material.ARROW, "Back to HelpGen", "Return to the main dashboard.", "/helpgen");
+        int slot = 28;
+        for (String stage : stages) {
+            if (slot >= 44) break;
+            put(menu, slot++, Material.BOOK, stage, "Open settings for this stage.",
+                    "/helpgen config browse " + section + "." + id + ".stages." + stage);
         }
         open(player, menu);
     }
@@ -109,8 +138,37 @@ public final class HelpGenMenu implements Listener {
         String command = item == null ? null : commands.get(item);
         if (command != null) {
             player.closeInventory();
-            player.performCommand(command.substring(1));
+            if (command.startsWith("@add:")) {
+                String[] parts = command.split(":");
+                String createCommand = parts[1].equals("scene")
+                        ? "helpgen scene add " + parts[2] + " "
+                        : "helpgen helper add " + parts[2] + " ";
+                if (parts[1].equals("helper")) createCommand += "__STAGE__ " + parts[3];
+                else createCommand += "__STAGE__";
+                pendingStageCommands.put(player.getUniqueId(), createCommand);
+                player.sendMessage(ChatColor.AQUA + "Type the new stage ID in chat, or type cancel.");
+            } else {
+                player.performCommand(command.substring(1));
+            }
         }
+    }
+
+    @EventHandler
+    public void onChat(AsyncPlayerChatEvent event) {
+        final String template = pendingStageCommands.remove(event.getPlayer().getUniqueId());
+        if (template == null) return;
+        event.setCancelled(true);
+        final Player player = event.getPlayer();
+        final String stage = event.getMessage().trim();
+        Bukkit.getScheduler().runTask(plugin, new Runnable() {
+            @Override public void run() {
+                if (!stage.equalsIgnoreCase("cancel") && stage.matches("[A-Za-z0-9_-]{1,48}")) {
+                    player.performCommand(template.replace("__STAGE__", stage));
+                } else if (!stage.equalsIgnoreCase("cancel")) {
+                    player.sendMessage(ChatColor.RED + "Stage IDs may contain letters, numbers, _ and - only.");
+                }
+            }
+        });
     }
 
     @EventHandler

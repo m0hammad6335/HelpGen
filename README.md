@@ -4,14 +4,14 @@ HelpGen is a Bukkit-family plugin for guided tutorials and player-specific in-ga
 
 ## The four guide modes
 
-The requested modes are **view**, **spect**, and **npc**. HelpGen also includes **path**, a guided NPC mode that follows configurable waypoint routes between stops.
+The requested modes are **view**, **spect**, and **npc**. HelpGen also includes **trail**, a particle guide that follows configurable waypoint routes between stops.
 
 | Mode | Intended experience | Main controls |
 | --- | --- | --- |
 | `view` | Camera tour using the player's own viewpoint | Camera position, offset, facing, movement path, easing, timing, and per-stage text |
 | `spect` | Spectator camera tour | Camera frames, movement lock, stage order, on-screen text, skip and exit behavior |
 | `npc` | A configurable guide character positioned around the player or at fixed places | Entity appearance, scale, name, pose, distance, facing, visibility, and dialogue |
-| `path` | An NPC that walks a route and stops at guide stations | Waypoints, speed, wait distance, stop dialogue, continue rules, and blocked-path actions |
+| `trail` | A particle guide that follows a route and stops at guide stations | Waypoints, speed, wait distance, stop dialogue, continue rules, and blocked-path actions |
 
 The exact set of appearance and camera options depends on the server API and version. A configuration option should be described as supported only when the running server provides it. Settings are intended to be editable from the in-game GUI, `/helpgen` commands, and YAML files.
 
