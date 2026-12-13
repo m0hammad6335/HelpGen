@@ -1,0 +1,25 @@
+default-tutorial: main
+default-guide: main
+empty-help: list
+tutorials:
+  main:
+    order: []
+  mine:
+    guide: mine
+    order: [entrance]
+    stages:
+      entrance:
+        texts:
+          '1':
+            seconds: 3s
+            message: 'Welcome to the mine!'
+guides:
+  main:
+    order: []
+  mine:
+    order: [entrance]
+    type: WARDEN
+    scale: 0.7
+    stages:
+      entrance:
+        message: 'This is the mine entrance.'

@@ -1,0 +1,20 @@
+name: HelpGen
+version: 0.1.0
+main: ir.devwebs.helpgen.HelpGen
+authors: [m0hammad6335, m0hammad1]
+website: https://devwebs.ir
+softdepend: [Vault]
+commands:
+  tutorial:
+    permission: helpgen.tutorial
+  help:
+    permission: helpgen.help
+  helpgen:
+    description: Open HelpGen administration or player help
+permissions:
+  helpgen.admin:
+    default: op
+  helpgen.tutorial:
+    default: true
+  helpgen.help:
+    default: true

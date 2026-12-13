@@ -1,0 +1,128 @@
+package ir.devwebs.helpgen.ui;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.UUID;
+import java.util.HashMap;
+import java.util.Map;
+import org.bukkit.Bukkit;
+import org.bukkit.ChatColor;
+import org.bukkit.Material;
+import org.bukkit.entity.Player;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+import org.bukkit.event.inventory.InventoryClickEvent;
+import org.bukkit.event.inventory.InventoryDragEvent;
+import org.bukkit.inventory.Inventory;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.inventory.meta.ItemMeta;
+
+/** Sky-blue glass navigation menus for the HelpGen command surface. */
+public final class HelpGenMenu implements Listener {
+    private static final String ADMIN_TITLE = ChatColor.AQUA + "HelpGen  »  Control";
+    private static final String HELP_TITLE = ChatColor.AQUA + "HelpGen  »  Guide";
+    private final org.bukkit.plugin.Plugin plugin;
+    private final Map<UUID, Inventory> openMenus = new HashMap<UUID, Inventory>();
+
+    public HelpGenMenu(org.bukkit.plugin.Plugin plugin) {
+        this.plugin = plugin;
+        Bukkit.getPluginManager().registerEvents(this, plugin);
+    }
+
+    /** Opens the admin dashboard. Actions are dispatched through documented commands. */
+    public void openAdmin(Player player) {
+        if (!player.hasPermission("helpgen.admin")) {
+            player.sendMessage(ChatColor.RED + "You do not have permission to manage HelpGen.");
+            return;
+        }
+        Inventory menu = Bukkit.createInventory(null, 27, ADMIN_TITLE);
+        glassFrame(menu);
+        put(menu, 10, Material.BOOK, "Tutorial editor", "Manage scenes, camera frames and rewards.", "/helpgen scene editor main");
+        put(menu, 11, Material.NAME_TAG, "Guide editor", "Manage guide stages, NPC appearance and routes.", "/helpgen helper editor main");
+        put(menu, 12, Material.COMPASS, "Guides and tutorials", "Open the player-facing usage guide.", "/helpgen help");
+        put(menu, 14, Material.REDSTONE_COMPARATOR, "Configuration", "View or change a configuration path.", "/helpgen config");
+        put(menu, 15, Material.EMERALD, "Tutorial rewards", "Configure item and economy rewards.", "/helpgen scene reward main");
+        put(menu, 16, Material.CHEST, "Reload configuration", "Validate and reload config.yml.", "/helpgen config reload");
+        put(menu, 22, Material.ARROW, "Undo last change", "Revert your latest HelpGen edit.", "/helpgen undo");
+        open(player, menu);
+    }
+
+    /** Opens concise player instructions and provides clickable entry points. */
+    public void openHelp(Player player, List<String> tutorialIds, List<String> guideIds) {
+        Inventory menu = Bukkit.createInventory(null, 54, HELP_TITLE);
+        glassFrame(menu);
+        put(menu, 10, Material.PAPER, "Tutorials", "Cinematic camera tours. Use /tutorial <name>.", "/tutorial");
+        put(menu, 12, Material.BOOK_AND_QUILL, "Guided help", "A personal guide walks you through a feature. Use /help <name>.", "/help");
+        put(menu, 14, Material.BARRIER, "Leave current guide", "Safely stop an active tutorial or guide.", "/tutorial leave");
+        put(menu, 16, Material.CHEST, "Claim pending rewards", "Collect any saved tutorial reward remainder.", "/tutorial claim");
+        int slot = 19;
+        for (String id : tutorialIds) {
+            if (slot >= 35) break;
+            put(menu, slot++, Material.EYE_OF_ENDER, "Tour: " + id, "Click to start this cinematic tutorial.", "/tutorial " + id);
+        }
+        slot = 37;
+        for (String id : guideIds) {
+            if (slot >= 53) break;
+            put(menu, slot++, Material.LEASH, "Guide: " + id, "Click to start a personal guide.", "/help " + id);
+        }
+        open(player, menu);
+    }
+
+    private void open(Player player, Inventory menu) {
+        openMenus.put(player.getUniqueId(), menu);
+        player.openInventory(menu);
+    }
+
+    private void glassFrame(Inventory menu) {
+        ItemStack pane = new ItemStack(Material.STAINED_GLASS_PANE, 1, (short) 3);
+        ItemMeta meta = pane.getItemMeta();
+        meta.setDisplayName(ChatColor.AQUA + " ");
+        pane.setItemMeta(meta);
+        int size = menu.getSize();
+        for (int i = 0; i < size; i++) {
+            if (i < 9 || i >= size - 9 || i % 9 == 0 || i % 9 == 8) menu.setItem(i, pane);
+        }
+    }
+
+    private void put(Inventory menu, int slot, Material material, String title, String lore, String command) {
+        ItemStack item = new ItemStack(material);
+        ItemMeta meta = item.getItemMeta();
+        meta.setDisplayName(ChatColor.AQUA + title);
+        meta.setLore(Arrays.asList(ChatColor.GRAY + lore, ChatColor.DARK_AQUA + "Click to open"));
+        item.setItemMeta(meta);
+        menu.setItem(slot, item);
+        commands.put(item, command);
+    }
+
+    private final Map<ItemStack, String> commands = new java.util.IdentityHashMap<ItemStack, String>();
+
+    @EventHandler
+    public void onClick(InventoryClickEvent event) {
+        if (!(event.getWhoClicked() instanceof Player)) return;
+        Player player = (Player) event.getWhoClicked();
+        Inventory expected = openMenus.get(player.getUniqueId());
+        if (expected == null || !expected.equals(event.getView().getTopInventory())) return;
+        event.setCancelled(true);
+        int raw = event.getRawSlot();
+        if (raw < 0 || raw >= expected.getSize()) return;
+        ItemStack item = expected.getItem(raw);
+        String command = item == null ? null : commands.get(item);
+        if (command != null) {
+            player.closeInventory();
+            player.performCommand(command.substring(1));
+        }
+    }
+
+    @EventHandler
+    public void onDrag(InventoryDragEvent event) {
+        if (openMenus.get(event.getWhoClicked().getUniqueId()) == event.getView().getTopInventory()) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onClose(org.bukkit.event.inventory.InventoryCloseEvent event) {
+        Inventory menu = openMenus.get(event.getPlayer().getUniqueId());
+        if (menu == event.getView().getTopInventory()) openMenus.remove(event.getPlayer().getUniqueId());
+    }
+}

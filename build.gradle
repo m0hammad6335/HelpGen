@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+}
+
+group = 'ir.devwebs'
+version = '0.1.0'
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+    maven {
+        name = 'spigotSnapshots'
+        url = uri('https://hub.spigotmc.org/nexus/content/repositories/snapshots/')
+    }
+}
+
+dependencies {
+    // Bukkit provides its API at runtime. The chat API is also supplied by
+    // the server and is kept out of the distributable plugin jar.
+    compileOnly 'org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT'
+    compileOnly 'net.md-5:bungeecord-chat:1.20-R0.2'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 8
+}
+
+tasks.jar {
+    archiveBaseName = 'HelpGen'
+    manifest {
+        attributes(
+            'Implementation-Title': 'HelpGen',
+            'Implementation-Version': project.version
+        )
+    }
+}
