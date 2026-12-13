@@ -94,7 +94,7 @@ public final class HelpGen extends JavaPlugin implements Listener {
         String batch=root+".pending."+UUID.randomUUID();
         for(String slot:keys(cfg,"reward.items"))state.set(batch+".items."+slot,cfg.getItemStack("reward.items."+slot));
         state.set(batch+".money",cfg.getDouble("reward.money"));state.set(done,true);persist();
-        claim(p);p.sendMessage(cfg.getString("reward.text","").replace("/n","\n"));
+        claim(p);p.sendMessage(color(cfg.getString("reward.text","").replace("/n","\n")));
     }
     void claim(Player p){
         String pending=p.getUniqueId()+".pending";

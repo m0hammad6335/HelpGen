@@ -12,6 +12,9 @@ final class Data {
         require(s.matches("[a-zA-Z0-9_-]{1,48}"), "Use letters, numbers, _ or - for IDs.");
         return s;
     }
+    static String color(String text) {
+        return ChatColor.translateAlternateColorCodes('&', text == null ? "" : text);
+    }
     static int ticks(String s) {
         require(s.matches("[0-9]+(\\.[0-9]+)?s"), "Expected seconds, e.g. 0.5s");
         double n = Double.parseDouble(s.substring(0,s.length()-1))*20;
@@ -23,7 +26,7 @@ final class Data {
     }
     static Location loc(String s) {
         require(s != null,"Location is missing");
-        String[] a=s.split(" "); int k=a.length-5;
+        String[] a=s.trim().split("\\s+"); int k=a.length-5;
         require(k>=1,"Expected world x y z yaw pitch");
         World w=Bukkit.getWorld(String.join(" ",Arrays.copyOf(a,k)));
         require(w!=null,"World unavailable: "+s);

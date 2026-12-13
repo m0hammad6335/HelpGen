@@ -19,6 +19,15 @@ dependencies {
     // the server and is kept out of the distributable plugin jar.
     compileOnly 'org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT'
     compileOnly 'net.md-5:bungeecord-chat:1.20-R0.2'
+    testCompileOnly 'org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT'
+    testCompileOnly 'net.md-5:bungeecord-chat:1.20-R0.2'
+    testRuntimeOnly 'org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT'
+    testRuntimeOnly 'net.md-5:bungeecord-chat:1.20-R0.2'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.test {
+    useJUnit()
 }
 
 java {

@@ -50,13 +50,12 @@ final class Sessions implements Listener {
         String configuredMode=tour?"":c.getString("mode","npc").toLowerCase(Locale.ROOT);
         if(!tour&&(configuredMode.equals("spect")||configuredMode.equals("view"))){
             // Persist the pre-guide state so a disconnect or plugin reload cannot strand a player in Spectator.
-            plugin.state.set(savedKey+".loc",Data.pack(p.getLocation()));
-            plugin.state.set(savedKey+".mode",p.getGameMode().name());
+            savePlayerState(p,savedKey);
             plugin.persist();
         }
         if(tour){
             String k=p.getUniqueId()+".restore";
-            plugin.state.set(k+".loc",Data.pack(p.getLocation()));plugin.state.set(k+".mode",p.getGameMode().name());plugin.persist();
+            savePlayerState(p,k);plugin.persist();
             r.board=p.getScoreboard();
         }
         active.put(p.getUniqueId(),r);
@@ -157,9 +156,9 @@ final class Sessions implements Listener {
         try{
             Class<?> color=Class.forName("org.bukkit.boss.BarColor"),style=Class.forName("org.bukkit.boss.BarStyle"),flag=Class.forName("org.bukkit.boss.BarFlag");
             Object flags=java.lang.reflect.Array.newInstance(flag,0);
-            r.bar=Bukkit.class.getMethod("createBossBar",String.class,color,style,flags.getClass()).invoke(null,msg,color.getField("BLUE").get(null),style.getField("SOLID").get(null),flags);
+            r.bar=Bukkit.class.getMethod("createBossBar",String.class,color,style,flags.getClass()).invoke(null,Data.color(msg),color.getField("BLUE").get(null),style.getField("SOLID").get(null),flags);
             Class.forName("org.bukkit.boss.BossBar").getMethod("addPlayer",Player.class).invoke(r.bar,p);
-        }catch(ReflectiveOperationException e){p.sendMessage(msg);}
+        }catch(ReflectiveOperationException e){p.sendMessage(Data.color(msg));}
     }
     void hide(Run r){if(r.bar!=null)try{Class.forName("org.bukkit.boss.BossBar").getMethod("removeAll").invoke(r.bar);}catch(Exception ignored){}r.bar=null;}
     void advance(Player p,Run r){
@@ -187,7 +186,7 @@ final class Sessions implements Listener {
         if(r.waiting){
             if(r.elapsed<0){
                 if(distance>r.cfg.getDouble("start-distance",5))return;
-                p.sendMessage(r.cfg.getString(path(r)+".message",r.order.get(r.stage)));
+                p.sendMessage(Data.color(r.cfg.getString(path(r)+".message",r.order.get(r.stage))));
                 r.elapsed=0;
                 if(r.stage==r.order.size()-1){stop(p,true);return;}
                 if(!r.cfg.contains(path(r)+".wait"))HelpGen.button(p,"Continue","/helpgen:help next");
@@ -230,10 +229,38 @@ final class Sessions implements Listener {
         String packed=plugin.state.getString(key+".loc");
         try{
             if(mode!=null)p.setGameMode(GameMode.valueOf(mode));
-            if(packed==null||p.teleport(Data.loc(packed))){plugin.state.set(key,null);plugin.persist();}
+            if(packed==null||p.teleport(Data.loc(packed))){
+                if(restoreSpectatorTarget(p,key)){
+                    plugin.state.set(key,null);plugin.persist();
+                }
+            }
         }catch(RuntimeException ex){
             plugin.getLogger().warning("Could not restore player state for "+p.getUniqueId()+": "+ex.getMessage());
         }
+    }
+    private void savePlayerState(Player player,String key){
+        plugin.state.set(key+".loc",Data.pack(player.getLocation()));
+        plugin.state.set(key+".mode",player.getGameMode().name());
+        plugin.state.set(key+".spectator-target",null);
+        if(player.getGameMode()==GameMode.SPECTATOR){
+            try{
+                Object target=Player.class.getMethod("getSpectatorTarget").invoke(player);
+                if(target instanceof Entity)plugin.state.set(key+".spectator-target",((Entity)target).getUniqueId().toString());
+            }catch(ReflectiveOperationException ignored){}
+        }
+    }
+    private boolean restoreSpectatorTarget(Player player,String key){
+        String targetId=plugin.state.getString(key+".spectator-target");
+        if(targetId==null||player.getGameMode()!=GameMode.SPECTATOR)return true;
+        UUID id;
+        try{id=UUID.fromString(targetId);}catch(IllegalArgumentException ex){return true;}
+        for(World world:Bukkit.getWorlds())for(Entity entity:world.getEntities()){
+            if(!entity.getUniqueId().equals(id))continue;
+            try{Player.class.getMethod("setSpectatorTarget",Entity.class).invoke(player,entity);}
+            catch(ReflectiveOperationException ignored){}
+            return true;
+        }
+        return false;
     }
     void stop(Player p,boolean completed){
         Run r=active.remove(p.getUniqueId());if(r==null)return;
@@ -248,7 +275,7 @@ final class Sessions implements Listener {
         if(r.tour){if(r.board!=null)p.setScoreboard(r.board);restore(p);}
         if(r.preview){plugin.menu(p);return;}
         if(completed){
-            p.sendMessage(r.cfg.getString("finished","Completed!"));
+            p.sendMessage(Data.color(r.cfg.getString("finished","Completed!")));
             if(r.tour){plugin.reward(p,r.id,r.cfg);String guide=r.cfg.getString("guide");
                 if(guide!=null)HelpGen.button(p,"Start guide: "+guide,"/helpgen:help "+Data.id(guide));}
         }

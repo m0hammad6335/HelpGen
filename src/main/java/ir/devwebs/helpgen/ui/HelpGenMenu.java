@@ -170,7 +170,7 @@ public final class HelpGenMenu implements Listener {
         if (command != null) {
             player.closeInventory();
             if (command.startsWith("@create:")) {
-                pendingStageCommands.put(player.getUniqueId(), "helpgen " + command.substring("@create:".length()) + " __ID__");
+                pendingStageCommands.put(player.getUniqueId(), "helpgen " + command.substring("@create:".length()) + " create __ID__");
                 player.sendMessage(ChatColor.AQUA + "Type the new ID in chat, or type cancel.");
             } else if (command.startsWith("@add:")) {
                 String[] parts = command.split(":");

@@ -70,7 +70,8 @@ final class Admin {
                         String axis=a[4].toLowerCase(Locale.ROOT);
                         require(Arrays.asList("forward","side","up").contains(axis),"View axes: forward, side, up");
                         double value=Double.parseDouble(a[5]);require(Double.isFinite(value)&&Math.abs(value)<=32,"View offset must be between -32 and 32");
-                        c.set(root+".view."+axis,value);
+                        String setting=axis.equals("forward")?"distance":axis.equals("up")?"height":"side";
+                        c.set(root+".view."+setting,value);
                     }else if(a[3].equals("name")){
                         c.set(root+".npc.name",HelpGen.join(a,4));
                     }else if(a[3].equals("pose")){
@@ -162,9 +163,9 @@ final class Admin {
                     require(Arrays.asList("view","spect","npc","trail").contains(mode),root+".mode");
                     double scale=c.getDouble(root+".scale",.7);
                     require(Double.isFinite(scale)&&scale>0&&scale<=10,root+".scale");
-                    for(String axis:Arrays.asList("forward","side","up")){
-                        double offset=c.getDouble(root+".view."+axis,axis.equals("forward")?1.4:axis.equals("up")?.2:0);
-                        require(Double.isFinite(offset)&&Math.abs(offset)<=32,root+".view."+axis);
+                    for(String setting:Arrays.asList("distance","side","height")){
+                        double offset=c.getDouble(root+".view."+setting,setting.equals("distance")?1.6:0);
+                        require(Double.isFinite(offset)&&Math.abs(offset)<=32,root+".view."+setting);
                     }
                     String viewPreset=c.getString(root+".view.preset","front").toLowerCase(Locale.ROOT);
                     require(Arrays.asList("front","behind","left","right","overhead","shoulder_left","shoulder_right","orbit","offset").contains(viewPreset),root+".view.preset");
@@ -190,6 +191,18 @@ final class Admin {
                     require(Arrays.asList("standing","sitting","sleeping","swimming","flying","spinning","dying").contains(pose),root+".npc.pose");
                 }
                 List<String> order=c.getStringList(root+".order");require(new HashSet<>(order).size()==order.size(),root+".order duplicates");
+                if(group.equals("tutorials")){
+                    double rewardMoney=c.getDouble(root+".reward.money",0);
+                    require(Double.isFinite(rewardMoney)&&rewardMoney>=0,root+".reward.money");
+                    for(String slot:keys(c,root+".reward.items")){
+                        int number;
+                        try{number=Integer.parseInt(slot);}catch(NumberFormatException ex){throw new IllegalArgumentException(root+".reward.items."+slot+" must be a slot from 1 to 18");}
+                        require(number>=1&&number<=18,root+".reward.items."+slot+" must be a slot from 1 to 18");
+                        require(c.getItemStack(root+".reward.items."+slot)!=null,root+".reward.items."+slot+" is not a valid item");
+                    }
+                    String linkedGuide=c.getString(root+".guide");
+                    require(linkedGuide==null||c.isConfigurationSection("guides."+linkedGuide),root+".guide refers to an unknown guide");
+                }
                 for(String stage:order){
                     String k=root+".stages."+id(stage);require(c.isConfigurationSection(k),k+" missing");
                     if(c.contains(k+".loc"))checkLoc(c,k+".loc");
@@ -235,7 +248,8 @@ final class Admin {
         if(!command.equalsIgnoreCase("helpgen")){choices=new ArrayList<>(keys(p.getConfig(),command.equals("help")?"guides":"tutorials"));choices.add("leave");}
         else if(!s.hasPermission("helpgen.admin"))return Collections.emptyList();
         else if(a.length==1)choices=Arrays.asList("scene","helper","config","undo");
-        else if(a.length==2)choices=a[0].equals("config")?Arrays.asList("get","set","reload"):Arrays.asList("create","delete","add","remove","edit","editor","preview","info",a[0].equals("helper")?"npc":"reward");
+        else if(a.length==2)choices=a[0].equals("config")?Arrays.asList("browse","get","set","reload"):Arrays.asList("create","delete","add","remove","edit","editor","preview","info",a[0].equals("helper")?"npc":"reward");
+        else if(a[0].equals("config")&&a.length==3&&a[1].equals("browse"))choices=p.getConfig().getKeys(true);
         else if(a[0].equals("config"))choices=p.getConfig().getKeys(true);
         else if(a[0].equals("helper")&&a.length==4&&a[1].equals("npc"))choices=Arrays.asList("type","scale","mode","view","name","pose","option","position");
         else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("mode"))choices=Arrays.asList("view","spect","npc","trail");

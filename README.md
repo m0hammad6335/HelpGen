@@ -29,17 +29,19 @@ Build with Maven:
 
 ```powershell
 cd HelpGen
-mvn clean package
+mvn clean verify
 ```
 
 Build with Gradle:
 
 ```powershell
 cd HelpGen
-gradle clean build
+.\gradlew.bat clean build
 ```
 
 Both builds produce `HelpGen.jar` under `target/` or `build/libs/`. Install the jar in the server's `plugins` directory and restart the server.
+
+Both build paths run the duration and camera-path regression tests. The Gradle wrapper downloads the pinned Gradle version on its first run.
 
 ## Player commands
 
