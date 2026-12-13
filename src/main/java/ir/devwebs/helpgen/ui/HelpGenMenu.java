@@ -17,6 +17,7 @@ import org.bukkit.event.player.AsyncPlayerChatEvent;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
+import org.bukkit.plugin.java.JavaPlugin;
 
 /** Sky-blue glass navigation menus for the HelpGen command surface. */
 public final class HelpGenMenu implements Listener {
@@ -37,7 +38,7 @@ public final class HelpGenMenu implements Listener {
             player.sendMessage(ChatColor.RED + "You do not have permission to manage HelpGen.");
             return;
         }
-        Inventory menu = Bukkit.createInventory(null, 27, ADMIN_TITLE);
+        Inventory menu = Bukkit.createInventory(null, 54, ADMIN_TITLE);
         glassFrame(menu);
         put(menu, 10, Material.BOOK, "Tutorial editor", "Manage scenes, camera frames and rewards.", "/helpgen scene editor main");
         put(menu, 11, Material.NAME_TAG, "Guide editor", "Manage guide stages, NPC appearance and routes.", "/helpgen helper editor main");
@@ -46,6 +47,23 @@ public final class HelpGenMenu implements Listener {
         put(menu, 15, Material.EMERALD, "Tutorial rewards", "Configure item and economy rewards.", "/helpgen scene reward main");
         put(menu, 16, Material.CHEST, "Reload configuration", "Validate and reload config.yml.", "/helpgen config reload");
         put(menu, 22, Material.ARROW, "Undo last change", "Revert your latest HelpGen edit.", "/helpgen undo");
+        put(menu, 19, Material.EMERALD, "Create tutorial", "Click, then type a unique tutorial ID in chat.", "@create:scene");
+        put(menu, 20, Material.EMERALD, "Create guide", "Click, then type a unique guide ID in chat.", "@create:helper");
+        if (plugin instanceof JavaPlugin) {
+            org.bukkit.configuration.file.FileConfiguration config = ((JavaPlugin) plugin).getConfig();
+            int tutorialSlot = 28;
+            for (String id : config.getConfigurationSection("tutorials").getKeys(false)) {
+                if (tutorialSlot > 35) break;
+                put(menu, tutorialSlot++, Material.PAPER, "Tutorial: " + id,
+                        "Open the tutorial stage editor.", "/helpgen scene editor " + id);
+            }
+            int guideSlot = 37;
+            for (String id : config.getConfigurationSection("guides").getKeys(false)) {
+                if (guideSlot > 44) break;
+                put(menu, guideSlot++, Material.NAME_TAG, "Guide: " + id,
+                        "Open the guide stage editor.", "/helpgen helper editor " + id);
+            }
+        }
         open(player, menu);
     }
 
@@ -88,6 +106,19 @@ public final class HelpGenMenu implements Listener {
         put(menu, 14, Material.PAPER, "Add stage", "Click, then type a new stage ID in chat.",
                 "@add:" + group + ":" + id + ":" + (stages.size() + 1));
         put(menu, 22, Material.ARROW, "Back to HelpGen", "Return to the main dashboard.", "/helpgen");
+        if (!tutorial) {
+            String currentMode = plugin instanceof JavaPlugin
+                    ? ((JavaPlugin) plugin).getConfig().getString("guides." + id + ".mode", "npc")
+                    : "npc";
+            String[] modes = {"view", "spect", "npc", "trail"};
+            Material[] icons = {Material.EYE_OF_ENDER, Material.ENDER_PEARL, Material.NAME_TAG, Material.BLAZE_POWDER};
+            for (int i = 0; i < modes.length; i++) {
+                String mode = modes[i];
+                put(menu, 15 + i, icons[i], "Mode: " + mode,
+                        mode.equalsIgnoreCase(currentMode) ? "Currently selected" : "Click to select this guide mode.",
+                        "/helpgen helper npc " + id + " mode " + mode);
+            }
+        }
         int slot = 28;
         for (String stage : stages) {
             if (slot >= 44) break;
@@ -138,7 +169,10 @@ public final class HelpGenMenu implements Listener {
         String command = item == null ? null : commands.get(item);
         if (command != null) {
             player.closeInventory();
-            if (command.startsWith("@add:")) {
+            if (command.startsWith("@create:")) {
+                pendingStageCommands.put(player.getUniqueId(), "helpgen " + command.substring("@create:".length()) + " __ID__");
+                player.sendMessage(ChatColor.AQUA + "Type the new ID in chat, or type cancel.");
+            } else if (command.startsWith("@add:")) {
                 String[] parts = command.split(":");
                 String createCommand = parts[1].equals("scene")
                         ? "helpgen scene add " + parts[2] + " "
@@ -163,7 +197,7 @@ public final class HelpGenMenu implements Listener {
         Bukkit.getScheduler().runTask(plugin, new Runnable() {
             @Override public void run() {
                 if (!stage.equalsIgnoreCase("cancel") && stage.matches("[A-Za-z0-9_-]{1,48}")) {
-                    player.performCommand(template.replace("__STAGE__", stage));
+                    player.performCommand(template.replace("__STAGE__", stage).replace("__ID__",stage));
                 } else if (!stage.equalsIgnoreCase("cancel")) {
                     player.sendMessage(ChatColor.RED + "Stage IDs may contain letters, numbers, _ and - only.");
                 }
