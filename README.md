@@ -8,7 +8,7 @@ The requested modes are **view**, **spect**, and **npc**. HelpGen also includes 
 
 | Mode | Intended experience | Main controls |
 | --- | --- | --- |
-| `view` | Camera tour using the player's own viewpoint | Camera position, offset, facing, movement path, easing, timing, and per-stage text |
+| `view` | Spectator camera attached to a configurable player, stage, or NPC-relative anchor | Anchor, front/side/overhead/orbit preset, offsets, facing, smoothing, and per-stage text |
 | `spect` | Spectator camera tour | Camera frames, movement lock, stage order, on-screen text, skip and exit behavior |
 | `npc` | A configurable guide character positioned around the player or at fixed places | Entity appearance, scale, name, pose, distance, facing, visibility, and dialogue |
 | `trail` | A particle guide that follows a route and stops at guide stations | Waypoints, speed, wait distance, stop dialogue, continue rules, and blocked-path actions |

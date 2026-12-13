@@ -144,7 +144,10 @@ final class ViewMode {
             // This API was added after the compatibility baseline.
         }
         player.setGameMode(org.bukkit.GameMode.SPECTATOR);
-        setTarget(player, anchor);
+        if (!setTarget(player, anchor)) {
+            anchor.remove();
+            throw new IllegalStateException("This server does not support spectator camera targets.");
+        }
         return anchor;
     }
 
@@ -153,11 +156,12 @@ final class ViewMode {
         if (anchor == null || !anchor.isValid()) return;
         if (desired.getWorld() != anchor.getWorld()) {
             anchor.teleport(desired);
-            setTarget(player, anchor);
+            if (!setTarget(player, anchor)) {
+                throw new IllegalStateException("Could not attach the view camera target.");
+            }
             return;
         }
         anchor.teleport(desired);
-        setTarget(player, anchor);
     }
 
     /** Removes the camera carrier during session cleanup. */
@@ -172,12 +176,14 @@ final class ViewMode {
         if (anchor != null && anchor.isValid()) anchor.remove();
     }
 
-    private static void setTarget(Player player, org.bukkit.entity.Entity target) {
+    private static boolean setTarget(Player player, org.bukkit.entity.Entity target) {
         try {
             Player.class.getMethod("setSpectatorTarget", org.bukkit.entity.Entity.class)
                     .invoke(player, target);
+            return true;
         } catch (ReflectiveOperationException ignored) {
             // Spectator targeting is unavailable on some legacy server builds.
+            return false;
         }
     }
 

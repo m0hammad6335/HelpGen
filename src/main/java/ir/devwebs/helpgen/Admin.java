@@ -76,7 +76,7 @@ final class Admin {
                         c.set(root+".npc.name",HelpGen.join(a,4));
                     }else if(a[3].equals("pose")){
                         String pose=a[4].toLowerCase(Locale.ROOT);
-                        require(Arrays.asList("standing","sitting","sleeping","swimming","flying","spinning","dying").contains(pose),"Pose: standing, sitting, sleeping, swimming, flying, spinning, dying");
+                        require(Arrays.asList("standing","sneaking","sitting","sleeping","swimming","fall_flying","spin_attack","long_jumping","dying").contains(pose),"Pose: standing, sneaking, sitting, sleeping, swimming, fall_flying, spin_attack, long_jumping, dying");
                         c.set(root+".npc.pose",pose);
                     }else if(a[3].equals("option")&&a.length>=6){
                         String option=a[4].toLowerCase(Locale.ROOT),value=HelpGen.join(a,5),path=root+".npc."+option;
@@ -161,6 +161,10 @@ final class Admin {
                 if(group.equals("guides")){
                     String mode=c.getString(root+".mode","npc").toLowerCase(Locale.ROOT);
                     require(Arrays.asList("view","spect","npc","trail").contains(mode),root+".mode");
+                    for(String setting:Arrays.asList("lock-position","allow-look")){
+                        String path=root+".spect."+setting;
+                        require(!c.contains(path)||c.isBoolean(path),path+" must be true or false");
+                    }
                     double scale=c.getDouble(root+".scale",.7);
                     require(Double.isFinite(scale)&&scale>0&&scale<=10,root+".scale");
                     for(String setting:Arrays.asList("distance","side","height")){
@@ -169,6 +173,8 @@ final class Admin {
                     }
                     String viewPreset=c.getString(root+".view.preset","front").toLowerCase(Locale.ROOT);
                     require(Arrays.asList("front","behind","left","right","overhead","shoulder_left","shoulder_right","orbit","offset").contains(viewPreset),root+".view.preset");
+                    String viewAnchor=c.getString(root+".view.anchor","stage").toLowerCase(Locale.ROOT);
+                    require(Arrays.asList("player","stage","npc").contains(viewAnchor),root+".view.anchor");
                     String viewFacing=c.getString(root+".view.facing","player").toLowerCase(Locale.ROOT);
                     require(Arrays.asList("player","forward","fixed").contains(viewFacing),root+".view.facing");
                     double smoothing=c.getDouble(root+".view.smoothing",.35);
@@ -188,7 +194,7 @@ final class Admin {
                         require(Double.isFinite(value)&&Math.abs(value)<=128,root+".npc.position."+coordinate);
                     }
                     String pose=c.getString(root+".npc.pose","standing").toLowerCase(Locale.ROOT);
-                    require(Arrays.asList("standing","sitting","sleeping","swimming","flying","spinning","dying").contains(pose),root+".npc.pose");
+                    require(Arrays.asList("standing","sneaking","sitting","sleeping","swimming","fall_flying","spin_attack","long_jumping","dying").contains(pose),root+".npc.pose");
                 }
                 List<String> order=c.getStringList(root+".order");require(new HashSet<>(order).size()==order.size(),root+".order duplicates");
                 if(group.equals("tutorials")){
@@ -253,10 +259,18 @@ final class Admin {
         else if(a[0].equals("config"))choices=p.getConfig().getKeys(true);
         else if(a[0].equals("helper")&&a.length==4&&a[1].equals("npc"))choices=Arrays.asList("type","scale","mode","view","name","pose","option","position");
         else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("mode"))choices=Arrays.asList("view","spect","npc","trail");
+        else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("type")){
+            List<String> types=new ArrayList<String>();
+            for(EntityType type:EntityType.values())if(type.isAlive()&&type.isSpawnable())types.add(type.name());
+            types.add("list");choices=types;
+        }
         else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("view"))choices=Arrays.asList("forward","side","up");
-        else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("pose"))choices=Arrays.asList("standing","sitting","sleeping","swimming","flying","spinning","dying");
+        else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("pose"))choices=Arrays.asList("standing","sneaking","sitting","sleeping","swimming","fall_flying","spin_attack","long_jumping","dying");
         else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("position"))choices=Arrays.asList("anchor","facing","x","y","z","forward","side","yaw","pitch");
         else if(a[0].equals("helper")&&a.length==5&&a[1].equals("npc")&&a[3].equals("option"))choices=Arrays.asList("name-visible","ai","gravity","invulnerable","silent","collidable","glowing","baby","profession");
+        else if(a[0].equals("helper")&&a.length==6&&a[1].equals("npc")&&a[3].equals("position")&&a[4].equals("anchor"))choices=Arrays.asList("stage","player","front","side");
+        else if(a[0].equals("helper")&&a.length==6&&a[1].equals("npc")&&a[3].equals("position")&&a[4].equals("facing"))choices=Arrays.asList("player","stage","fixed");
+        else if(a[0].equals("helper")&&a.length==6&&a[1].equals("npc")&&a[3].equals("option")&&Arrays.asList("name-visible","ai","gravity","invulnerable","silent","collidable","glowing","baby").contains(a[4]))choices=Arrays.asList("true","false");
         else{
             String group=a[0].equals("helper")?"guides":"tutorials";
             if(a.length==3)choices=keys(p.getConfig(),group);

@@ -55,6 +55,8 @@ The exact options evolve with the installed build. Use `/helpgen help` and tab c
 
 NPC presentation is stored under `guides.<guide>.npc`. Position anchors are `stage`, `player`, `front`, and `side`. Facing can follow the player, the stage, or fixed yaw/pitch. Unsupported cosmetic properties are skipped on older server APIs.
 
+Pose values use Bukkit pose names such as `standing`, `sneaking`, `sleeping`, `swimming`, `fall_flying`, `spin_attack`, `long_jumping`, and `dying`. A server/entity that does not support a pose safely keeps its normal pose.
+
 Guide modes and camera options are documented in the Persian usage guide. `/helpgen config browse <path>` opens a selected section of the recursive settings GUI. From the editor menu, choose a stage to open its settings, preview it, or add another stage by entering its ID in chat.
 
 ## Permissions

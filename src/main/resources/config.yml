@@ -1,9 +1,6 @@
 default-tutorial: main
 default-guide: main
 empty-help: list
-spect:
-  lock-position: true
-  allow-look: true
 tutorials:
   main:
     order: []
@@ -28,6 +25,7 @@ guides:
       lock-position: true
       allow-look: true
     view:
+      anchor: stage
       preset: shoulder_right
       distance: 1.6
       height: -0.15

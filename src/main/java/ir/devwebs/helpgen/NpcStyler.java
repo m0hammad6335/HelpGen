@@ -91,7 +91,10 @@ final class NpcStyler {
                 attribute = attributeType.getField("GENERIC_SCALE").get(null);
             }
             Object instance = LivingEntity.class.getMethod("getAttribute", attributeType).invoke(entity, attribute);
-            if (instance != null) instance.getClass().getMethod("setBaseValue", double.class).invoke(instance, scale);
+            if (instance != null) {
+                Class<?> instanceType = Class.forName("org.bukkit.attribute.AttributeInstance");
+                instanceType.getMethod("setBaseValue", double.class).invoke(instance, scale);
+            }
         } catch (ReflectiveOperationException ignored) {
             // Entity scale is unavailable on older APIs. The configured value remains harmless.
         }
@@ -110,7 +113,7 @@ final class NpcStyler {
     }
 
     private static void applyVariant(LivingEntity entity, ConfigurationSection npc) {
-        if (npc.getBoolean("baby", false)) invoke(entity, "setBaby", new Class<?>[0]);
+        invoke(entity, "setBaby", new Class<?>[] { boolean.class }, npc.getBoolean("baby", false));
         String profession = npc.getString("profession");
         if (profession == null || profession.trim().isEmpty()) return;
         try {

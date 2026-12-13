@@ -79,9 +79,12 @@ final class Sessions implements Listener {
                 if(r.previousMode!=GameMode.SPECTATOR)p.setGameMode(GameMode.SPECTATOR);
             }
             if(r.guideMode.equals("view")){
-                if(r.viewOrigin==null)r.viewOrigin=p.getLocation().clone();
                 ConfigurationSection view=r.cfg.getConfigurationSection("view");
                 if(view==null)view=r.cfg;
+                String anchor=view.getString("anchor","stage").toLowerCase(Locale.ROOT);
+                if(anchor.equals("stage"))r.viewOrigin=loc.clone();
+                else if(anchor.equals("npc"))r.viewOrigin=NpcStyler.position(loc,p,r.cfg);
+                else if(anchor.equals("player")&&r.viewOrigin==null)r.viewOrigin=p.getLocation().clone();
                 r.viewAnchorLocation=ViewMode.update(p,r.viewOrigin,view,r.viewAnchorLocation,r.viewTicks/20.0);
                 if(r.cameraAnchor==null||!r.cameraAnchor.isValid())r.cameraAnchor=ViewMode.createAnchor(p,r.viewAnchorLocation);
                 else ViewMode.moveAnchor(p,r.cameraAnchor,r.viewAnchorLocation);
@@ -185,7 +188,7 @@ final class Sessions implements Listener {
         double distance=p.getLocation().distance(r.marker);
         if(r.waiting){
             if(r.elapsed<0){
-                if(distance>r.cfg.getDouble("start-distance",5))return;
+                if(!"view".equals(r.guideMode)&&distance>r.cfg.getDouble("start-distance",5))return;
                 p.sendMessage(Data.color(r.cfg.getString(path(r)+".message",r.order.get(r.stage))));
                 r.elapsed=0;
                 if(r.stage==r.order.size()-1){stop(p,true);return;}
@@ -260,7 +263,10 @@ final class Sessions implements Listener {
             catch(ReflectiveOperationException ignored){}
             return true;
         }
-        return false;
+        // A missing entity may have despawned or belong to an unloaded chunk.
+        // The player state is restored as far as the server permits, so do not
+        // retain an unresolvable recovery record indefinitely.
+        return true;
     }
     void stop(Player p,boolean completed){
         Run r=active.remove(p.getUniqueId());if(r==null)return;
