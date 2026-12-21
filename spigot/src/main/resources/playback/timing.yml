@@ -1,0 +1,13 @@
+# Durations in ticks. Volume and pitch affect tutorial sounds.
+# Update the pointer every 1 to 1200 ticks.
+pointer-ticks: 10
+# Wait 1 to 1200 ticks before offering the saved lesson.
+resume-delay: 12
+# Fade in over 0 to 1200 ticks.
+title-fade-in: 0
+# Fade out over 0 to 1200 ticks.
+title-fade-out: 0
+# Set tutorial sound volume from 0 to 16. Zero mutes playback.
+volume: 1.0
+# Choose from 0.5 to 2. A value of 1 keeps the original pitch.
+pitch: 1.0

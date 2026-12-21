@@ -1,0 +1,18 @@
+# reports.list • Preserve the arguments and command identifiers.
+list: '&7Dars ha &8› &f{0}'
+# reports.property • Preserve the arguments and command identifiers.
+property: '&7{0} &8› &f{1}'
+# reports.recording • Preserve the arguments and command identifiers.
+recording: '&7Tedad noghteye zabt shode &f{0}'
+# reports.revisions • Preserve the arguments and command identifiers.
+revisions: '&7Noskheha &8› &f{0}'
+# reports.pack • Preserve the arguments and command identifiers.
+pack: '&7File pack &8› &f{0}'
+# reports.migrated • Preserve the arguments and command identifiers.
+migrated: '&f{0} &arecord copy va barresi shod'
+# reports.match • Preserve the arguments and command identifiers.
+match: '&8› &f{0}'
+# reports.analytics • Preserve the arguments and command identifiers.
+analytics: '&f{0} &7Shoroo {1} • Payan {2} ({3}%)/nRad shode {4} • Namovafagh {5} • Miangin {6}s/nKhorooj {7}'
+# reports.performance • Preserve the arguments and command identifiers.
+performance: '&7Ejra {0} • NPC {1} • Tick {2} µs/nHafeze {3} MiB • Akharin zakhire {4} ms'

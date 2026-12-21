@@ -1,0 +1,69 @@
+# /hg config get menu  |  /hg menu > menu
+# Set the visible title. Use & codes for colors.
+title: '&3Tutorials'
+# Set 2 to 6 rows. The last row holds navigation buttons.
+rows: 3
+# Pick a material for unused slots. Use inherit in screen overrides.
+filler: RED_STAINED_GLASS_PANE
+# Write the visible name for the stop button.
+stop-label: '&cStop tutorial'
+# Write the visible name for the toggle button.
+toggle-label: '&eAuto-start: {enabled}'
+# Write the visible name for the next button.
+next-label: '&aNext'
+# Write the visible name for the back button.
+back-label: '&aBack'
+# Write the visible name for the pause button.
+pause-label: '&bPause / resume'
+# Write the visible name for the close button.
+close-label: '&cClose'
+# Show lessons even when the viewer has not met the prerequisites.
+show-locked: true
+# Choose which playback controls are available.
+controls:
+  # Set the icon and position for the back control.
+  back:
+    # Use a unique zero-based slot in the corresponding menu or navigation row.
+    slot: 0
+    # Choose a valid item material such as COMPASS.
+    icon: ARROW
+  # Set the icon and position for the stop control.
+  stop:
+    # Use a unique zero-based slot in the corresponding menu or navigation row.
+    slot: 2
+    # Choose a valid item material such as COMPASS.
+    icon: REDSTONE
+  # Set the icon and position for the pause control.
+  pause:
+    # Use a unique zero-based slot in the corresponding menu or navigation row.
+    slot: 3
+    # Choose a valid item material such as COMPASS.
+    icon: CLOCK
+  # Set the icon and position for the close control.
+  close:
+    # Use a unique zero-based slot in the corresponding menu or navigation row.
+    slot: 4
+    # Choose a valid item material such as COMPASS.
+    icon: BARRIER
+  # Set the icon and position for the toggle control.
+  toggle:
+    # Use a unique zero-based slot in the corresponding menu or navigation row.
+    slot: 6
+    # Choose a valid item material such as COMPASS.
+    icon: LEVER
+  # Set the icon and position for the next control.
+  next:
+    # Use a unique zero-based slot in the corresponding menu or navigation row.
+    slot: 8
+    # Choose a valid item material such as COMPASS.
+    icon: ARROW
+  # Set the icon and position for the handbook control.
+  handbook:
+    # Use a unique zero-based slot in the corresponding menu or navigation row.
+    slot: 5
+    # Choose a valid item material such as COMPASS.
+    icon: WRITABLE_BOOK
+# Show the HelpGen walkthrough button in the player menu.
+handbook-visible: true
+# Write the visible name for the handbook button.
+handbook-label: '&bHelpGen • /tutorial use'

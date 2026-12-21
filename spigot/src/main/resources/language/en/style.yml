@@ -1,0 +1,48 @@
+# style.title • Preserve the arguments and command identifiers.
+title: '&8&l{0}'
+# style.name • Preserve the arguments and command identifiers.
+name: '&c◆ &f&l{0}'
+# style.lore • Preserve the arguments and command identifiers.
+lore: '&8┃ &f{0}'
+# style.action • Preserve the arguments and command identifiers.
+action: '&b› &fChoose this option'
+# style.edit • Preserve the arguments and command identifiers.
+edit: '&b› &fClick to change the value'
+# style.open • Preserve the arguments and command identifiers.
+open: '&b› &fOpen this section'
+# style.filler • Preserve the arguments and command identifiers.
+filler: ' '
+# style.reward • Preserve the arguments and command identifiers.
+reward: '&7Click to edit &8· &cRight click to remove'
+# style.index • Preserve the arguments and command identifiers.
+index: '&6&l{0} &8· &f{1}'
+# style.click • Preserve the arguments and command identifiers.
+click: '&c› &fSelect'
+# style.refresh • Preserve the arguments and command identifiers.
+refresh: '&c› &fValidate and reload all files'
+# style.close • Preserve the arguments and command identifiers.
+close: '&c› &fClose this menu'
+# style.next • Preserve the arguments and command identifiers.
+next: '&c› &fGo to the next page'
+# style.previous • Preserve the arguments and command identifiers.
+previous: '&c› &fReturn to the previous page'
+# style.back • Preserve the arguments and command identifiers.
+back: '&c› &fReturn to the previous menu'
+# style.start • Preserve the arguments and command identifiers.
+start: '&c› &fStart this lesson'
+# style.new • Preserve the arguments and command identifiers.
+new: '&c› &fEnter a new name'
+# style.switch • Preserve the arguments and command identifiers.
+switch: '&c› &fToggle this option'
+# style.language • Preserve the arguments and command identifiers.
+language: '&c› &fSelect this language'
+# style.home-studio • Preserve the arguments and command identifiers.
+home-studio: '&7Build, preview and publish lessons./n&6▸ &fOpen the studio toolkit'
+# style.home-settings • Preserve the arguments and command identifiers.
+home-settings: '&7Inspect settings by category./n&b▸ &fChoose a section to edit'
+# style.home-workflows • Preserve the arguments and command identifiers.
+home-workflows: '&7Run a sequence of saved commands./n&e▸ &fManage workflows'
+# style.home-help • Preserve the arguments and command identifiers.
+home-help: '&7Find ready-to-use examples./n&b▸ &fOpen the command handbook'
+# style.home-reload • Preserve the arguments and command identifiers.
+home-reload: '&7Check every file for errors first./n&c▸ &fApply valid changes'

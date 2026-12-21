@@ -1,0 +1,309 @@
+# /hg config get interface  |  /hg menu > interface
+# Customize the home screen. Existing click actions stay bound to their slots.
+home:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the help screen. Existing click actions stay bound to their slots.
+help:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the handbook screen. Existing click actions stay bound to their slots.
+handbook:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the workflows screen. Existing click actions stay bound to their slots.
+workflows:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the modes screen. Existing click actions stay bound to their slots.
+modes:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the editor screen. Existing click actions stay bound to their slots.
+editor:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the catalog screen. Existing click actions stay bound to their slots.
+catalog:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the access screen. Existing click actions stay bound to their slots.
+access:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the quiz screen. Existing click actions stay bound to their slots.
+quiz:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the resume screen. Existing click actions stay bound to their slots.
+resume:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the skip screen. Existing click actions stay bound to their slots.
+skip:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the controls screen. Existing click actions stay bound to their slots.
+controls:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the suggestion screen. Existing click actions stay bound to their slots.
+suggestion:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the categories screen. Existing click actions stay bound to their slots.
+categories:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the progress screen. Existing click actions stay bound to their slots.
+progress:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the rewards screen. Existing click actions stay bound to their slots.
+rewards:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the studio screen. Existing click actions stay bound to their slots.
+studio:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the search screen. Existing click actions stay bound to their slots.
+search:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the timeline screen. Existing click actions stay bound to their slots.
+timeline:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the mailbox screen. Existing click actions stay bound to their slots.
+mailbox:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the languages screen. Existing click actions stay bound to their slots.
+languages:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []
+# Customize the list screen. Existing click actions stay bound to their slots.
+list:
+  # Keep {title} to include the translated screen name.
+  title: '{title}'
+  # Pick a material for unused slots. Use inherit in screen overrides.
+  filler: inherit
+  # Use a quiet backdrop between the accent panes or inherit for a solid fill.
+  background: BLACK_STAINED_GLASS_PANE
+  # Add enchantment shine to action icons without changing reward items.
+  glint: true
+  # Center automatic grids. Explicit lesson slots and navigation stay fixed.
+  centered: true
+  # Override a slot with 'slot;MATERIAL;name;lore'. A dash keeps the material.
+  buttons: []

@@ -1,0 +1,46 @@
+# Editor prompt for add.
+add: 'Enter a key and value'
+# Editor prompt for remove.
+remove: 'Enter the key to remove'
+# Editor prompt for move.
+move: 'Enter the old and new positions'
+# Editor prompt for insert.
+insert: 'Enter a position and value'
+# Editor prompt for value.
+value: 'Enter a value'
+# Editor prompt for command.
+command: 'Enter /hg or /tutorial followed by the command'
+# Editor prompt for language.
+language: 'Choose a language'
+# Editor prompt for delete. Keep {0}.
+delete: 'Type {0} to delete'
+# Editor prompt for removeStage. Keep {0}.
+removeStage: 'Type {0} to remove'
+# Editor prompt for item diamond 2 hand or clear.
+item-diamond-2-hand-or-clear: 'Item: DIAMOND 2, hand or clear'
+# Editor prompt for amount.
+amount: 'Amount'
+# Editor prompt for search settings or values.
+search-settings-or-values: 'Search settings or values'
+# Editor prompt for name 100 diamond 1 50 gold ingot.
+name-100-diamond-1-50-gold-ingot: 'name 100 DIAMOND 1|50 GOLD_INGOT 2'
+# Editor prompt for lesson stage caption number language text.
+lesson-stage-caption-number-language-text: 'lesson stage caption-number language text'
+# Editor prompt for lesson start stop save stage.
+lesson-start-stop-save-stage: 'Lesson start|stop|save [stage]'
+# Editor prompt for name command command.
+name-command-command: 'name command|command'
+# Editor prompt for tutorial name.
+tutorial-name: 'Tutorial name'
+# Editor prompt for list a b empty or.
+list-a-b-empty-or: ' | list: a|b / empty: [] or '''''
+# Editor prompt for stage name.
+stage-name: 'Stage name'
+# Editor prompt for index and time 1 0 5s 0s.
+index-and-time-1-0-5s-0s: 'Index and time • 1 0.5s • 0s deletes'
+# Editor prompt for index time message 1 3s hello 0s.
+index-time-message-1-3s-hello-0s: 'Index time message • 1 3s Hello • 0s deletes'
+# Editor prompt for index and rule 1 open chest target.
+index-and-rule-1-open-chest-target: 'Index and rule • 1 open CHEST @target • 1 clear'
+# Editor prompt for route.
+route: '@here, undo, clear or world x y z yaw pitch'

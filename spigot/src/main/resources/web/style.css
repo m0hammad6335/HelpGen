@@ -1,0 +1,37 @@
+/* HelpGen Studio • no remote assets or cookies */
+:root{color-scheme:dark;--panel:#171d29;--line:#303846;--accent:#ff8392;--dim:#a9b5c8}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1280px;padding:0 28px 80px;background:#0e121b;color:#f5f7fb;font:15px/1.6 system-ui,sans-serif}
+header,.toolbar,.label,.row{display:flex;align-items:center;gap:10px}
+header,.label{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line);margin-bottom:28px}
+header b{font-size:21px;letter-spacing:-.7px}span,code,h3{color:var(--accent)}
+main{display:grid;grid-template-columns:215px minmax(0,1fr);gap:40px}
+section,form,.row>*{min-width:0}aside{height:90vh;overflow:auto;position:sticky;top:15px;padding-right:10px}
+h1{font-size:32px;letter-spacing:-1px;margin:20px 0 0}
+h3{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;margin:16px 0 6px}
+button,input,select,textarea{font:inherit;border:1px solid var(--line);border-radius:8px;color:inherit;padding:9px 13px;background:#111722;max-width:100%}
+input,select,textarea{width:100%;margin:5px 0}
+button,summary{cursor:pointer;background:#272f41;font-weight:600;white-space:nowrap}
+button:hover,.active{background:#442331;color:var(--accent)}
+button:disabled{opacity:.5;cursor:default}
+.primary{color:#2c111b;background:var(--accent)}
+aside button{width:100%;text-align:left;background:transparent;border:0;text-overflow:ellipsis;overflow:hidden;font-weight:500}
+:focus-visible{outline:2px solid var(--accent)}
+small,p{color:var(--dim)}small{font-size:13px}
+.label small{font-weight:600;color:#9dded6}
+.label b{overflow-wrap:anywhere;font-weight:600}
+.toolbar small,.label small{white-space:nowrap}
+.toolbar{margin:12px 0}.toolbar select[name=mode]{max-width:130px}
+.sticky{position:sticky;top:0;padding:12px 0;background:#0e121bf7;z-index:1}
+.field,details,.login{background:var(--panel);padding:16px 20px;border:1px solid var(--line);border-radius:12px;margin:10px 0}
+.field.dirty{border-left:3px solid var(--accent)}
+.login{max-width:490px;margin:12vh auto;padding:36px}
+.login button{margin-top:12px;width:100%}
+.row{margin:5px 0}.row button{padding:7px 10px}
+textarea{font:14px/1.6 Consolas,monospace;resize:vertical}
+summary{padding:12px;border-radius:6px}
+[role=status]{padding:14px;background:#272234;color:#ffd2d9;border-radius:10px}
+figure{height:155px;position:relative;overflow:hidden;margin:12px 0;background:repeating-linear-gradient(90deg,#181f2c,#181f2c 24px,#29364b 25px);border-radius:9px}
+i{position:absolute;background:var(--accent);color:#281824;padding:0 6px;border-radius:18px}
+@media(max-width:740px){body{padding:0 13px 36px}main{display:block}aside{height:auto;max-height:200px;position:static}aside form{display:flex;flex-wrap:wrap}aside button{width:auto}.toolbar{flex-wrap:wrap}.toolbar input{flex:1;min-width:130px}.field{padding:12px}.row{gap:4px}header b{font-size:17px}header small{font-size:11px}}

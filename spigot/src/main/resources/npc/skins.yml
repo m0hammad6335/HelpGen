@@ -1,0 +1,3 @@
+# /hg config get skins  |  /hg menu > skins
+# Map this reusable alias to a Minecraft profile name.
+default: m0hammad1

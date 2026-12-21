@@ -1,0 +1,264 @@
+# Defaults for new spect entries. Existing lessons keep their own overrides.
+# /hg config get presets.spect
+# Set true to enable this feature or false to turn it off.
+enabled: true
+# Require this permission or leave empty.
+permission: ''
+# Enter a prerequisite lesson ID or leave empty.
+requires: ''
+# Set the replay delay with an s suffix. Zero permits immediate replay.
+cooldown: 0s
+# Add slash-free aliases for starting this lesson.
+commands: []
+# Configure the lesson card in /tutorial.
+menu:
+  # Show the card when the lesson is published.
+  visible: true
+  # Choose a valid item material such as COMPASS.
+  icon: COMPASS
+  # Write a separate card description on each list line.
+  lore:
+  # Entry 1 for lore. Keep entries in the intended order.
+  - '&7{mode} • {total} steps'
+  # Entry 2 for lore. Keep entries in the intended order.
+  - '&7Completions: {runs}'
+  # Entry 3 for lore. Keep entries in the intended order.
+  - '&eClick to start'
+# Configure spectator movement, overlays and return behavior.
+camera:
+  # Attach a stationary camera target when movement and free look are locked.
+  strict-lock: true
+  # Prevent manual changes to the camera position.
+  lock: true
+  # Allow mouse rotation. On a stage use auto to inherit.
+  allow-look: false
+  # Temporarily replace the scoreboard while the lesson runs.
+  hide-scoreboard: true
+  # Hide visible keyed boss bars until the session closes.
+  hide-bossbars: true
+  # Return the viewer to the starting position on exit.
+  return: true
+# Select one or more channels to show the caption.
+display:
+  # Show the caption and time remaining above the screen.
+  bossbar: true
+  # Pick a boss bar color such as RED, BLUE, GREEN or WHITE.
+  color: BLUE
+  # Set SOLID or a segmented boss bar style such as SEGMENTED_10.
+  style: SOLID
+  # Enable full-screen title text for the current caption.
+  title: false
+  # Write the smaller title line. Keep {step} and {total} for progress.
+  subtitle: '&7{step} / {total}'
+  # Send each caption once to the viewer's chat.
+  chat: false
+  # Show the current caption above the hotbar.
+  actionbar: false
+  # Render floating text at the active guide or view anchor.
+  hologram: false
+  # Enter a sound key such as minecraft:block.note_block.bell or leave empty.
+  sound: ''
+# Set the position and appearance of floating text.
+view:
+  # Reposition the label every 1 to 100 ticks. One follows each server tick.
+  follow-ticks: 1
+  # Choose front, left, right, top, bottom, top-left, top-right, bottom-left, bottom-right, fixed, block, orbit.
+  anchor: front
+  # Set the forward offset in blocks.
+  distance: 2.0
+  # Set the vertical offset in blocks. Negative values lower the label.
+  height: 0.0
+  # Set the sideways offset in blocks. Negative values move left.
+  side: 0.0
+  # Separate adjacent text lines by 0.05 to 5 blocks.
+  spacing: 0.27
+  # Set rotation in degrees per second. A negative value reverses direction.
+  orbit-speed: 25.0
+  # Set the size multiplier. One keeps the natural size.
+  scale: 1.0
+  # Enter an item or block such as block CRAFTING_TABLE, or leave empty.
+  icon: ''
+  # Choose a text opacity between 0 and 255 on modern displays.
+  opacity: 255
+  # Fade the text as the viewer moves away. Zero disables fading.
+  fade-distance: 0.0
+  # Choose none, type, fade, blink, scroll or rainbow.
+  animation: none
+  # Pull obstructed labels in front of nearby blocks.
+  smart: true
+  # Allow clicks on supported label hitboxes to open playback controls.
+  interactive: false
+  # Add lines in the form x y z text, relative to the main anchor.
+  layers: []
+  # Choose CENTER, FIXED, HORIZONTAL or VERTICAL.
+  billboard: CENTER
+  # Render the default panel behind a modern label.
+  background: true
+  # Use default for the client panel or a quoted hex color such as '#181D2B'.
+  background-color: "default"
+  # Alpha from 0 to 255 for a custom background color.
+  background-opacity: 96
+  # Block light from 0 to 15. Use -1 to sample the world.
+  block-light: -1
+  # Sky light from 0 to 15. Use -1 to sample the world.
+  sky-light: -1
+  # Draw a shadow behind the caption glyphs.
+  shadow: true
+  # Allow the label to show through solid blocks.
+  see-through: false
+  # Align wrapped lines with LEFT, CENTER or RIGHT.
+  alignment: "CENTER"
+  # Wrap text at this pixel width, from 1 to 4096.
+  line-width: 240
+  # Multiply horizontal scale by 0.1 to 16.
+  scale-x: 1.0
+  # Multiply vertical scale by 0.1 to 16.
+  scale-y: 1.0
+  # Client movement interpolation from 0 (instant) to 59 ticks.
+  smooth-ticks: 1
+  # Left and right anchor spacing as a fraction of distance, 0 to 5.
+  horizontal-offset: 0.65
+  # Top and bottom anchor spacing as a fraction of distance, 0 to 5.
+  vertical-offset: 0.38
+  # Horizontal rotation in degrees (-360 to 360) for fixed billboards.
+  yaw: 0.0
+  # Vertical rotation in degrees (-360 to 360) for fixed billboards.
+  pitch: 0.0
+  # Use text displays when available, with armor stands on older servers.
+  modern: true
+# Configure the guide, walking behavior, equipment and dialogue.
+npc:
+  # Use here or world x y z yaw pitch. An explicit stage location takes priority.
+  spawn: here
+  # Add a line above the guide. Use {player} to address the viewer.
+  label: ''
+  # Require the owner to click the actual guide to confirm each caption.
+  require-click: false
+  # Keep the original timing of recorded NPC frames at other playback speeds.
+  recorded-speed: true
+  # Use a living entity type such as VILLAGER or a supported PLAYER provider.
+  type: WARDEN
+  # Set the visible name. Use & formatting codes for colors.
+  name: '&bGuide'
+  # Use a player username or a key in npc/skins.yml.
+  skin: m0hammad1
+  # Set the size multiplier. One keeps the natural size.
+  scale: 0.7
+  # Outline the guide while the lesson is active.
+  glow: false
+  # Suppress ambient sounds from the guide entity.
+  silent: true
+  # Turn the guide toward its viewer.
+  face-player: true
+  # Set walking speed in blocks per second.
+  speed: 3.0
+  # Set the gap above the guide's head in blocks.
+  text-height: 0.38
+  # Try a walkable path between points in loaded terrain.
+  pathfind: false
+  # Pause when the viewer falls behind by this many blocks. Zero disables waiting.
+  wait-distance: 0.0
+  # Recall the guide when the viewer is this far away. Zero disables recall.
+  return-distance: 0.0
+  # Choose friendly, serious, funny, mysterious or military.
+  personality: friendly
+  # Set the NPC helmet material or leave empty to omit this equipment.
+  helmet: ''
+  # Set the NPC chestplate material or leave empty to omit this equipment.
+  chestplate: ''
+  # Set the NPC leggings material or leave empty to omit this equipment.
+  leggings: ''
+  # Set the NPC boots material or leave empty to omit this equipment.
+  boots: ''
+  # Set the NPC hand material or leave empty to omit this equipment.
+  hand: ''
+  # Set the NPC offhand material or leave empty to omit this equipment.
+  offhand: ''
+  # Set an optional gesture such as wave or point on compatible actors.
+  emote: none
+  # Enter an installed MythicMobs model ID or leave empty.
+  mythic: ''
+  # Add companion entities using TYPE Name, for example SHEEP Snow.
+  companions: []
+# Choose which playback controls are available.
+controls:
+  # Allow ordinary stages to be skipped. Required objectives still block skipping.
+  skip: false
+  # Allow the player to pause and resume the session.
+  pause: true
+  # End the lesson when the viewer starts sneaking.
+  sneak-stop: false
+  # Limit the session length in seconds. Use 0s for no time limit.
+  timeout: 600s
+  # Show a confirmation before skipping an eligible stage.
+  confirm-skip: true
+  # Set the default playback multiplier between 0.25 and 4.
+  speed: 1.0
+# Choose what to grant on a successful completion.
+reward:
+  # Grant the configured reward after successful completion.
+  enabled: false
+  # Limit the reward to the first successful completion.
+  once: true
+  # Set a nonnegative amount for the selected economy provider.
+  money: 0.0
+  # Set the amount of experience to grant.
+  xp: 0
+  # Set the receipt message. Use /n to start another line.
+  message: '&aReward received!/n&7Thanks, {player}.'
+  # Enter console reward commands only from trusted sources.
+  commands: []
+  # Enter a named pool from rewards/pools.yml or leave empty.
+  pool: ''
+  # Set the number of distinct pool entries to select.
+  pick: 0
+  # Let the player pick a reward from the available options.
+  choose: false
+  # Choose once, daily, weekly or always.
+  period: once
+  # List checks that must pass before this section can run.
+  conditions: []
+  # Show a temporary item animation when granting rewards.
+  animation: false
+  # Select the configured Vault or PlayerPoints provider.
+  currency: vault
+  # Cap the number of item stacks granted. Zero removes the cap.
+  limit: 0
+  # Enter the payout probability from 0 to 100 percent.
+  chance: 100.0
+  # Set the optional permission for this reward.
+  permission: ''
+# Group related lessons in /tutorial categories.
+category: General
+# Keep this lesson private until /hg publish validates it.
+draft: false
+# Publishing increments this revision number.
+revision: 1
+# Offer to resume the last saved stage on reconnect.
+resume: true
+# List checks that must pass before this section can run.
+conditions: []
+# Define actions for each lifecycle event.
+actions:
+  # List actions to run when the lesson begins.
+  start: []
+  # List actions to run after the final stage succeeds.
+  complete: []
+  # List actions to run on an interrupted session.
+  stop: []
+# Match an event such as command spawn to suggest this lesson.
+recommend: ''
+# Enter a cuboid or supported region identifier if required.
+region: ''
+# Use a temporary inventory for training. Use an isolated build area.
+practice: false
+# Add practice supplies in the form MATERIAL amount.
+practice-items:
+# Entry 1 for practice-items. Keep entries in the intended order.
+- IRON_PICKAXE 1
+# Entry 2 for practice-items. Keep entries in the intended order.
+- STONE 32
+# Allow a party leader to start this lesson for the group.
+party: false
+# Request the configured resource pack for this lesson.
+pack: false

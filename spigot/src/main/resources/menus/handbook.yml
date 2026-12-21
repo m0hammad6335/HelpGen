@@ -1,0 +1,109 @@
+# /hg config get handbook  |  /hg menu > handbook
+# Set the visible title. Use & codes for colors.
+title: '&3HelpGen • Docs'
+# Set the public course for players without administrative access.
+player-lesson: docs_player
+# Set the title of the operator command reference.
+help-title: '&3HelpGen • Handbook'
+# Use one command and a description per line, separated by an em dash.
+commands:
+- '/tutorial docs — choose an interactive documentation course'
+- '/hg lab view — open a personal View draft'
+- '/hg lab spect — prepare a camera exercise'
+- '/hg lab npc — start a guide exercise'
+# Edit the description after the dash. The command is suggested in chat.
+- /hg menu — open the admin dashboard
+# Edit the description after the dash. The command is suggested in chat.
+- /hg spect create tour — create a camera tour with an intro
+# Edit the description after the dash. The command is suggested in chat.
+- /hg view create hints — create floating text
+# Edit the description after the dash. The command is suggested in chat.
+- /hg npc create route — create a walking guide
+# Edit the description after the dash. The command is suggested in chat.
+- /hg spect loc tour intro — save your location and look
+# Edit the description after the dash. The command is suggested in chat.
+- /hg spect frame tour intro 1 0.5s — fly from here to the next pose
+# Edit the description after the dash. The command is suggested in chat.
+- /hg spect text tour intro 1 5s Hello {player} — set a caption
+# Edit the description after the dash. The command is suggested in chat.
+- /hg spect set tour steps.intro.motion ARC_UP — change motion
+# Edit the description after the dash. The command is suggested in chat.
+- /hg npc add route exit 2 — append a stage
+# Edit the description after the dash. The command is suggested in chat.
+- /hg npc wand route intro — left-click route points, sneak to undo
+# Edit the description after the dash. The command is suggested in chat.
+- /hg npc swap route intro 2 — swap stage positions
+# Edit the description after the dash. The command is suggested in chat.
+- /hg npc reward route — copy 18 items per page, then enable rewards
+# Edit the description after the dash. The command is suggested in chat.
+- /hg view set hints view.anchor top-right — follow the camera
+# Edit the description after the dash. The command is suggested in chat.
+- /hg config set settings.aliases learn|guide — add player commands
+# Edit the description after the dash. The command is suggested in chat.
+- /hg config — edit every setting, including storage and menu
+# Edit the description after the dash. The command is suggested in chat.
+- /hg spect preview tour — test without rewards
+# Edit the description after the dash. The command is suggested in chat.
+- /tutorial — browse published tutorials
+# Edit the description after the dash. The command is suggested in chat.
+- /tutorial stop — restore game mode and location
+# Edit the description after the dash. The command is suggested in chat.
+- /hg timeline tour — edit stage order and preview individual stages
+# Edit the description after the dash. The command is suggested in chat.
+- /hg template survival starter — build a draft lesson
+# Edit the description after the dash. The command is suggested in chat.
+- /hg publish starter — validate and publish a draft
+# Edit the description after the dash. The command is suggested in chat.
+- /hg toolbox starter intro — receive the nine editing tools
+# Edit the description after the dash. The command is suggested in chat.
+- /hg undo — recover the previous configuration
+# Edit the description after the dash. The command is suggested in chat.
+- /tutorial progress — see progress and mailbox
+# Edit the description after the dash. The command is suggested in chat.
+- /tutorial access — customize effects and motion
+# Edit the description after the dash. The command is suggested in chat.
+- /hg view task hints intro 1 command /tutorial progress — require an exact command
+# Edit the description after the dash. The command is suggested in chat.
+- /hg view task hints intro 2 visit @here 2 — capture a destination
+# Edit the description after the dash. The command is suggested in chat.
+- /hg view task hints intro 3 open CHEST @target — bind the targeted chest
+# Edit the description after the dash. The command is suggested in chat.
+- /hg view task hints intro 4 open ANVIL @target — bind a real anvil
+# Edit the description after the dash. The command is suggested in chat.
+- /hg reload — validate and reload every settings file
+# Edit the description after the dash. The command is suggested in chat.
+- /hg lang en — choose a server language as OP
+# Edit the description after the dash. The command is suggested in chat.
+- /hg config append settings.aliases lessons — add a list entry
+# Set description here.
+description: '&7Guided lessons and three authoring labs'
+# Configure spect below.
+spect:
+  # Choose the published course ID linked to this button.
+  lesson: docs_spect
+  # Choose a valid item material such as COMPASS.
+  icon: ENDER_EYE
+  # Set the visible name. Use & formatting codes for colors.
+  name: '&bHelpGen • SPECT'
+  # Use a unique zero-based slot in the corresponding menu or navigation row.
+  slot: 13
+# Set the position and appearance of floating text.
+view:
+  # Choose the published course ID linked to this button.
+  lesson: docs_view
+  # Enter an item or block such as block CRAFTING_TABLE, or leave empty.
+  icon: NAME_TAG
+  # Set the visible name. Use & formatting codes for colors.
+  name: '&bHelpGen • VIEW'
+  # Use a unique zero-based slot in the corresponding menu or navigation row.
+  slot: 15
+# Configure the guide, walking behavior, equipment and dialogue.
+npc:
+  # Choose the published course ID linked to this button.
+  lesson: docs_npc
+  # Choose a valid item material such as COMPASS.
+  icon: VILLAGER_SPAWN_EGG
+  # Set the visible name. Use & formatting codes for colors.
+  name: '&bHelpGen • NPC'
+  # Use a unique zero-based slot in the corresponding menu or navigation row.
+  slot: 11

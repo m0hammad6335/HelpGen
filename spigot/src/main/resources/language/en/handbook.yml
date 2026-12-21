@@ -1,0 +1,80 @@
+# handbook.title • Preserve the arguments and command identifiers.
+title: '&8HelpGen &c◆ &8Docs'
+# handbook.description • Preserve the arguments and command identifiers.
+description: '&7Practice, build and validate three lessons.'
+# handbook.help • Preserve the arguments and command identifiers.
+help: '&8HelpGen &c• &8Commands'
+# handbook.tip-3 • Preserve the arguments and command identifiers.
+tip-3: 'open the admin dashboard'
+# handbook.tip-4 • Preserve the arguments and command identifiers.
+tip-4: 'create a camera tour with an intro'
+# handbook.tip-5 • Preserve the arguments and command identifiers.
+tip-5: 'create floating text'
+# handbook.tip-6 • Preserve the arguments and command identifiers.
+tip-6: 'create a walking guide'
+# handbook.tip-7 • Preserve the arguments and command identifiers.
+tip-7: 'save your location and look'
+# handbook.tip-8 • Preserve the arguments and command identifiers.
+tip-8: 'fly from here to the next pose'
+# handbook.tip-9 • Preserve the arguments and command identifiers.
+tip-9: 'set a caption'
+# handbook.tip-10 • Preserve the arguments and command identifiers.
+tip-10: 'change motion'
+# handbook.tip-11 • Preserve the arguments and command identifiers.
+tip-11: 'append a stage'
+# handbook.tip-12 • Preserve the arguments and command identifiers.
+tip-12: 'left-click route points, sneak to undo'
+# handbook.tip-13 • Preserve the arguments and command identifiers.
+tip-13: 'swap stage positions'
+# handbook.tip-14 • Preserve the arguments and command identifiers.
+tip-14: 'copy 18 items per page, then enable rewards'
+# handbook.tip-15 • Preserve the arguments and command identifiers.
+tip-15: 'follow the camera'
+# handbook.tip-16 • Preserve the arguments and command identifiers.
+tip-16: 'add player commands'
+# handbook.tip-17 • Preserve the arguments and command identifiers.
+tip-17: 'edit every setting, including storage and menu'
+# handbook.tip-18 • Preserve the arguments and command identifiers.
+tip-18: 'test without rewards'
+# handbook.tip-19 • Preserve the arguments and command identifiers.
+tip-19: 'browse published tutorials'
+# handbook.tip-20 • Preserve the arguments and command identifiers.
+tip-20: 'restore game mode and location'
+# handbook.tip-21 • Preserve the arguments and command identifiers.
+tip-21: 'edit stage order and preview individual stages'
+# handbook.tip-22 • Preserve the arguments and command identifiers.
+tip-22: 'build a draft lesson'
+# handbook.tip-23 • Preserve the arguments and command identifiers.
+tip-23: 'validate and publish a draft'
+# handbook.tip-24 • Preserve the arguments and command identifiers.
+tip-24: 'receive the nine editing tools'
+# handbook.tip-25 • Preserve the arguments and command identifiers.
+tip-25: 'recover the previous configuration'
+# handbook.tip-26 • Preserve the arguments and command identifiers.
+tip-26: 'see progress and mailbox'
+# handbook.tip-27 • Preserve the arguments and command identifiers.
+tip-27: 'customize effects and motion'
+# handbook.tip-28 • Preserve the arguments and command identifiers.
+tip-28: 'require an exact command'
+# handbook.tip-29 • Preserve the arguments and command identifiers.
+tip-29: 'capture a destination'
+# handbook.tip-30 • Preserve the arguments and command identifiers.
+tip-30: 'bind the targeted chest'
+# handbook.tip-31 • Preserve the arguments and command identifiers.
+tip-31: 'bind a real anvil'
+# handbook.tip-32 • Preserve the arguments and command identifiers.
+tip-32: 'validate and reload every settings file'
+# handbook.lang • Preserve the arguments and command identifiers.
+lang: 'Choose a server language as OP'
+# handbook.list • Preserve the arguments and command identifiers.
+list: 'Edit a single item without rewriting the list'
+# handbook.npc • Preserve the arguments and command identifiers.
+npc: '&6&lDocs &8· &fNPC'
+# handbook.spect • Preserve the arguments and command identifiers.
+spect: '&b&lDocs &8· &fSpect'
+# handbook.view • Preserve the arguments and command identifiers.
+view: '&d&lDocs &8· &fView'
+lab-0: 'Choose a guided documentation course'
+lab-1: 'Prepare a personal View draft'
+lab-2: 'Prepare a personal camera draft'
+lab-3: 'Prepare a personal NPC draft'

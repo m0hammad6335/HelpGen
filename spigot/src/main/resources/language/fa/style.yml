@@ -1,0 +1,48 @@
+# style.title • Preserve the arguments and command identifiers.
+title: '&8&l{0}'
+# style.name • Preserve the arguments and command identifiers.
+name: '&c◆ &f&l{0}'
+# style.lore • Preserve the arguments and command identifiers.
+lore: '&8┃ &f{0}'
+# style.action • Preserve the arguments and command identifiers.
+action: '&c› &fEntekhab kon'
+# style.edit • Preserve the arguments and command identifiers.
+edit: '&c› &fVirayesh kon'
+# style.open • Preserve the arguments and command identifiers.
+open: '&c› &fBaz kon'
+# style.filler • Preserve the arguments and command identifiers.
+filler: ' '
+# style.reward • Preserve the arguments and command identifiers.
+reward: '&7Chap baraye virayesh &8· &cRast baraye hazf'
+# style.index • Preserve the arguments and command identifiers.
+index: '&6&l{0} &8· &f{1}'
+# style.click • Preserve the arguments and command identifiers.
+click: '&cEntekhab'
+# style.refresh • Preserve the arguments and command identifiers.
+refresh: '&cBarresi va bazkhanie fileha'
+# style.close • Preserve the arguments and command identifiers.
+close: '&cBastane menu'
+# style.next • Preserve the arguments and command identifiers.
+next: '&cSafheye badi'
+# style.previous • Preserve the arguments and command identifiers.
+previous: '&cSafheye ghabli'
+# style.back • Preserve the arguments and command identifiers.
+back: '&cMenuye ghabli'
+# style.start • Preserve the arguments and command identifiers.
+start: '&cShoroo dars'
+# style.new • Preserve the arguments and command identifiers.
+new: '&cEsme jadid benevis'
+# style.switch • Preserve the arguments and command identifiers.
+switch: '&cAvaz kardane vaziyat'
+# style.language • Preserve the arguments and command identifiers.
+language: '&cEntekhab in zaban'
+# style.home-studio • Preserve the arguments and command identifiers.
+home-studio: '&7Dars besaz va ghabl az enteshar test kon./n&6▸ &fAbzare Studio ro baz kon'
+# style.home-settings • Preserve the arguments and command identifiers.
+home-settings: '&7Tanzimat ro be tafkik bebin./n&b▸ &fYek bakhsh entekhab kon'
+# style.home-workflows • Preserve the arguments and command identifiers.
+home-workflows: '&7Chand dastoor ro ba ham ejra kon./n&e▸ &fZanjireha ro bebin'
+# style.home-help • Preserve the arguments and command identifiers.
+home-help: '&7Mesalhaye amade ro bebin./n&b▸ &fRahnama ro baz kon'
+# style.home-reload • Preserve the arguments and command identifiers.
+home-reload: '&7Avval fileha barresi mishan./n&c▸ &fTaghirat ro emal kon'

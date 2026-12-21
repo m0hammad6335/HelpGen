@@ -1,0 +1,5 @@
+# A new server installs only the documentation curriculum.
+# IDs must be unique across modes. The handbook links each route to its ID.
+spect: [docs_spect]
+view: [docs_view, docs_player]
+npc: [docs_npc]

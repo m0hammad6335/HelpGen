@@ -1,0 +1,734 @@
+# Shared operator curriculum. Each gate needs an observed action or a correct answer.
+dashboard:
+  duration: 4s
+  lines:
+    - "&c&l01 &8• &fWelcome, {player}. Run /hg menu"
+    - "&7Find the three lesson types. Close the dashboard with Escape to continue."
+  options:
+    mode: view
+    tasks:
+      - command /hg menu => Run /hg menu
+      - menu home => Wait for the HelpGen dashboard.
+      - exit home => Press Escape to return to the game.
+settings:
+  duration: 4s
+  lines:
+    - "&c&l02 &8• &fOpen /hg menu again. Choose Settings, the comparator in row two."
+    - "&7Look at the configuration sections, then close Settings with Escape."
+  options:
+    mode: view
+    tasks:
+      - command /hg menu => Run /hg menu
+      - menu home => Open the dashboard.
+      - button home 16 => Click the Configuration comparator.
+      - menu editor => Look for the configuration sections.
+      - exit editor => Close the Settings window with Escape.
+commands:
+  duration: 4s
+  lines:
+    - "&c&l03 &8• &fUse /hg help to see examples. Click a command to suggest it in chat."
+    - "&7Tab moves through arguments. Brackets describe the next value. Enter runs a finished command."
+  options:
+    mode: view
+    tasks:
+      - command /hg help => Run /hg help
+      - menu help => Read a command example.
+      - exit help => Press Escape to leave the command guide.
+catalog:
+  duration: 4s
+  lines:
+    - "&c&l04 &8• &fUse /tutorial to browse published lessons. Close it without starting another run."
+    - "&7Open /tutorial progress and click the Accessibility lever at the bottom."
+  options:
+    mode: view
+    tasks:
+      - command /tutorial => Open /tutorial
+      - menu catalog => Find the current lesson in the catalog.
+      - exit catalog => Close the catalog.
+      - command /tutorial progress => Run /tutorial progress
+      - menu progress => Find the lever on the bottom row.
+      - button progress 51 => Click Accessibility.
+      - menu access => Review sound, motion, shake and effects.
+      - exit access => Close Accessibility.
+controls:
+  duration: 4s
+  lines:
+    - "&c&l05 &8• &fPause with /tutorial pause and continue with /tutorial resume"
+    - "&7Use /tutorial speed 1.5 to adjust playback. Use /tutorial restart to begin again."
+    - "&7An allowed skip may need /tutorial confirm. A required task still blocks the skip."
+  options:
+    mode: view
+    question: A required chest is unopened
+    answers:
+      - Confirm a skip
+      - Complete the chest task
+      - Increase playback speed
+    correct: 2
+    failure: retry
+studio:
+  duration: 4s
+  lines:
+    - "&c&l06 &8• &fOpen /hg menu and click the nether star for Studio tools."
+    - "&7Find the template, search and history tools. Close Studio without running one."
+  options:
+    mode: view
+    tasks:
+      - command /hg menu => Run /hg menu
+      - menu home => Open the dashboard.
+      - button home 4 => Click the Studio tools star.
+      - menu studio => Find the authoring tools.
+      - exit studio => Close Studio with Escape.
+drafts:
+  duration: 4s
+  lines:
+    - "&c&l07 &8• &fCreate a floating lesson with /hg view create lab_{author}"
+    - "&7For a private first draft, use /hg lab view to prepare a private draft."
+    - "&7Another option is /hg template survival lab_{author}. These are examples. No file changes are needed here."
+  options:
+    mode: view
+    question: Keep a lesson unpublished
+    answers:
+      - Enable rewards
+      - Set draft to true
+      - Raise its menu slot
+    correct: 2
+    failure: retry
+create:
+  duration: 4s
+  lines:
+    - "&c&l08 &8• &fOpen the View browser with /hg view. Find Create on the bottom row."
+    - "&7Click Create, then cancel the chat prompt. Keep the live catalog unchanged."
+  options:
+    mode: view
+    tasks:
+      - command /hg view => Run /hg view
+      - menu modes => Find the emerald at the bottom.
+      - button modes 49 => Click Create to see the name prompt.
+      - exit modes => Wait for the chat prompt.
+      - menu home => Type the displayed cancel word in chat to return to the dashboard.
+      - exit home => Press Escape to return to the game.
+stages:
+  duration: 4s
+  lines:
+    - "&c&l09 &8• &fNew lessons begin with intro. Add the next step with /hg view add lab_{author} chest 2"
+    - "&7Capture a destination using loc. Use swap to exchange positions and remove to delete a step."
+    - "&7Open your own lesson timeline and click the paper in the first row to inspect its captions."
+  options:
+    mode: view
+    tasks:
+      - command /hg timeline {name} => Run /hg timeline {name}
+      - menu timeline => Find the first row of the timeline.
+      - button timeline 3 => Click the paper in row one.
+      - menu editor => Inspect the numbered captions.
+      - exit editor => Press Escape to close the caption editor.
+captions:
+  duration: 4s
+  lines:
+    - "&c&l10 &8• &fWrite the first timed line with /hg view text lab_{author} intro 1 4s Welcome"
+    - "&7The first caption is 1. Replace it with the same index, or use 0s to delete and renumber."
+    - "&7Display channels include chat, title, action bar, boss bar and floating text."
+  options:
+    mode: view
+    question: Half a second in a caption
+    answers:
+      - 0.5s
+      - 500ms
+      - 10 ticks
+    correct: 1
+    failure: retry
+view:
+  duration: 4s
+  lines:
+    - "&c&l11 &8• &fUse front for a label that follows the player, or fixed for a world location."
+    - "&7Use top-left or top-right for a corner. A follow interval of one tick keeps movement responsive."
+    - "&7Inspect the View defaults for distance, height, side, scale, layers, animation and visibility."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg config get presets.view.view => Run /hg config get presets.view.view
+view_tools:
+  duration: 4s
+  lines:
+    - "&c&l12 &8• &fThe block anchor sits above a block. Orbit circles the viewer."
+    - "&7Smart labels move in front of obstructions. Fade distance, icons and billboard style depend on display support."
+    - "&7Interactive labels can open controls. Change the anchor with /hg view set lab_{author} view.anchor top-right"
+  options:
+    mode: view
+    question: A sign over a block
+    answers:
+      - front
+      - top-left
+      - block
+    correct: 3
+    failure: retry
+camera:
+  duration: 4s
+  lines:
+    - "&c&l13 &8• &fThis is a fixed Spect shot. Movement and free look are locked."
+    - "&7Set camera.return to restore the starting position. Hide the scoreboard and keyed boss bars during playback."
+    - "&7Inspect the Spect camera settings from this shot."
+  options:
+    mode: spect
+    camera-lock: "true"
+    allow-look: "false"
+    tasks:
+      - applied /hg config get presets.spect.camera => Run /hg config get presets.spect.camera
+frames:
+  duration: 4s
+  lines:
+    - "&c&l14 &8• &fStand at the final pose for /hg spect loc tour intro"
+    - "&7Move to the starting pose for /hg spect frame tour intro 1 2.5s"
+    - "&7A frame travels to the next frame. The final frame travels to the stage destination. Use 0s to delete."
+  options:
+    mode: view
+    question: Where does the last frame end?
+    answers:
+      - At spawn
+      - At the stage location
+      - At frame one
+    correct: 2
+    failure: retry
+cinema:
+  duration: 4s
+  lines:
+    - "&c&l15 &8• &fTry SMOOTH, ARC_UP or SWEEP_RIGHT. Tune frame speed, pause, amplitude and cues."
+    - "&7Orbit and track keep a subject in view. Zoom, shake and transitions change the shot. Bars need the resource pack."
+    - "&7Start a preview outside this course. Use /hg director for live refresh, jumps, seeks and speed."
+  options:
+    mode: view
+    question: Inspect a route with particles
+    answers:
+      - /hg pathpreview tour intro
+      - /hg publish tour
+      - /hg database migrate
+    correct: 1
+    failure: retry
+guide_click:
+  duration: 4s
+  lines:
+    - "&c&l16 &8• &fRight-click the guide itself. Clicking the air does not advance this line."
+    - "&7Right-click the guide again. Enable npc.require-click for every caption, or npc-click for one stage."
+  options:
+    mode: npc
+    npc-click: "true"
+actors:
+  duration: 4s
+  lines:
+    - "&c&l17 &8• &fSet the guide start with /hg npc set route npc.spawn @here"
+    - "&7Use a villager, another living mob, or a supported player model. Configure its name, skin, equipment and scale."
+    - "&7Adjust label height, dialogue style, companions and emotes. Inspect the NPC defaults now."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg config get presets.npc.npc => Run /hg config get presets.npc.npc
+recording:
+  duration: 4s
+  lines:
+    - "&c&l18 &8• &fUse the route wand to add waypoints. Sneak and left-click to undo the last point."
+    - "&7For a recorded walk, start at the first stop with /hg npc record route start"
+    - "&7Walk to the new stop and save with /hg npc record route save repair. Recorded speed preserves the sample timing."
+  options:
+    mode: view
+    question: Keep the guide near its viewer
+    answers:
+      - Raise caption opacity
+      - Set npc.wait-distance
+      - Disable chat
+    correct: 2
+    failure: retry
+commands_lab:
+  duration: 4s
+  lines:
+    - "&c&l19 &8• &fMake a command mandatory with /hg view task lab_{author} chest 1 command /tutorial history"
+    - "&7Run that player command now, inspect your history and return to the game."
+  options:
+    mode: view
+    tasks:
+      - command /tutorial history => Run /tutorial history
+      - menu progress => Inspect the history screen.
+      - exit progress => Close the history screen with Escape.
+chest:
+  duration: 4s
+  lines:
+    - "&c&l20 &8• &fA chest lesson needs two ordered tasks. The first is open CHEST. The second is close CHEST."
+    - "&7For one specific chest, look at it and add @target to both rules. Example for the first rule follows."
+    - "&f/hg view task lab_{author} chest 2 open CHEST @target"
+    - "&7For this practice step, open any real chest and close it. Leave the contents untouched."
+  options:
+    mode: view
+    tasks:
+      - open CHEST => Open a real chest in the world.
+      - close CHEST => Press Escape to close that chest.
+anvil:
+  duration: 4s
+  lines:
+    - "&c&l21 &8• &fUse open ANVIL and close ANVIL for an anvil. The same pattern works with a crafting table."
+    - "&7Use a real anvil now. You do not need to rename an item or spend experience."
+  options:
+    mode: view
+    tasks:
+      - open ANVIL => Open an anvil in the world.
+      - close ANVIL => Close the anvil.
+targets:
+  duration: 4s
+  lines:
+    - "&c&l22 &8• &fA visit rule uses world, X, Y, Z and radius. Capture your feet with visit @here 3."
+    - "&7Use 3* break STONE for three blocks. Other tasks check crafting, pickup, inventory, worn items, regions and kills."
+    - "&7Use an ordered task list for multiple conditions. Add hints to explain the next action."
+  options:
+    mode: view
+    question: Bind a task to one chest
+    answers:
+      - open CHEST
+      - click CHEST
+      - open CHEST @ world 10 64 12
+    correct: 3
+    failure: retry
+menu_rules:
+  duration: 4s
+  lines:
+    - "&c&l23 &8• &fThe first lab used command /hg menu, then menu home, then exit home."
+    - "&7For a specific button, add button home 16 before menu editor. Use the logical button ID, even in centered menus."
+    - "&7Use applied for a successful admin command. Use command for the exact typed command and arguments."
+  options:
+    mode: view
+    question: Require a Settings button click
+    answers:
+      - button home 16
+      - menu home
+      - exit editor
+    correct: 1
+    failure: retry
+questions:
+  duration: 4s
+  lines:
+    - "&c&l24 &8• &fAdd a question and answers, then choose a one-based correct number. Use zero for open choices."
+    - "&7Use branches for answer destinations, next for a fixed link, and end to finish a route."
+    - "&7Set a deadline and use failure to retry, stop or visit a named stage. If you close a quiz, use /tutorial answer 2"
+  options:
+    mode: view
+    question: Repeat a failed question
+    answers:
+      - "next: end"
+      - "failure: retry"
+      - "correct: 0"
+    correct: 2
+    failure: retry
+events:
+  duration: 4s
+  lines:
+    - "&c&l25 &8• &fLesson actions run at start, complete and stop. A stage can run actions on enter, finish and fail."
+    - "&7Conditions filter who may begin or receive a reward. Review commands before giving them console privileges."
+    - "&7Practice mode swaps inventory temporarily. Use a dedicated test area because block rollback stays in memory."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg config get presets.stage.actions => Run /hg config get presets.stage.actions
+rewards:
+  duration: 4s
+  lines:
+    - "&c&l26 &8• &fUse /hg timeline {name} and click Editor on the bottom row."
+    - "&7Choose Rewards. Review the item slots, money and enable switch. Leave the course settings unchanged."
+  options:
+    mode: view
+    tasks:
+      - command /hg timeline {name} => Run /hg timeline {name}
+      - menu timeline => Open this course timeline.
+      - button timeline 49 => Click Editor on the bottom row.
+      - menu editor => Find the gold ingot.
+      - button editor 49 => Click Rewards.
+      - menu rewards => Inspect the reward editor.
+      - exit rewards => Close Rewards with Escape.
+pools:
+  duration: 4s
+  lines:
+    - "&c&l27 &8• &fEach reward page holds 18 items. Set XP, money, reward commands or a weighted item pool."
+    - "&7Choose a payout chance and period. Pick limits the pool draw. Choose lets the player select an item later."
+    - "&7A stage reward pool can pay once per run. Use the mailbox for saved choices and overflow."
+  options:
+    mode: view
+    tasks:
+      - command /tutorial rewards => Run /tutorial rewards
+      - menu mailbox => Review your stored rewards.
+      - exit mailbox => Press Escape to close the mailbox.
+files:
+  duration: 4s
+  lines:
+    - "&c&l28 &8• &fCopy a template from help/npc, help/spect or help/view. Use a unique lowercase file name."
+    - "&7Edit defaults before creating lessons. Review menus, messages, playback, rewards, players, database and editor files."
+    - "&7After a file edit use /hg reload. Use /hg config get to inspect a value without changing it."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg config get menu.filler => Run /hg config get menu.filler
+lists:
+  duration: 4s
+  lines:
+    - "&c&l29 &8• &fRight-click a list in Settings to edit a single entry. Append, insert, replace, move and remove use the same paths."
+    - "&7Update the catalog title, row count and filler in menus/tutorial.yml. Screen overrides live in menus/interface.yml."
+    - "&7A custom command alias belongs to a lesson or to settings.aliases for the player menu."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg config get settings.aliases => Run /hg config get settings.aliases
+language:
+  duration: 4s
+  lines:
+    - "&c&l30 &8• &fThe server interface uses language/en. Copy translated entries to a language folder such as language/fa."
+    - "&7An operator changes the interface with /hg lang en. Players choose caption translations with /tutorial language en"
+    - "&7Keep placeholders intact. The small-caps setting changes presentation without changing command syntax."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg config get settings.language => Run /hg config get settings.language
+workflows:
+  duration: 4s
+  lines:
+    - "&c&l31 &8• &fUse Workflows to run saved HelpGen commands in order. Review each action first."
+    - "&7Define named sequences in commands/workflows.yml. Begin player commands with tutorial. Nested workflows are blocked."
+  options:
+    mode: view
+    tasks:
+      - command /hg menu => Run /hg menu
+      - menu home => Open the dashboard.
+      - button home 26 => Click Workflows in the lower right.
+      - menu workflows => Inspect the available sequences.
+      - exit workflows => Close the menu without executing a sequence.
+editing:
+  duration: 4s
+  lines:
+    - "&c&l32 &8• &fUse copy and paste for a lesson or stage. Duplicate creates a fresh ID. Export writes a portable YAML file."
+    - "&7Import with a new ID and here to offset poses. Use favorite to bookmark a field and search to find it again."
+    - "&7Timeline swaps two selected stage books. The toolbox contains nine tools, so keep nine inventory slots free."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg search view.follow-ticks => Run /hg search view.follow-ticks
+release:
+  duration: 4s
+  lines:
+    - "&c&l33 &8• &fValidate before publishing. Check the stage order, world locations, branch targets and payout rules."
+    - "&7Use draft to withdraw a lesson. Use publish to validate it and increment its revision."
+    - "&7Undo and redo restore configuration snapshots. Use history and rollback for a particular lesson revision."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg validate {name} => Run /hg validate {name}
+storage:
+  duration: 4s
+  lines:
+    - "&c&l34 &8• &fPlayer records use YAML in the local data folder by default. A server can select another storage engine."
+    - "&7Back up player records and settings separately. Check drivers, database access and destination conflicts before migration."
+    - "&7Use /hg database migrate only during planned maintenance. Inspect the active driver type without exposing credentials."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg config get storage.type => Run /hg config get storage.type
+services:
+  duration: 4s
+  lines:
+    - "&c&l35 &8• &fOptional integrations add skins, regions, groups, custom items, provider mobs, economies and placeholders."
+    - "&7Citizens can provide player models. PlaceholderAPI can show progress. Vault or PlayerPoints can deliver currency."
+    - "&7Use shared storage for network handoff. Keep the optional local web editor token private."
+  options:
+    mode: view
+    question: Where should a web token go?
+    answers:
+      - Only to the authorized operator
+      - Public chat
+      - A lesson caption
+    correct: 1
+    failure: retry
+extensions:
+  duration: 4s
+  lines:
+    - "&c&l36 &8• &fJava extensions can listen to lesson events, register named actions and objectives, or send progress signals."
+    - "&7Skript can start a lesson and listen for completion. Optional providers must be installed before using their features."
+    - "&7Use a player UUID for live controls. Verify the same player, stage and target before awarding credit."
+  options:
+    mode: view
+    question: Credit a location-bound task
+    answers:
+      - Accept any player in the world
+      - Check the player, world and target
+      - Use the menu title alone
+    correct: 2
+    failure: retry
+teams:
+  duration: 4s
+  lines:
+    - "&c&l37 &8• &fPlayers can invite a partner with /tutorial party invite Steve"
+    - "&7The partner accepts. The leader runs /tutorial party start <id> on a co-op lesson. Shared progress requires a matching lesson and stage."
+    - "&7Use recommendations for repeated failed actions. Players can decline suggestions and toggle auto-start."
+  options:
+    mode: view
+    question: Share a party objective
+    answers:
+      - Any online player
+      - Any party in the world
+      - Same lesson and stage
+    correct: 3
+    failure: retry
+reports:
+  duration: 4s
+  lines:
+    - "&c&l38 &8• &fAnalytics reports starts, completions, skipped stages, failed attempts, duration and exits."
+    - "&7Performance reports sessions, actor count, average execution time, memory and storage latency. Inspect both now."
+  options:
+    mode: inherit
+    tasks:
+      - applied /hg analytics {name} => Run /hg analytics {name}
+      - applied /hg performance => Run /hg performance
+workshop_quiz:
+  duration: 4s
+  lines:
+    - "&c&l39 &8• &fWorkshop check. A workshop must require opening one specific chest and returning to the game."
+    - "&7Keep the lesson in draft while testing. Check both the wrong chest and the correct one before publishing."
+    - "&7Once this course ends, preview a draft without payouts and verify both paths."
+  options:
+    mode: view
+    question: Which pair completes the lab?
+    answers:
+      - menu home, exit home
+      - open CHEST @target, close CHEST @target
+      - open CHEST, wait 5s
+    correct: 2
+    failure: retry
+view_lab:
+  duration: 5s
+  lines:
+    - "&c&l40 &8• &fFloating workshop &8· &fCreate your workspace"
+    - "&7Your two-stage draft stays hidden. The same account can resume it later. Set its catalog title and category."
+  options:
+    mode: view
+    tasks:
+      - applied /hg lab view => /hg lab view
+      - applied /hg view set lab_view_{author} menu.title Floating workshop => /hg view set lab_view_{author} menu.title Floating workshop
+      - applied /hg view set lab_view_{author} category Workshop => /hg view set lab_view_{author} category Workshop
+panel:
+  duration: 5s
+  lines:
+    - "&c&l41 &8• &fFrame your first caption"
+    - "&7Use a left anchor with an eye-relative offset. Turn and walk during preview to check the margin."
+  options:
+    mode: view
+    tasks:
+      - applied /hg view set lab_view_{author} view.anchor top-left => /hg view set lab_view_{author} view.anchor top-left
+      - applied /hg view set lab_view_{author} view.distance 2.5 => /hg view set lab_view_{author} view.distance 2.5
+      - applied /hg view set lab_view_{author} view.side 0.2 => /hg view set lab_view_{author} view.side 0.2
+      - applied /hg view set lab_view_{author} view.height -0.15 => /hg view set lab_view_{author} view.height -0.15
+      - applied /hg view set lab_view_{author} view.smooth-ticks 1 => /hg view set lab_view_{author} view.smooth-ticks 1
+palette:
+  duration: 5s
+  lines:
+    - "&c&l42 &8• &fBuild a readable panel"
+    - "&7Choose a dark RGB panel. Alpha changes transparency. A full sky channel keeps text visible underground."
+  options:
+    mode: view
+    tasks:
+      - applied /hg view set lab_view_{author} view.background true => /hg view set lab_view_{author} view.background true
+      - "applied /hg view set lab_view_{author} view.background-color #151C30 => /hg view set lab_view_{author} view.background-color #151C30"
+      - applied /hg view set lab_view_{author} view.background-opacity 185 => /hg view set lab_view_{author} view.background-opacity 185
+      - applied /hg view set lab_view_{author} view.block-light 12 => /hg view set lab_view_{author} view.block-light 12
+      - applied /hg view set lab_view_{author} view.sky-light 15 => /hg view set lab_view_{author} view.sky-light 15
+typography:
+  duration: 5s
+  lines:
+    - "&c&l43 &8• &fSize and align the label"
+    - "&7Scale both axes independently. Shadow adds contrast. Keep see-through off to respect walls."
+  options:
+    mode: view
+    tasks:
+      - applied /hg view set lab_view_{author} view.scale 0.7 => /hg view set lab_view_{author} view.scale 0.7
+      - applied /hg view set lab_view_{author} view.scale-x 1.1 => /hg view set lab_view_{author} view.scale-x 1.1
+      - applied /hg view set lab_view_{author} view.scale-y 1.0 => /hg view set lab_view_{author} view.scale-y 1.0
+      - applied /hg view set lab_view_{author} view.shadow true => /hg view set lab_view_{author} view.shadow true
+      - applied /hg view set lab_view_{author} view.alignment LEFT => /hg view set lab_view_{author} view.alignment LEFT
+      - applied /hg view set lab_view_{author} view.see-through false => /hg view set lab_view_{author} view.see-through false
+workbench:
+  duration: 5s
+  lines:
+    - "&c&l44 &8• &fRequire a real chest interaction"
+    - "&7An open event alone is insufficient. Pair it with close. Use @target when you want to bind a specific chest."
+  options:
+    mode: view
+    tasks:
+      - applied /hg view text lab_view_{author} intro 1 4s Open a chest and close it. => /hg view text lab_view_{author} intro 1 4s Open a chest and close it.
+      - applied /hg view task lab_view_{author} intro 1 open CHEST => /hg view task lab_view_{author} intro 1 open CHEST
+      - applied /hg view task lab_view_{author} intro 2 close CHEST => /hg view task lab_view_{author} intro 2 close CHEST
+      - applied /hg view set lab_view_{author} display.chat true => /hg view set lab_view_{author} display.chat true
+view_validate:
+  duration: 5s
+  lines:
+    - "&c&l45 &8• &fInspect and validate Floating workshop"
+    - "&7Check the saved stage, confirm its order, then validate. After class, preview with /hg view preview lab_view_{author}"
+  options:
+    mode: view
+    tasks:
+      - applied /hg view info lab_view_{author} intro => /hg view info lab_view_{author} intro
+      - applied /hg validate lab_view_{author} => /hg validate lab_view_{author}
+spect_lab:
+  duration: 5s
+  lines:
+    - "&c&l46 &8• &fCamera tour &8· &fCreate your workspace"
+    - "&7Your two-stage draft stays hidden. The same account can resume it later. Set its catalog title and category."
+  options:
+    mode: view
+    tasks:
+      - applied /hg lab spect => /hg lab spect
+      - applied /hg spect set lab_spect_{author} menu.title Camera tour => /hg spect set lab_spect_{author} menu.title Camera tour
+      - applied /hg spect set lab_spect_{author} category Workshop => /hg spect set lab_spect_{author} category Workshop
+cinema_pose:
+  duration: 5s
+  lines:
+    - "&c&l47 &8• &fChoose the first camera angle"
+    - "&7Stand at your first shooting position and look at the landmark. The first frame holds this pose and defines travel time."
+  options:
+    mode: view
+    tasks:
+      - applied /hg spect frame lab_spect_{author} intro 1 3s => /hg spect frame lab_spect_{author} intro 1 3s
+      - applied /hg spect set lab_spect_{author} steps.intro.frames.1.motion SMOOTHER => /hg spect set lab_spect_{author} steps.intro.frames.1.motion SMOOTHER
+      - applied /hg spect set lab_spect_{author} steps.intro.frames.1.pause 0.5s => /hg spect set lab_spect_{author} steps.intro.frames.1.pause 0.5s
+cinema_landing:
+  duration: 5s
+  lines:
+    - "&c&l48 &8• &fWalk to the ending shot before saving"
+    - "&7Move at least four blocks and face the destination. Save the arrival pose. Add an arc and adjust its height."
+  options:
+    mode: view
+    tasks:
+      - applied /hg spect loc lab_spect_{author} intro => /hg spect loc lab_spect_{author} intro
+      - applied /hg spect set lab_spect_{author} steps.intro.frames.1.motion ARC_UP => /hg spect set lab_spect_{author} steps.intro.frames.1.motion ARC_UP
+      - applied /hg spect set lab_spect_{author} steps.intro.amplitude 1.5 => /hg spect set lab_spect_{author} steps.intro.amplitude 1.5
+      - applied /hg spect text lab_spect_{author} intro 1 4s Welcome to the harbor! => /hg spect text lab_spect_{author} intro 1 4s Welcome to the harbor!
+cinema_lock:
+  duration: 5s
+  lines:
+    - "&c&l49 &8• &fLock the shot and restore the player"
+    - "&7A stationary target can hold the camera. The return option restores the viewer when the run ends."
+  options:
+    mode: view
+    tasks:
+      - applied /hg spect set lab_spect_{author} camera.lock true => /hg spect set lab_spect_{author} camera.lock true
+      - applied /hg spect set lab_spect_{author} camera.strict-lock true => /hg spect set lab_spect_{author} camera.strict-lock true
+      - applied /hg spect set lab_spect_{author} camera.allow-look false => /hg spect set lab_spect_{author} camera.allow-look false
+      - applied /hg spect set lab_spect_{author} camera.return true => /hg spect set lab_spect_{author} camera.return true
+      - applied /hg spect set lab_spect_{author} display.bossbar true => /hg spect set lab_spect_{author} display.bossbar true
+      - applied /hg spect set lab_spect_{author} display.color PURPLE => /hg spect set lab_spect_{author} display.color PURPLE
+cinema_finish:
+  duration: 5s
+  lines:
+    - "&c&l50 &8• &fAdd a final shot"
+    - "&7Walk to another lookout before capturing the final pose. Keep its transition subtle."
+  options:
+    mode: view
+    tasks:
+      - applied /hg spect loc lab_spect_{author} finish => /hg spect loc lab_spect_{author} finish
+      - applied /hg spect set lab_spect_{author} steps.finish.transition fade-in => /hg spect set lab_spect_{author} steps.finish.transition fade-in
+      - applied /hg spect text lab_spect_{author} finish 1 4s Your tour ends here. => /hg spect text lab_spect_{author} finish 1 4s Your tour ends here.
+spect_validate:
+  duration: 5s
+  lines:
+    - "&c&l51 &8• &fInspect and validate Camera tour"
+    - "&7Check the saved stage, confirm its order, then validate. After class, preview with /hg spect preview lab_spect_{author}"
+  options:
+    mode: view
+    tasks:
+      - applied /hg spect info lab_spect_{author} intro => /hg spect info lab_spect_{author} intro
+      - applied /hg validate lab_spect_{author} => /hg validate lab_spect_{author}
+npc_lab:
+  duration: 5s
+  lines:
+    - "&c&l52 &8• &fWalking mentor &8· &fCreate your workspace"
+    - "&7Your two-stage draft stays hidden. The same account can resume it later. Set its catalog title and category."
+  options:
+    mode: view
+    tasks:
+      - applied /hg lab npc => /hg lab npc
+      - applied /hg npc set lab_npc_{author} menu.title Walking mentor => /hg npc set lab_npc_{author} menu.title Walking mentor
+      - applied /hg npc set lab_npc_{author} category Workshop => /hg npc set lab_npc_{author} category Workshop
+mentor:
+  duration: 5s
+  lines:
+    - "&c&l53 &8• &fChoose a real guide"
+    - "&7Stand on safe ground. Capture a fixed meeting point and choose a Villager that can accept right-clicks."
+  options:
+    mode: view
+    tasks:
+      - applied /hg npc set lab_npc_{author} npc.type VILLAGER => /hg npc set lab_npc_{author} npc.type VILLAGER
+      - applied /hg npc set lab_npc_{author} npc.spawn @here => /hg npc set lab_npc_{author} npc.spawn @here
+      - applied /hg npc set lab_npc_{author} npc.name Finley => /hg npc set lab_npc_{author} npc.name Finley
+      - applied /hg npc set lab_npc_{author} npc.scale 0.85 => /hg npc set lab_npc_{author} npc.scale 0.85
+      - applied /hg npc set lab_npc_{author} npc.label Harbor guide => /hg npc set lab_npc_{author} npc.label Harbor guide
+      - applied /hg npc set lab_npc_{author} npc.require-click true => /hg npc set lab_npc_{author} npc.require-click true
+route_start:
+  duration: 5s
+  lines:
+    - "&c&l54 &8• &fDraw a walking route"
+    - "&7Walk a few blocks and mark the first waypoint. Path points belong to the departure stage."
+  options:
+    mode: view
+    tasks:
+      - applied /hg npc path lab_npc_{author} intro clear => /hg npc path lab_npc_{author} intro clear
+      - applied /hg npc path lab_npc_{author} intro @here => /hg npc path lab_npc_{author} intro @here
+      - applied /hg npc set lab_npc_{author} npc.speed 2.5 => /hg npc set lab_npc_{author} npc.speed 2.5
+      - applied /hg npc set lab_npc_{author} npc.wait-distance 6 => /hg npc set lab_npc_{author} npc.wait-distance 6
+route_end:
+  duration: 5s
+  lines:
+    - "&c&l55 &8• &fWalk farther and capture the destination"
+    - "&7Keep the route clear of walls. The greeting needs a click. The final caption advances automatically."
+  options:
+    mode: view
+    tasks:
+      - applied /hg npc loc lab_npc_{author} finish => /hg npc loc lab_npc_{author} finish
+      - applied /hg npc text lab_npc_{author} intro 1 3s Click me to walk to the pier. => /hg npc text lab_npc_{author} intro 1 3s Click me to walk to the pier.
+      - applied /hg npc set lab_npc_{author} steps.finish.npc-click false => /hg npc set lab_npc_{author} steps.finish.npc-click false
+      - applied /hg npc text lab_npc_{author} finish 1 4s You reached the pier! => /hg npc text lab_npc_{author} finish 1 4s You reached the pier!
+mentor_prize:
+  duration: 5s
+  lines:
+    - "&c&l56 &8• &fPrepare a one-time completion reward"
+    - "&7Award five XP once. Preview never pays out. Test a real claim on a disposable account before opening access."
+  options:
+    mode: view
+    tasks:
+      - applied /hg npc set lab_npc_{author} reward.enabled true => /hg npc set lab_npc_{author} reward.enabled true
+      - applied /hg npc set lab_npc_{author} reward.once true => /hg npc set lab_npc_{author} reward.once true
+      - applied /hg npc set lab_npc_{author} reward.period once => /hg npc set lab_npc_{author} reward.period once
+      - applied /hg npc set lab_npc_{author} reward.xp 5 => /hg npc set lab_npc_{author} reward.xp 5
+npc_validate:
+  duration: 5s
+  lines:
+    - "&c&l57 &8• &fInspect and validate Walking mentor"
+    - "&7Check the saved stage, confirm its order, then validate. After class, preview with /hg npc preview lab_npc_{author}"
+  options:
+    mode: view
+    tasks:
+      - applied /hg npc info lab_npc_{author} intro => /hg npc info lab_npc_{author} intro
+      - applied /hg validate lab_npc_{author} => /hg validate lab_npc_{author}
+final_review:
+  duration: 5s
+  lines:
+    - "&c&l58 &8• &fInspect your three finished drafts"
+    - "&7All remain private. When ready, preview each draft and use /hg publish <id> only after testing controls and rewards."
+  options:
+    mode: view
+    tasks:
+      - applied /hg list => /hg list
+      - applied /hg validate => /hg validate
+finish:
+  duration: 6s
+  lines:
+    - "&a&lGraduation &8• &fYour three drafts are ready to preview."
+    - "&7Use /hg view preview lab_view_{author}, then repeat with spect and npc."
+    - "&7Review settings with /hg config and the Java integration guide in docs/develop."
+  options:
+    mode: view
+    question: Which sequence safely opens a lesson?
+    answers:
+      - Publish immediately
+      - Validate, preview, test, then publish
+      - Give everyone admin access
+    correct: 2
+    failure: retry

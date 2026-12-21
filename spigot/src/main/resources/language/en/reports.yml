@@ -1,0 +1,18 @@
+# Report format for list. Keep {0}.
+list: '&7Tutorials &8› &f{0}'
+# Report format for property. Keep {0}, {1}.
+property: '&7{0} &8› &f{1}'
+# Report format for recording. Keep {0}.
+recording: '&7Recorded poses &8› &f{0}'
+# Report format for revisions. Keep {0}.
+revisions: '&7Revisions &8› &f{0}'
+# Report format for pack. Keep {0}.
+pack: '&7Resource pack &8› &f{0}'
+# Report format for migrated. Keep {0}.
+migrated: '&aCopied and verified &f{0} &7records'
+# Report format for match. Keep {0}.
+match: '&8› &f{0}'
+# Report format for analytics. Keep {0}, {1}, {2}, {3}, {4}, {5}, {6}, {7}.
+analytics: '&f&l{0} &8• &7Starts &f{1} &8· &7Completed &a{2} &8(&f{3}%&8)/n&7Skipped &e{4} &8· &7Failed &c{5} &8· &7Average &f{6}s/n&7Exits by stage &8› &f{7}'
+# Report format for performance. Keep {0}, {1}, {2}, {3}, {4}.
+performance: '&7Sessions &f{0} &8· &7NPCs &f{1} &8· &7Average tick &b{2} µs/n&7JVM &f{3} MiB &8· &7Last storage write &f{4} ms'

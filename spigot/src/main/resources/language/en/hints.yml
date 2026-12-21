@@ -1,0 +1,68 @@
+# Tab suggestion for x.
+x: '[x]'
+# Tab suggestion for y.
+y: '[y]'
+# Tab suggestion for z.
+z: '[z]'
+# Tab suggestion for yaw.
+yaw: '[yaw]'
+# Tab suggestion for pitch.
+pitch: '[pitch]'
+# Tab suggestion for world.
+world: '[world]'
+# Tab suggestion for enter.
+enter: '[enter]'
+# Tab suggestion for name.
+name: '[name]'
+# Tab suggestion for stage.
+stage: '[stage]'
+# Tab suggestion for index.
+index: '[index]'
+# Tab suggestion for message.
+message: '[message]'
+# Tab suggestion for value.
+value: '[value]'
+# Tab suggestion for seconds.
+seconds: '[seconds]'
+# Tab suggestion for amount.
+amount: '[amount]'
+# Tab suggestion for key.
+key: '[key]'
+# Tab suggestion for text.
+text: '[text]'
+# Tab suggestion for url.
+url: '[url]'
+# Tab suggestion for revision.
+revision: '[revision]'
+# Tab suggestion for target.
+target: '[target]'
+# Tab suggestion for username.
+username: '[username]'
+# Tab suggestion for player.
+player: '[player]'
+# Tab suggestion for filter.
+filter: '[filter]'
+# Tab suggestion for position.
+position: '[position]'
+# Tab suggestion for command.
+command: '[command]'
+# Tab suggestion for material.
+material: '[material]'
+# Tab suggestion for radius.
+radius: '[radius]'
+# Tab suggestion for language.
+language: '[language]'
+# Tab suggestion for rule.
+rule: '[rule]'
+# Tab suggestion for query.
+query: '[query]'
+# Tab suggestion for format.
+format: '[format]'
+# Tab suggestion for number.
+number: '[number]'
+# Tab suggestion for category.
+category: '[category]'
+# Tab suggestion for source.
+source: '[source]'
+# Tab suggestion for destination.
+destination: '[destination]'

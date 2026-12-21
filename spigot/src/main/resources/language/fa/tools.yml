@@ -1,0 +1,26 @@
+# tools.wand • Preserve the arguments and command identifiers.
+wand: '&6&lMasir &8· &f{0} / {1}'
+# tools.point • Preserve the arguments and command identifiers.
+point: '&cClick chap baraye sabte noghte'
+# tools.undo • Preserve the arguments and command identifiers.
+undo: '&8Shift va click chap baraye hazfe noghte'
+# tools.click • Preserve the arguments and command identifiers.
+click: '&cClick rast baraye virayesh'
+# tools.route • Preserve the arguments and command identifiers.
+route: '&7Masir'
+# tools.camera-pose • Preserve the arguments and command identifiers.
+camera-pose: '&7Mogheiate doorbin'
+# tools.timing • Preserve the arguments and command identifiers.
+timing: '&7Zamanbandi'
+# tools.caption • Preserve the arguments and command identifiers.
+caption: '&7Zirnevis'
+# tools.npc • Preserve the arguments and command identifiers.
+npc: '&7Rahnama'
+# tools.rewards • Preserve the arguments and command identifiers.
+rewards: '&7Javayez'
+# tools.destination • Preserve the arguments and command identifiers.
+destination: '&7Maghsad'
+# tools.remove-stage • Preserve the arguments and command identifiers.
+remove-stage: '&7Hazfe marhale'
+# tools.preview • Preserve the arguments and command identifiers.
+preview: '&7Pishnamayesh'

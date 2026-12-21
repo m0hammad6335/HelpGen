@@ -1,0 +1,7 @@
+# /hg config get pools  |  /hg menu > pools
+# List rewards in the form chance MATERIAL amount.
+starter:
+# Entry 1 for starter. Keep entries in the intended order.
+- 100 DIAMOND 1
+# Entry 2 for starter. Keep entries in the intended order.
+- 60 GOLD_INGOT 3

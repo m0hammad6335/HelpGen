@@ -1,0 +1,86 @@
+# players.sound • Preserve the arguments and command identifiers.
+sound: '&bSeda'
+# players.motion • Preserve the arguments and command identifiers.
+motion: '&dHarekat'
+# players.shake • Preserve the arguments and command identifiers.
+shake: '&6Larzeshe doorbin'
+# players.effects • Preserve the arguments and command identifiers.
+effects: '&aEfekt'
+# players.accessibility • Preserve the arguments and command identifiers.
+accessibility: '&3Dastresi'
+# players.reduced • Preserve the arguments and command identifiers.
+reduced: '&7 • kamtar'
+# players.enabled • Preserve the arguments and command identifiers.
+enabled: '&7 • roshan'
+# players.choose • Preserve the arguments and command identifiers.
+choose: '&7Entekhab'
+# players.continue • Preserve the arguments and command identifiers.
+continue: '&3Edame • '
+# players.resume • Preserve the arguments and command identifiers.
+resume: '&aEdame'
+# players.restart • Preserve the arguments and command identifiers.
+restart: '&eAz aval'
+# players.skip-this-stage • Preserve the arguments and command identifiers.
+skip-this-stage: '&3Az in marhale rad mishi?'
+# players.skip • Preserve the arguments and command identifiers.
+skip: '&aRad kardan'
+# players.stage-rewards-are-lost • Preserve the arguments and command identifiers.
+stage-rewards-are-lost: '&7Jayeze in marhale az dast mire'
+# players.skipping-the-last-stage-completes-the-lesson • Preserve the arguments and command identifiers.
+skipping-the-last-stage-completes-the-lesson: '&7Rad kardan az marhaleye akhar dars ro tamoom mikone'
+# players.stay • Preserve the arguments and command identifiers.
+stay: '&cMimoonam'
+# players.guide • Preserve the arguments and command identifiers.
+guide: '&3Rahnama • '
+# players.resume-label • Preserve the arguments and command identifiers.
+resume-label: '&aEdame'
+# players.pause • Preserve the arguments and command identifiers.
+pause: '&eTavaghof movaghat'
+# players.stop • Preserve the arguments and command identifiers.
+stop: '&cPayan'
+# players.next • Preserve the arguments and command identifiers.
+next: '&bBadi'
+# players.need-help • Preserve the arguments and command identifiers.
+need-help: '&3Komak mikhay? '
+# players.show-tutorial • Preserve the arguments and command identifiers.
+show-tutorial: '&aAmuzesh ro neshun bede'
+# players.later • Preserve the arguments and command identifiers.
+later: '&eBadan'
+# players.don-t-ask-again • Preserve the arguments and command identifiers.
+don-t-ask-again: '&cDige napors'
+# players.categories • Preserve the arguments and command identifiers.
+categories: '&3Dasteha'
+# players.tutorials • Preserve the arguments and command identifiers.
+tutorials: '&3Amuzeshha • '
+# players.runs • Preserve the arguments and command identifiers.
+runs: '&7Dafaate ejra '
+# players.last-duration • Preserve the arguments and command identifiers.
+last-duration: '&7Zamane akhar '
+# players.claimed • Preserve the arguments and command identifiers.
+claimed: '&7Daryaft shode '
+# players.back • Preserve the arguments and command identifiers.
+back: '&eBargasht'
+# players.mailbox • Preserve the arguments and command identifiers.
+mailbox: '&6Sandoghe javayez'
+# players.categories-label • Preserve the arguments and command identifiers.
+categories-label: '&dDasteha'
+# players.accessibility-label • Preserve the arguments and command identifiers.
+accessibility-label: '&bDastresi'
+# players.progress • Preserve the arguments and command identifiers.
+progress: '&bPishraft'
+# players.title • Preserve the arguments and command identifiers.
+title: '&8Amuzeshha'
+# players.stop-label • Preserve the arguments and command identifiers.
+stop-label: '&cKhorooj az dars'
+# players.toggle-label • Preserve the arguments and command identifiers.
+toggle-label: '&fShoroo khodkar &8· &f{enabled}'
+# players.next-label • Preserve the arguments and command identifiers.
+next-label: '&fBadi'
+# players.back-label • Preserve the arguments and command identifiers.
+back-label: '&fGhabli'
+# players.pause-label • Preserve the arguments and command identifiers.
+pause-label: '&fTavaghof ya edame'
+# players.close-label • Preserve the arguments and command identifiers.
+close-label: '&cBastan'
+# players.handbook-label • Preserve the arguments and command identifiers.
+handbook-label: '&fRahnama &8· &f/tutorial docs'

@@ -1,0 +1,26 @@
+# Display text for wand. Keep {0}, {1}.
+wand: '&6&lRoute &8· &f{0} &8/ &7{1}'
+# Display text for point.
+point: '&c◆ &7Left click to add a waypoint'
+# Display text for undo.
+undo: '&8↳ &7Sneak + left click to undo'
+# Display text for click.
+click: '&c› &fRight click to edit'
+# Display text for route.
+route: 'Route'
+# Display text for camera pose.
+camera-pose: 'Camera pose'
+# Display text for timing.
+timing: 'Timing'
+# Display text for caption.
+caption: 'Caption'
+# Display text for npc.
+npc: 'NPC'
+# Display text for rewards.
+rewards: 'Rewards'
+# Display text for destination.
+destination: 'Destination'
+# Display text for remove stage.
+remove-stage: 'Remove stage'
+# Display text for preview.
+preview: 'Preview'

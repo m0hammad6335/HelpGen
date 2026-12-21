@@ -1,0 +1,13 @@
+# Chat input lifetime and recording settings in server ticks (20 ticks = 1 second).
+# Allow 20 to 72000 ticks for an editor chat reply.
+prompt-ticks: 1200
+# Use one word of 1 to 32 characters to dismiss an edit prompt.
+cancel-word: cancel
+# Keep 1 to 500 recent edits available for /hg undo.
+undo-limit: 30
+# Stop a recording after 2 to 10000 samples.
+recording-max-samples: 1500
+# Capture a pose every 1 to 200 ticks. Four ticks equal 0.2 seconds.
+recording-interval: 4
+# Set the reach of @target between 1 and 100 blocks.
+target-distance: 8

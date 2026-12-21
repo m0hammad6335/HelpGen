@@ -1,0 +1,52 @@
+allprojects {
+    group = 'ir.devwebs'
+    version = '1.0.0'
+}
+
+subprojects {
+    apply plugin: 'java-library'
+    repositories {
+        mavenCentral()
+        maven {
+            url = uri('https://hub.spigotmc.org/nexus/content/repositories/snapshots/')
+            content { includeGroup 'org.spigotmc' }
+        }
+    }
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 8
+    }
+    dependencies { testImplementation 'junit:junit:4.13.2' }
+    jar { archiveBaseName = "helpgen-${project.name}" }
+}
+
+project(':core') {
+    dependencies {
+        api project(':api')
+        implementation 'com.zaxxer:HikariCP:4.0.3'
+    }
+}
+
+project(':spigot') {
+    repositories {
+        maven { url = uri('https://repo.extendedclip.com/content/repositories/placeholderapi/'); content { includeGroup 'me.clip' } }
+        maven { url = uri('https://repo.codemc.io/repository/maven-releases/'); content { includeGroup 'com.github.retrooper' } }
+        maven { url = uri('https://repo.skriptlang.org/releases/'); content { includeGroup 'com.github.SkriptLang' } }
+    }
+    dependencies {
+        implementation project(':core')
+        compileOnly 'net.kyori:adventure-api:4.17.0'
+        compileOnly('me.clip:placeholderapi:2.11.6') { transitive = false }
+        compileOnly('com.github.retrooper:packetevents-api:2.9.4') { transitive = false }
+        compileOnly('com.github.SkriptLang:Skript:2.9.5') { transitive = false }
+        compileOnly 'org.spigotmc:spigot-api:1.16.5-R0.1-SNAPSHOT'
+        testImplementation 'org.spigotmc:spigot-api:1.16.5-R0.1-SNAPSHOT'
+    }
+    jar {
+        archiveBaseName = 'HelpGen'
+        duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+        from { configurations.runtimeClasspath.findAll { it.name.startsWith('HikariCP') || it.name.startsWith('slf4j-api') }.collect { zipTree(it) } }
+        from project(':api').sourceSets.main.output
+        from project(':core').sourceSets.main.output
+    }
+}

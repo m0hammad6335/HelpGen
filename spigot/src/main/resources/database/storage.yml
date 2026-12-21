@@ -1,0 +1,11 @@
+# /hg config get storage  |  /hg menu > storage
+# Choose yaml, sqlite, h2, hsqldb, derby, mysql, mariadb, postgresql, sqlserver or oracle.
+type: yaml
+# Set the JDBC URL or leave empty for the built-in local defaults.
+url: ''
+# Enter the database login if required.
+user: ''
+# Set credentials only in the server copy. Never commit a real password.
+password: ''
+# Enter a driver class only to override automatic selection.
+driver: ''

@@ -1,0 +1,20 @@
+# gameplay.finish • Preserve the arguments and command identifiers.
+finish: '&a✔ &f{name} &aro ba movafaghiat tamoom kardi!'
+# gameplay.stopped • Preserve the arguments and command identifiers.
+stopped: '&eDars motavaghef shod. Baraye entekhab &f/tutorial'
+# gameplay.locked • Preserve the arguments and command identifiers.
+locked: '&eIn dars ghofle. Pishniazha va dastresi ro check kon.'
+# gameplay.busy • Preserve the arguments and command identifiers.
+busy: '&eAval ba &f/tutorial stop &7az darse feli kharej sho.'
+# gameplay.unavailable • Preserve the arguments and command identifiers.
+unavailable: '&cIn dars alan dar dastres nist. &f/tutorial &7ro bebin.'
+# gameplay.prompt • Preserve the arguments and command identifiers.
+prompt: '&b{index}/{size} &8› &f{task} &7({count}/{required})'
+# gameplay.done • Preserve the arguments and command identifiers.
+done: '&a✔ Hameye karhaye in marhale anjam shod.'
+# gameplay.failed • Preserve the arguments and command identifiers.
+failed: '&cTamrin kamel nashod &8· &f{failure}'
+# gameplay.timer • Preserve the arguments and command identifiers.
+timer: '&eZamane baghi &f{seconds}s'
+# gameplay.progress • Preserve the arguments and command identifiers.
+progress: '&b{kind} &f{count}/{required}'

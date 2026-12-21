@@ -1,0 +1,105 @@
+# Guided documentation. Edit this lesson independently after installation.
+title: "&c&lDocs &8• &fPLAYER"
+icon: BOOK
+summary: Learn the player controls and collect a reward.
+options:
+  category: HelpGen
+  resume: true
+  controls:
+    skip: false
+    timeout: 0s
+  display:
+    chat: true
+    bossbar: true
+    color: BLUE
+  view:
+    anchor: front
+    distance: 3.2
+    scale: 0.65
+    follow-ticks: 1
+stages:
+  catalog:
+    lines:
+      - "&cWelcome, {player} &8• &fOpen the catalog with /tutorial"
+      - "&7Each icon starts a lesson. Close the catalog with Escape to continue here."
+    options:
+      tasks:
+        - command /tutorial => Run /tutorial
+        - menu catalog => Open the catalog.
+        - exit catalog => Close the catalog with Escape.
+  history:
+    lines:
+      - "&cYour record &8• &fCheck the completion bars with /tutorial progress"
+      - "&7Use /tutorial history to see lessons you have finished."
+    options:
+      tasks:
+        - command /tutorial progress => Run /tutorial progress
+        - menu progress => Inspect the progress bars.
+        - button progress 51 => Click the Accessibility lever on the bottom row.
+        - menu access => Inspect motion, sound and effects.
+        - exit access => Close Accessibility with Escape.
+  discovery:
+    lines:
+      - "&cDiscovery &8• &fBrowse topics with /tutorial categories"
+      - "&7For a lesson ID, try /tutorial search docs"
+    options:
+      tasks:
+        - command /tutorial categories => Run /tutorial categories
+        - menu categories => Browse the topic list.
+        - exit categories => Close the topic list.
+  controls:
+    lines:
+      - "&cPlayback &8• &fUse /tutorial pause to freeze this lesson."
+      - "&fContinue with /tutorial resume and adjust reading speed with /tutorial speed 1.5"
+      - "&7Some lessons allow /tutorial next with confirmation. Required tasks still block skipping."
+    options:
+      question: Continue a paused lesson
+      answers:
+        - /tutorial restart
+        - /tutorial resume
+        - /tutorial stop
+      correct: 2
+      failure: retry
+  preferences:
+    lines:
+      - "&cPreferences &8• &fUse /tutorial language en for English captions where supplied."
+      - "&7Use /tutorial toggle to change auto-start. Your personal settings persist."
+    options:
+      tasks:
+        - command /tutorial access => Run /tutorial access
+        - menu access => Inspect your preferences.
+        - exit access => Close Accessibility.
+  guides:
+    lines:
+      - "&cGuides &8• &fFollow an NPC or right-click when prompted."
+      - "&7Use /tutorial assistant to recall an active guide."
+      - "&7A View label can follow you. Spect controls the camera and restores your mode on exit."
+    options:
+      question: A guide requests a click
+      answers:
+        - Click the air
+        - Right-click the guide
+        - Wait for a timer
+      correct: 2
+      failure: retry
+  crew:
+    lines:
+      - "&cParty &8• &fInvite a friend with /tutorial party invite Steve"
+      - "&7They use /tutorial party accept. The leader runs /tutorial party start <id> on a co-op lesson."
+      - "&7Use /tutorial party leave when you are done."
+    options:
+      question: Who starts a party lesson?
+      answers:
+        - Leader
+        - Any nearby player
+      correct: 1
+      failure: retry
+  mailbox:
+    lines:
+      - "&cRewards &8• &fUse /tutorial rewards to find stored items or choose a prize."
+      - "&7An empty mailbox is fine. Press Escape to finish this lesson."
+    options:
+      tasks:
+        - command /tutorial rewards => Run /tutorial rewards
+        - menu mailbox => Inspect the mailbox.
+        - exit mailbox => Close the mailbox with Escape.

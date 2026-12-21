@@ -1,0 +1,9 @@
+# true reduces the effect until the player chooses a personal setting.
+# Use true to reduce sound until the player chooses a personal preference.
+sound: false
+# Use true to reduce motion until the player chooses a personal preference.
+motion: false
+# Use true to reduce shake until the player chooses a personal preference.
+shake: false
+# Use true to reduce effects until the player chooses a personal preference.
+effects: false

@@ -1,0 +1,74 @@
+# lab confirmation. Keep numbered arguments intact.
+lab: '&a&l✔ &fDraft &b{0} &ais ready. &7After class, try &f/hg {1} preview {0}'
+# setting confirmation. Keep numbered arguments intact.
+setting: '&a&l✔ &fChanged &b{0} &6→ &b{1}'
+# cleared confirmation. Keep numbered arguments intact.
+cleared: '&a&l✔ &fRemoved the value at &b{0}'
+# list confirmation. Keep numbered arguments intact.
+list: '&a&l✔ &fUpdated &b{0} &8· &b{1} &7entries in order'
+# private confirmation. Keep numbered arguments intact.
+private: '&a&l✔ &fUpdated &b{0} &7· Value hidden in chat'
+# workflow confirmation. Keep numbered arguments intact.
+workflow: '&a&l✔ &fFinished &b{0} &8· &b{1} &7commands ran'
+# reload confirmation. Keep numbered arguments intact.
+reload: '&a&l✔ &fReloaded configuration and language pack &8· &b{0} lessons loaded'
+# create confirmation. Keep numbered arguments intact.
+create: '&a&l✔ &fCreated &b{0} &8· &7Edit with &f/hg {1} editor {0}'
+# delete confirmation. Keep numbered arguments intact.
+delete: '&a&l✔ &fRemoved lesson &b{0} &7and its stages from the catalog'
+# loc confirmation. Keep numbered arguments intact.
+loc: '&a&l✔ &fMoved &b{0} &8/ &f{1} &7to &b{2}'
+# command confirmation. Keep numbered arguments intact.
+command: '&a&l✔ &fBound &f/{1} &7to lesson &b{0}'
+# wand confirmation. Keep numbered arguments intact.
+wand: '&a&l✔ &fRoute wand ready for &b{0} &8/ &f{1} &7· Left-click to add a point'
+# path confirmation. Keep numbered arguments intact.
+path: '&a&l✔ &fUpdated route &b{0} &8/ &f{1} &8· &b{2} &7waypoints remaining'
+# removed confirmation. Keep numbered arguments intact.
+removed: '&a&l✔ &fRemoved &f{2} #{3} &7from &b{0}/{1} &8· &b{4} &7remaining'
+# cue confirmation. Keep numbered arguments intact.
+cue: '&a&l✔ &fUpdated &f{2} #{3} &7in &b{0}/{1} &8· &b{4} &7in sequence'
+# add confirmation. Keep numbered arguments intact.
+add: '&a&l✔ &fAdded &f{1} &7to &b{0} &8· &7Stage &b{3}/{2}'
+# remove confirmation. Keep numbered arguments intact.
+remove: '&a&l✔ &fRemoved stage &f{1} &7from &b{0} &8· &b{2} &7left'
+# swap confirmation. Keep numbered arguments intact.
+swap: '&a&l✔ &fMoved &b{0}/{1} &7to position &b{3}/{2}'
+# validate confirmation. Keep numbered arguments intact.
+validate: '&a&l✔ &fChecked &b{0} &7· Schema, stage links and world references passed'
+# validate-all confirmation. Keep numbered arguments intact.
+validate-all: '&a&l✔ &fValidated settings and &b{0} &alessons &7· Use /hg validate <id> for worlds'
+# undo confirmation. Keep numbered arguments intact.
+undo: '&a&l✔ &fReverted the last edit &7· Use /hg redo to restore it'
+# redo confirmation. Keep numbered arguments intact.
+redo: '&a&l✔ &fReapplied the last reverted edit'
+# backup confirmation. Keep numbered arguments intact.
+backup: '&a&l✔ &fSaved a configuration snapshot &7· Player data is separate'
+# rollback confirmation. Keep numbered arguments intact.
+rollback: '&a&l✔ &fRestored &b{0} &7from revision &f{1}'
+# publish confirmation. Keep numbered arguments intact.
+publish: '&a&l✔ &fPublished &b{0} &8· &7Revision &b{2}'
+# draft confirmation. Keep numbered arguments intact.
+draft: '&a&l✔ &fMoved &b{0} &ato drafts &7· Hidden from normal playback'
+# duplicate confirmation. Keep numbered arguments intact.
+duplicate: '&a&l✔ &fDuplicated &b{0} &7as draft &f{1}'
+# copy confirmation. Keep numbered arguments intact.
+copy: '&a&l✔ &fCopied &b{0} &7to your editor clipboard'
+# paste confirmation. Keep numbered arguments intact.
+paste: '&a&l✔ &fPasted the copied section into &b{0}'
+# export confirmation. Keep numbered arguments intact.
+export: '&a&l✔ &fExported &b{0} &7to &fexports/{0}.yml'
+# import confirmation. Keep numbered arguments intact.
+import: '&a&l✔ &fImported &b{0}.yml &7as draft &f{1}'
+# template confirmation. Keep numbered arguments intact.
+template: '&a&l✔ &fCreated draft &f{1} &7from the &b{0} &7template'
+# toolbox confirmation. Keep numbered arguments intact.
+toolbox: '&a&l✔ &fEquipped editing tools for &b{0} &7{1}'
+# director confirmation. Keep numbered arguments intact.
+director: '&a&l✔ &fPreview control applied &8· &b{0} {1}'
+# pathpreview confirmation. Keep numbered arguments intact.
+pathpreview: '&a&l✔ &fDrew the route for &b{0} &7{1} &8· &7Follow the particles'
+# skin confirmation. Keep numbered arguments intact.
+skin: '&a&l✔ &fSkin alias &b{0} &7now uses profile &f{1}'
+# favorite confirmation. Keep numbered arguments intact.
+favorite: '&a&l✔ &fChanged the bookmark for &b{0} &7· Check Studio favorites'

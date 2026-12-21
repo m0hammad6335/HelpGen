@@ -1,0 +1,92 @@
+# Defaults for new stage entries. Existing lessons keep their own overrides.
+# /hg config get presets.stage
+# Enter here or world x y z yaw pitch for the destination.
+loc: here
+# Choose the movement curve, for example SMOOTH, LINEAR or ARC_UP.
+motion: SMOOTH
+# Set the amount of lift or sideways movement for curved paths.
+amplitude: 1.5
+# List waypoints as world x y z yaw pitch for travel to the next stage.
+path: []
+# Number captions from 1 without gaps. Enter a message and duration for each.
+texts:
+  # Configure '1' below.
+  '1':
+    # Set a duration in seconds, for example 0.5s.
+    time: 5s
+    # Write the caption here. Keep placeholders such as {player} intact.
+    message: '&bWelcome, {player}! &fThis is {name}.'
+# Require the viewer to be within this many blocks. Zero disables the check.
+wait-radius: 0.0
+# Wait for a right click. In NPC mode only the guide counts.
+wait-click: false
+# Use auto to inherit or quote true or false to override the guide click gate.
+npc-click: auto
+# Mark frame timing captured by /hg npc record. Keep false for regular stages.
+recorded: false
+# Choose spect, view or npc. On a stage use inherit for the lesson renderer.
+mode: inherit
+# Use auto, 'true' or 'false' to override the camera movement lock.
+camera-lock: auto
+# Allow mouse rotation. On a stage use auto to inherit.
+allow-look: auto
+# Track destination, npc, player Name, entity UUID, mob TYPE or loc world x y z yaw pitch.
+track: ''
+# Set an orbit radius in blocks. Zero disables orbiting.
+orbit: 0.0
+# Set rotation in degrees per second. A negative value reverses direction.
+orbit-speed: 30.0
+# Set the camera elevation above the orbit center.
+orbit-height: 1.0
+# Set the gradual zoom effect. Zero disables zoom.
+zoom: 0
+# Set the strength of the camera shake. Zero keeps the image steady.
+shake: 0.0
+# Choose none, fade-in, fade-out, flash or darkness.
+transition: none
+# Use the resource-pack overlay for a cinematic frame.
+bars: false
+# Draw a direction cue toward the objective.
+pointer: false
+# Mark the current destination with particles.
+highlight: false
+# List the required actions in order. Each event satisfies at most one entry.
+tasks: []
+# Show a hint for the current requirement and a completion message.
+task-hints: true
+# Set an additional goal, for example break STONE, or leave empty.
+objective: ''
+# Set how many matching events are required for the additional goal.
+amount: 1
+# Set the challenge time limit in seconds. Zero disables it.
+deadline: 0s
+# Choose retry, stop or the ID of an alternate stage after a failed challenge.
+failure: retry
+# Ask a question after the required tasks are complete.
+question: ''
+# Write choices in display order, one item per answer.
+answers: []
+# Enter the one-based correct answer. Zero accepts any option.
+correct: 0
+# Map each numbered answer to its next stage ID.
+branches: []
+# Enter the next stage ID, end to finish, or leave empty to follow the order.
+next: ''
+# Define actions for each lifecycle event.
+actions:
+  # List actions to run when the player enters this stage.
+  enter: []
+  # List actions to run when the current stage succeeds.
+  finish: []
+  # List actions to run when a challenge fails.
+  fail: []
+# Choose an optional reward pool for this individual stage.
+reward-pool: ''
+# Enter the name to show before the dialogue.
+npc-speaker: ''
+# List checks that must pass before this section can run.
+conditions: []
+# Enter the proxy destination server name or leave empty.
+server: ''
+# Enter a mode extension registered through the Java API.
+extension: ''

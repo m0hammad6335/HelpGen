@@ -1,0 +1,60 @@
+# home.language • Preserve the arguments and command identifiers.
+language: '&dZaban'
+# home.run • Preserve the arguments and command identifiers.
+run: '&cConsole'
+# home.languageLore • Preserve the arguments and command identifiers.
+languageLore: '&7Zabane feli &8› &f{0}/n&d▸ &fPake zaban ro avaz kon'
+# home.runLore • Preserve the arguments and command identifiers.
+runLore: '&7Dastoor ro az Studio ejra kon./n&c▸ &fDastoor ro dar chat benevis'
+# home.title • Preserve the arguments and command identifiers.
+title: '&8&lHelpGen &4◆ &8v1.0.0'
+# home.studio-tools • Preserve the arguments and command identifiers.
+studio-tools: '&6Abzare Studio'
+# home.spect • Preserve the arguments and command identifiers.
+spect: '&b&lSpect'
+# home.camera-tours • Preserve the arguments and command identifiers.
+camera-tours: '&7Zavie va keyframe ro tanzim kon./n&b▸ &fTourhaye doorbin ro baz kon'
+# home.view • Preserve the arguments and command identifiers.
+view: '&d&lView'
+# home.floating-lessons • Preserve the arguments and command identifiers.
+floating-lessons: '&7Rang, noor va jay matn ro tanzim kon./n&d▸ &fDars haye View ro baz kon'
+# home.npc • Preserve the arguments and command identifiers.
+npc: '&6&lNPC'
+# home.guided-routes • Preserve the arguments and command identifiers.
+guided-routes: '&7Masir va noghate tavaghof ro sabt kon./n&6▸ &fRahnama ha ro baz kon'
+# home.settings • Preserve the arguments and command identifiers.
+settings: '&bTanzimat'
+# home.player-menu • Preserve the arguments and command identifiers.
+player-menu: '&aMenuye bazikon'
+# home.right-click-to-edit-layout • Preserve the arguments and command identifiers.
+right-click-to-edit-layout: '&aClick chap &8· &fDidane menu/n&6Click rast &8· &fVirayeshe chidesh'
+# home.workflows • Preserve the arguments and command identifiers.
+workflows: '&eDastoorhaye zanjirei'
+# home.help • Preserve the arguments and command identifiers.
+help: '&bRahnama'
+# home.reload • Preserve the arguments and command identifiers.
+reload: '&cBazkhani'
+# home.click-for-a-chat-suggestion • Preserve the arguments and command identifiers.
+click-for-a-chat-suggestion: '&e▸ &fDastoor ro be chat befrest'
+# home.back • Preserve the arguments and command identifiers.
+back: '&eBargasht'
+# home.helpgen-workflows • Preserve the arguments and command identifiers.
+helpgen-workflows: '&3HelpGen • Dastoorha'
+# home.click-to-run-right-click-to-edit • Preserve the arguments and command identifiers.
+click-to-run-right-click-to-edit: '&eClick chap baraye ejra, rast baraye virayesh'
+# home.new-workflow • Preserve the arguments and command identifiers.
+new-workflow: '&aZanjireye jadid'
+# home.previous • Preserve the arguments and command identifiers.
+previous: '&7Ghabli'
+# home.next • Preserve the arguments and command identifiers.
+next: '&7Badi'
+# home.helpgen • Preserve the arguments and command identifiers.
+helpgen: '&3HelpGen • '
+# home.click-to-edit-right-click-to-preview • Preserve the arguments and command identifiers.
+click-to-edit-right-click-to-preview: '&bClick chap &8· &fVirayesh/n&dClick rast &8· &fPishnamayesh'
+# home.previous-label • Preserve the arguments and command identifiers.
+previous-label: '&eGhabli'
+# home.next-label • Preserve the arguments and command identifiers.
+next-label: '&eBadi'
+# home.create • Preserve the arguments and command identifiers.
+create: '&aSakhtan'

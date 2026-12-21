@@ -1,0 +1,80 @@
+# handbook.title • Preserve the arguments and command identifiers.
+title: 'HelpGen • Rahnama'
+# handbook.description • Preserve the arguments and command identifiers.
+description: 'Amuzesh baraye bazikon va modir'
+# handbook.help • Preserve the arguments and command identifiers.
+help: 'HelpGen • Dastoorha'
+# handbook.tip-3 • Preserve the arguments and command identifiers.
+tip-3: 'Dashboard ro baz kon'
+# handbook.tip-4 • Preserve the arguments and command identifiers.
+tip-4: 'Doreye doorbin besaz'
+# handbook.tip-5 • Preserve the arguments and command identifiers.
+tip-5: 'Matne shenavar besaz'
+# handbook.tip-6 • Preserve the arguments and command identifiers.
+tip-6: 'Rahnamaye motaharek besaz'
+# handbook.tip-7 • Preserve the arguments and command identifiers.
+tip-7: 'Mogheiat va did ro zakhire kon'
+# handbook.tip-8 • Preserve the arguments and command identifiers.
+tip-8: 'Ta frame badi parvaz kon'
+# handbook.tip-9 • Preserve the arguments and command identifiers.
+tip-9: 'Zirnevis bezar'
+# handbook.tip-10 • Preserve the arguments and command identifiers.
+tip-10: 'Harekat ro avaz kon'
+# handbook.tip-11 • Preserve the arguments and command identifiers.
+tip-11: 'Marhale ezafe kon'
+# handbook.tip-12 • Preserve the arguments and command identifiers.
+tip-12: 'Chap sabt, Shift baraye bargasht'
+# handbook.tip-13 • Preserve the arguments and command identifiers.
+tip-13: 'Jaye marhahel ro avaz kon'
+# handbook.tip-14 • Preserve the arguments and command identifiers.
+tip-14: '18 item dar har safhe, bad javayez ro faal kon'
+# handbook.tip-15 • Preserve the arguments and command identifiers.
+tip-15: 'Doorbin ro donbal kon'
+# handbook.tip-16 • Preserve the arguments and command identifiers.
+tip-16: 'Dastoore bazikon ezafe kon'
+# handbook.tip-17 • Preserve the arguments and command identifiers.
+tip-17: 'Tanzimate menu va zakhire'
+# handbook.tip-18 • Preserve the arguments and command identifiers.
+tip-18: 'Test bedune jayeze'
+# handbook.tip-19 • Preserve the arguments and command identifiers.
+tip-19: 'Darsaye montasher shode'
+# handbook.tip-20 • Preserve the arguments and command identifiers.
+tip-20: 'Bargasht be halat va jaye ghabli'
+# handbook.tip-21 • Preserve the arguments and command identifiers.
+tip-21: 'Tartib va pishnamayeshe marhahel'
+# handbook.tip-22 • Preserve the arguments and command identifiers.
+tip-22: 'Pishnevis besaz'
+# handbook.tip-23 • Preserve the arguments and command identifiers.
+tip-23: 'Barresi va enteshar'
+# handbook.tip-24 • Preserve the arguments and command identifiers.
+tip-24: '9 abzar begir'
+# handbook.tip-25 • Preserve the arguments and command identifiers.
+tip-25: 'Tanzimate ghabli ro bargardun'
+# handbook.tip-26 • Preserve the arguments and command identifiers.
+tip-26: 'Pishraft va sandogh'
+# handbook.tip-27 • Preserve the arguments and command identifiers.
+tip-27: 'Efektha va harekat'
+# handbook.tip-28 • Preserve the arguments and command identifiers.
+tip-28: 'Dastoore daghigh bekhah'
+# handbook.tip-29 • Preserve the arguments and command identifiers.
+tip-29: 'Maghsad ro sabt kon'
+# handbook.tip-30 • Preserve the arguments and command identifiers.
+tip-30: 'Chest ro be tamrin vasl kon'
+# handbook.tip-31 • Preserve the arguments and command identifiers.
+tip-31: 'Anvil ro be tamrin vasl kon'
+# handbook.tip-32 • Preserve the arguments and command identifiers.
+tip-32: 'Fileha ro barresi va load kon'
+# handbook.lang • Preserve the arguments and command identifiers.
+lang: 'Taghire zaban baraye OP'
+# handbook.list • Preserve the arguments and command identifiers.
+list: 'Yek mored ro virayesh kon'
+# handbook.npc • Preserve the arguments and command identifiers.
+npc: 'Docs • Karghahe NPC'
+# handbook.spect • Preserve the arguments and command identifiers.
+spect: 'Docs • Karghahe Spect'
+# handbook.view • Preserve the arguments and command identifiers.
+view: 'Docs • Karghahe View'
+lab-0: 'Doreye amuzeshi ro entekhab kon'
+lab-1: 'Pishnevise shakhsie View besaz'
+lab-2: 'Pishnevise shakhsie doorbin besaz'
+lab-3: 'Pishnevise shakhsie NPC besaz'

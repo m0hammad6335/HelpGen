@@ -1,0 +1,74 @@
+# lab confirmation. Keep numbered arguments intact.
+lab: '&a&l✔ &fPishnevis &b{0} &aamade ast. &7Bad az kelas bezan &f/hg {1} preview {0}'
+# setting confirmation. Keep numbered arguments intact.
+setting: '&a&l✔ &fMeghdare &b{0} &ashod &b{1}'
+# cleared confirmation. Keep numbered arguments intact.
+cleared: '&a&l✔ &fMeghdare &b{0} &ahazf shod'
+# list confirmation. Keep numbered arguments intact.
+list: '&a&l✔ &fListe &b{0} &aviroyesh shod &8· &b{1} &7mored'
+# private confirmation. Keep numbered arguments intact.
+private: '&a&l✔ &f&b{0} &azakhire shod &7· Meghdar dar chat makhfi ast'
+# workflow confirmation. Keep numbered arguments intact.
+workflow: '&a&l✔ &fGardeshe &b{0} &atamoom shod &8· &b{1} &7dastoor ejra shod'
+# reload confirmation. Keep numbered arguments intact.
+reload: '&a&l✔ &fTanzimat va zaban dobare load shod &8· &b{0} dars'
+# create confirmation. Keep numbered arguments intact.
+create: '&a&l✔ &fDarse &b{0} &asakhte shod &8· &7Baraye virayesh &f/hg {1} editor {0}'
+# delete confirmation. Keep numbered arguments intact.
+delete: '&a&l✔ &fDarse &b{0} &ava marhalehash az fehrest hazf shod'
+# loc confirmation. Keep numbered arguments intact.
+loc: '&a&l✔ &fMogheiate &b{0} &8/ &f{1} &ashod &b{2}'
+# command confirmation. Keep numbered arguments intact.
+command: '&a&l✔ &fDastoore &f/{1} &abe darse &b{0} &avasl shod'
+# wand confirmation. Keep numbered arguments intact.
+wand: '&a&l✔ &fChoobe masir baraye &b{0} &8/ &f{1} &aamade ast &7· Click chap bezan'
+# path confirmation. Keep numbered arguments intact.
+path: '&a&l✔ &fMasire &b{0} &8/ &f{1} &aviroyesh shod &8· &b{2} &7noghte'
+# removed confirmation. Keep numbered arguments intact.
+removed: '&a&l✔ &f&f{2} #{3} &aaz &b{0}/{1} &ahazf shod &8· &b{4} &7baghi moond'
+# cue confirmation. Keep numbered arguments intact.
+cue: '&a&l✔ &f&f{2} #{3} &adar &b{0}/{1} &azakhire shod &8· &b{4} &7mored'
+# add confirmation. Keep numbered arguments intact.
+add: '&a&l✔ &fMarhaleye &f{1} &abe &b{0} &aezafe shod &8· &b{3}/{2}'
+# remove confirmation. Keep numbered arguments intact.
+remove: '&a&l✔ &fMarhaleye &f{1} &aaz &b{0} &ahazf shod &8· &b{2} &7baghi moond'
+# swap confirmation. Keep numbered arguments intact.
+swap: '&a&l✔ &fJaygahe &b{0}/{1} &ashod &b{3}/{2}'
+# validate confirmation. Keep numbered arguments intact.
+validate: '&a&l✔ &fDarse &b{0} &abarresi shod &7· Marhahel va donya sahih hastan'
+# validate-all confirmation. Keep numbered arguments intact.
+validate-all: '&a&l✔ &fTanzimat va &b{0} &adars barresi shod &7· Baraye donya /hg validate <id>'
+# undo confirmation. Keep numbered arguments intact.
+undo: '&a&l✔ &fAkharin taghir bargasht &7· Baraye ejraye dobare /hg redo'
+# redo confirmation. Keep numbered arguments intact.
+redo: '&a&l✔ &fAkharin taghire bargashti dobare ejra shod'
+# backup confirmation. Keep numbered arguments intact.
+backup: '&a&l✔ &fNoskheye poshtiban az tanzimat gerefte shod &7· Etelaate bazikon jodast'
+# rollback confirmation. Keep numbered arguments intact.
+rollback: '&a&l✔ &fDarse &b{0} &abe noskheye &f{1} &abargasht'
+# publish confirmation. Keep numbered arguments intact.
+publish: '&a&l✔ &fDarse &b{0} &amontasher shod &8· &7Noskhe &b{2}'
+# draft confirmation. Keep numbered arguments intact.
+draft: '&a&l✔ &fDarse &b{0} &apishnevis shod &7· Baraye bazikon makhfiye'
+# duplicate confirmation. Keep numbered arguments intact.
+duplicate: '&a&l✔ &fAz &b{0} &ayek pishnevis ba name &f{1} &asakhte shod'
+# copy confirmation. Keep numbered arguments intact.
+copy: '&a&l✔ &f&b{0} &adar clipboard copy shod'
+# paste confirmation. Keep numbered arguments intact.
+paste: '&a&l✔ &fBakhsh dar &b{0} &ajaygozari shod'
+# export confirmation. Keep numbered arguments intact.
+export: '&a&l✔ &fDarse &b{0} &adar &fexports/{0}.yml &azakhire shod'
+# import confirmation. Keep numbered arguments intact.
+import: '&a&l✔ &f&b{0}.yml &aba name &f{1} &avared shod'
+# template confirmation. Keep numbered arguments intact.
+template: '&a&l✔ &fPishnevise &f{1} &aaz ghalebe &b{0} &asakhte shod'
+# toolbox confirmation. Keep numbered arguments intact.
+toolbox: '&a&l✔ &fAbzare virayeshe &b{0} &7{1} &adade shod'
+# director confirmation. Keep numbered arguments intact.
+director: '&a&l✔ &fDastoore pishnamayesh ejra shod &8· &b{0} {1}'
+# pathpreview confirmation. Keep numbered arguments intact.
+pathpreview: '&a&l✔ &fMasire &b{0} &7{1} &aneshun dade shod &8· &7Zarreha ro donbal kon'
+# skin confirmation. Keep numbered arguments intact.
+skin: '&a&l✔ &fEsme skin &b{0} &abe profile &f{1} &avasl shod'
+# favorite confirmation. Keep numbered arguments intact.
+favorite: '&a&l✔ &fNeshane &b{0} &ataghir kard &7· Alaghemandiha ro bebin'

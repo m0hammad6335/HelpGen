@@ -1,0 +1,29 @@
+# Guided documentation. Edit this lesson independently after installation.
+title: "&c&lDocs &8• &fSPECT"
+icon: BOOK
+summary: Learn by building View, Spect and NPC drafts.
+options:
+  permission: helpgen.admin
+  npc:
+    type: VILLAGER
+    name: "&c&lEllis &8• &fMentor"
+    scale: 0.85
+    return-distance: 7
+  resume: true
+  controls:
+    skip: false
+    timeout: 0s
+    pause: true
+  camera:
+    lock: true
+    allow-look: false
+    strict-lock: true
+    return: true
+  display:
+    chat: true
+    bossbar: true
+    color: PURPLE
+    actionbar: true
+  category: HelpGen
+stages: {}
+course: true

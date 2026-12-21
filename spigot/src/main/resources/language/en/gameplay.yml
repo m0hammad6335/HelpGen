@@ -1,0 +1,20 @@
+# gameplay.finish • Preserve the arguments and command identifiers.
+finish: '&a✔ &f{name} &7complete. Check &f/tutorial progress &7for your record.'
+# gameplay.stopped • Preserve the arguments and command identifiers.
+stopped: '&e■ &7Lesson stopped. Open &f/tutorial &7to choose another.'
+# gameplay.locked • Preserve the arguments and command identifiers.
+locked: '&eLocked &8· &7Check prerequisites and lesson permissions.'
+# gameplay.busy • Preserve the arguments and command identifiers.
+busy: '&eLesson in progress &8· &7Leave with &f/tutorial stop &7before starting another.'
+# gameplay.unavailable • Preserve the arguments and command identifiers.
+unavailable: '&cThis tutorial is unavailable.'
+# gameplay.prompt • Preserve the arguments and command identifiers.
+prompt: '&c{index}&8/&7{size} &8› &f{task} &8(&f{count}&7/{required}&8)'
+# gameplay.done • Preserve the arguments and command identifiers.
+done: '&a✔ &7All required actions are complete.'
+# gameplay.failed • Preserve the arguments and command identifiers.
+failed: '&cChallenge failed &8· &7{failure}'
+# gameplay.timer • Preserve the arguments and command identifiers.
+timer: '&e⏱ {seconds}s'
+# gameplay.progress • Preserve the arguments and command identifiers.
+progress: '&b{kind} &f{count}&8/&7{required}'

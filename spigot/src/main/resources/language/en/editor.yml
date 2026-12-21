@@ -1,0 +1,108 @@
+# editor.newKey • Preserve the arguments and command identifiers.
+newKey: '&aAdd entry'
+# editor.deleteKey • Preserve the arguments and command identifiers.
+deleteKey: '&cRemove entry'
+# editor.list • Preserve the arguments and command identifiers.
+list: '&7Right-click to insert, edit or remove a row.'
+# editor.listTitle • Preserve the arguments and command identifiers.
+listTitle: '&8List &c• &8'
+# editor.append • Preserve the arguments and command identifiers.
+append: '&aAppend'
+# editor.change • Preserve the arguments and command identifiers.
+change: '&7Click to replace &8· &cRight click to remove'
+# editor.move • Preserve the arguments and command identifiers.
+move: '&eMove'
+# editor.insert • Preserve the arguments and command identifiers.
+insert: '&aInsert'
+# editor.back • Preserve the arguments and command identifiers.
+back: '&fBack'
+# editor.next • Preserve the arguments and command identifiers.
+next: '&fNext'
+# editor.previous • Preserve the arguments and command identifiers.
+previous: '&fPrevious'
+# editor.authoring-tools • Preserve the arguments and command identifiers.
+authoring-tools: '&3Authoring tools'
+# editor.new-pool • Preserve the arguments and command identifiers.
+new-pool: '&aNew pool'
+# editor.translate-caption • Preserve the arguments and command identifiers.
+translate-caption: '&aTranslate caption'
+# editor.record-camera • Preserve the arguments and command identifiers.
+record-camera: '&aRecord camera'
+# editor.back-label • Preserve the arguments and command identifiers.
+back-label: '&eBack'
+# editor.migrate-source-target-url • Preserve the arguments and command identifiers.
+migrate-source-target-url: 'migrate <source> <target> [url]'
+# editor.jump-pause-resume-back-seek-speed-value • Preserve the arguments and command identifiers.
+jump-pause-resume-back-seek-speed-value: 'jump|pause|resume|back|seek|speed [value]'
+# editor.name-username • Preserve the arguments and command identifiers.
+name-username: '<name> <username>'
+# editor.type-name • Preserve the arguments and command identifiers.
+type-name: '<type> <name> '
+# editor.name-revision • Preserve the arguments and command identifiers.
+name-revision: '<name> <revision>'
+# editor.name-copy • Preserve the arguments and command identifiers.
+name-copy: '<name> <copy>'
+# editor.lesson-steps-stage • Preserve the arguments and command identifiers.
+lesson-steps-stage: '<lesson>[.steps.stage]'
+# editor.lesson-stage • Preserve the arguments and command identifiers.
+lesson-stage: '<lesson> [stage]'
+# editor.lesson • Preserve the arguments and command identifiers.
+lesson: '<lesson>'
+# editor.favorites • Preserve the arguments and command identifiers.
+favorites: '&3Favorites'
+# editor.search • Preserve the arguments and command identifiers.
+search: '&3Search'
+# editor.right-click-to-bookmark • Preserve the arguments and command identifiers.
+right-click-to-bookmark: '&eRight click to bookmark'
+# editor.next-label • Preserve the arguments and command identifiers.
+next-label: 'Next'
+# editor.studio • Preserve the arguments and command identifiers.
+studio: 'Studio'
+# editor.configuration • Preserve the arguments and command identifiers.
+configuration: 'Configuration'
+# editor.open-section • Preserve the arguments and command identifiers.
+open-section: '&7Explore the fields in this section.'
+# editor.right-click-use-current-pose • Preserve the arguments and command identifiers.
+right-click-use-current-pose: '&7Right-click to save your position and facing.'
+# editor.click-to-edit • Preserve the arguments and command identifiers.
+click-to-edit: '&b› &fClick to enter a new value'
+# editor.previous-label • Preserve the arguments and command identifiers.
+previous-label: 'Previous'
+# editor.add-stage • Preserve the arguments and command identifiers.
+add-stage: '&aAdd stage'
+# editor.preview • Preserve the arguments and command identifiers.
+preview: '&aPreview'
+# editor.rewards • Preserve the arguments and command identifiers.
+rewards: '&eRewards'
+# editor.timeline • Preserve the arguments and command identifiers.
+timeline: '&eTimeline'
+# editor.delete-tutorial • Preserve the arguments and command identifiers.
+delete-tutorial: '&cDelete tutorial'
+# editor.swap-with-stage-number • Preserve the arguments and command identifiers.
+swap-with-stage-number: 'Swap with stage number'
+# editor.ordered-task • Preserve the arguments and command identifiers.
+ordered-task: '&bOrdered task'
+# editor.route-wand • Preserve the arguments and command identifiers.
+route-wand: '&6Route wand'
+# editor.remove-stage • Preserve the arguments and command identifiers.
+remove-stage: '&cRemove stage'
+# editor.timeline-label • Preserve the arguments and command identifiers.
+timeline-label: '&3Timeline • '
+# editor.pick-up-then-click-another-stage • Preserve the arguments and command identifiers.
+pick-up-then-click-another-stage: '&7Pick up, then click another stage'
+# editor.right-click-to-edit • Preserve the arguments and command identifiers.
+right-click-to-edit: '&7Right click to edit'
+# editor.preview-label • Preserve the arguments and command identifiers.
+preview-label: '&ePreview'
+# editor.frames • Preserve the arguments and command identifiers.
+frames: 'Frames • '
+# editor.captions • Preserve the arguments and command identifiers.
+captions: 'Captions • '
+# editor.effects • Preserve the arguments and command identifiers.
+effects: 'Effects'
+# editor.toolbox • Preserve the arguments and command identifiers.
+toolbox: 'Toolbox'
+# editor.show-path • Preserve the arguments and command identifiers.
+show-path: 'Show path'
+# editor.editor • Preserve the arguments and command identifiers.
+editor: 'Editor'

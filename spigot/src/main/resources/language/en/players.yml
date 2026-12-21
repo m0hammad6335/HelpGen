@@ -1,0 +1,86 @@
+# Display text for sound.
+sound: '&bSound'
+# Display text for motion.
+motion: '&dMotion'
+# Display text for shake.
+shake: '&6Shake'
+# Display text for effects.
+effects: '&aEffects'
+# Display text for accessibility.
+accessibility: '&3Accessibility'
+# Display text for reduced.
+reduced: ' • reduced'
+# Display text for enabled.
+enabled: ' • enabled'
+# Display text for choose.
+choose: 'Choose'
+# Display text for continue.
+continue: '&3Continue • '
+# Display text for resume.
+resume: '&aResume'
+# Display text for restart.
+restart: '&eRestart'
+# Display text for skip this stage.
+skip-this-stage: '&3Skip this stage?'
+# Display text for skip.
+skip: '&aSkip'
+# Display text for stage rewards are lost.
+stage-rewards-are-lost: '&7Stage rewards are lost'
+# Display text for skipping the last stage completes the lesson.
+skipping-the-last-stage-completes-the-lesson: '&7Skipping the last stage completes the lesson'
+# Display text for stay.
+stay: '&cStay'
+# Display text for guide.
+guide: '&3Guide • '
+# Display text for resume label.
+resume-label: '&aResume'
+# Display text for pause.
+pause: '&ePause'
+# Display text for stop.
+stop: '&cStop'
+# Display text for next.
+next: '&bNext'
+# Display text for need help.
+need-help: '&3Need help? '
+# Display text for show tutorial.
+show-tutorial: '&aShow tutorial'
+# Display text for later.
+later: '&eLater'
+# Display text for don t ask again.
+don-t-ask-again: '&cDon''t ask again'
+# Display text for categories.
+categories: '&3Categories'
+# Display text for tutorials.
+tutorials: '&3Tutorials • '
+# Display text for runs.
+runs: 'Runs '
+# Display text for last duration.
+last-duration: 'Last duration '
+# Display text for claimed.
+claimed: 'Claimed '
+# Display text for back.
+back: '&eBack'
+# Display text for mailbox.
+mailbox: '&6Mailbox'
+# Display text for categories label.
+categories-label: '&dCategories'
+# Display text for accessibility label.
+accessibility-label: '&bAccessibility'
+# Display text for progress.
+progress: '&bProgress'
+# Display text for title.
+title: '&8Tutorials'
+# Display text for stop label.
+stop-label: '&cStop tutorial'
+# Display text for toggle label. Keep {enabled}.
+toggle-label: '&fAuto-start &8· &c{enabled}'
+# Display text for next label.
+next-label: '&fNext'
+# Display text for back label.
+back-label: '&fBack'
+# Display text for pause label.
+pause-label: '&fPause / resume'
+# Display text for close label.
+close-label: '&cClose'
+# Display text for handbook label.
+handbook-label: '&fHelpGen &8· &c/tutorial use'

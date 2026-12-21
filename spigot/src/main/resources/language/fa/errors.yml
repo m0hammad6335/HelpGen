@@ -1,0 +1,348 @@
+# errors.a-pending-session-must-be-restored-first • Preserve the arguments and command identifiers.
+a-pending-session-must-be-restored-first: 'Aval jalaseye ghabli ro bazyabi kon'
+# errors.already-collected • Preserve the arguments and command identifiers.
+already-collected: 'Ghablan gerefti'
+# errors.already-exists • Preserve the arguments and command identifiers.
+already-exists: 'In esm ghablan sabt shode'
+# errors.available • Preserve the arguments and command identifiers.
+available: 'Dar dastres • '
+# errors.center • Preserve the arguments and command identifiers.
+center: 'CENTER'
+# errors.camera-teleport-was-denied • Preserve the arguments and command identifiers.
+camera-teleport-was-denied: 'Server ejaze jabejaie doorbin nadad'
+# errors.cancelled • Preserve the arguments and command identifiers.
+cancelled: 'Laghv shod'
+# errors.cannot-hide-tutorial-entities • Preserve the arguments and command identifiers.
+cannot-hide-tutorial-entities: 'Mojudat makhfi nashodan'
+# errors.cannot-load • Preserve the arguments and command identifiers.
+cannot-load: 'Load nashod • '
+# errors.cannot-mix-stages-and-steps • Preserve the arguments and command identifiers.
+cannot-mix-stages-and-steps: 'Stages va steps ro ba ham nazar'
+# errors.choose-a-lesson-or-section • Preserve the arguments and command identifiers.
+choose-a-lesson-or-section: 'Yek dars ya bakhsh entekhab kon'
+# errors.citizens • Preserve the arguments and command identifiers.
+citizens: 'Citizens'
+# errors.citizens-spawn-failed • Preserve the arguments and command identifiers.
+citizens-spawn-failed: 'Citizens natunest NPC besaze'
+# errors.clipboard-empty • Preserve the arguments and command identifiers.
+clipboard-empty: 'Clipboard khaliye'
+# errors.currency-command-failed • Preserve the arguments and command identifiers.
+currency-command-failed: 'Dastoore pardakht ejra nashod'
+# errors.duplicate • Preserve the arguments and command identifiers.
+duplicate: 'Tekrari • '
+# errors.duplicate-alias • Preserve the arguments and command identifiers.
+duplicate-alias: 'Dastoore tekrari • '
+# errors.duplicate-extension • Preserve the arguments and command identifiers.
+duplicate-extension: 'Extension tekrari • '
+# errors.duplicate-lesson • Preserve the arguments and command identifiers.
+duplicate-lesson: 'Darse tekrari • '
+# errors.duplicate-steps • Preserve the arguments and command identifiers.
+duplicate-steps: 'Marhale tekrariye'
+# errors.duplicate-tutorial-id • Preserve the arguments and command identifiers.
+duplicate-tutorial-id: 'ID darse tekrariye'
+# errors.empty-or-unknown-workflow • Preserve the arguments and command identifiers.
+empty-or-unknown-workflow: 'Zanjire khali ya nashenakhte ast'
+# errors.expected-a-list-of-task-strings • Preserve the arguments and command identifiers.
+expected-a-list-of-task-strings: 'Listi az tamrinha benevis'
+# errors.expected-a-mapping-at • Preserve the arguments and command identifiers.
+expected-a-mapping-at: 'Map lazeme dar '
+# errors.expected-a-mapping-for • Preserve the arguments and command identifiers.
+expected-a-mapping-for: 'Map lazeme baraye '
+# errors.expected-a-name-and-a-pool • Preserve the arguments and command identifiers.
+expected-a-name-and-a-pool: 'Esm va majmue lazeme'
+# errors.expected-a-skin-name • Preserve the arguments and command identifiers.
+expected-a-skin-name: 'Esme skin ro benevis'
+# errors.expected-a-stage-name • Preserve the arguments and command identifiers.
+expected-a-stage-name: 'Esme marhale ro benevis'
+# errors.expected-a-stages-mapping • Preserve the arguments and command identifiers.
+expected-a-stages-mapping: 'Stages bayad map bashe'
+# errors.expected-a-steps-mapping • Preserve the arguments and command identifiers.
+expected-a-steps-mapping: 'Steps bayad map bashe'
+# errors.expected-boolean-accessibility • Preserve the arguments and command identifiers.
+expected-boolean-accessibility: 'True ya false baraye accessibility.'
+# errors.expected-effect-name-2s • Preserve the arguments and command identifiers.
+expected-effect-name-2s: 'Mesal effect NAME 2s'
+# errors.expected-index-and-duration-e-g-1 • Preserve the arguments and command identifiers.
+expected-index-and-duration-e-g-1: 'Shomare va zaman lazeme, mesle 1 0.5s'
+# errors.expected-layer-x-y-z-message • Preserve the arguments and command identifiers.
+expected-layer-x-y-z-message: 'Layer ro injoori benevis x y z message'
+# errors.expected-lesson • Preserve the arguments and command identifiers.
+expected-lesson: 'Dars lazeme'
+# errors.expected-lesson-folder-help • Preserve the arguments and command identifiers.
+expected-lesson-folder-help: 'Lesson-folder bayad help bashe'
+# errors.expected-living-npc • Preserve the arguments and command identifiers.
+expected-living-npc: 'NPC bayad zende bashe'
+# errors.expected-schema-3 • Preserve the arguments and command identifiers.
+expected-schema-3: 'Schema bayad 3 bashe'
+# errors.expected-setting-and-value • Preserve the arguments and command identifiers.
+expected-setting-and-value: 'Tanzim va meghdar ro vared kon'
+# errors.expected-spect-view-or-npc • Preserve the arguments and command identifiers.
+expected-spect-view-or-npc: 'Spect, view ya npc ro entekhab kon'
+# errors.expected-stage • Preserve the arguments and command identifiers.
+expected-stage: 'Marhale lazeme'
+# errors.expected-start-stop-or-save • Preserve the arguments and command identifiers.
+expected-start-stop-or-save: 'Start, stop ya save ro vared kon'
+# errors.expected-task-index-and-rule-or-clear • Preserve the arguments and command identifiers.
+expected-task-index-and-rule-or-clear: 'Shomare va ghanoon ya clear ro benevis'
+# errors.fixed • Preserve the arguments and command identifiers.
+fixed: 'FIXED'
+# errors.form-too-large • Preserve the arguments and command identifiers.
+form-too-large: 'Form kheili bozorge'
+# errors.free-9-inventory-slots • Preserve the arguments and command identifiers.
+free-9-inventory-slots: '9 khane khali kon'
+# errors.horizontal • Preserve the arguments and command identifiers.
+horizontal: 'HORIZONTAL'
+# errors.hidden • Preserve the arguments and command identifiers.
+hidden: 'Makhfi'
+# errors.history-is-empty • Preserve the arguments and command identifiers.
+history-is-empty: 'Tarikhche khaliye'
+# errors.hold-an-item • Preserve the arguments and command identifiers.
+hold-an-item: 'Yek item begir dastet'
+# errors.incomplete-translation • Preserve the arguments and command identifiers.
+incomplete-translation: 'Tarjome naghes ast'
+# errors.install-luckperms-for-permission-rewards • Preserve the arguments and command identifiers.
+install-luckperms-for-permission-rewards: 'Baraye permission LuckPerms nasb kon'
+# errors.invalid • Preserve the arguments and command identifiers.
+invalid: 'Nadorost • '
+# errors.invalid-yaml-in • Preserve the arguments and command identifiers.
+invalid-yaml-in: 'YAML eshtebahe dar '
+# errors.invalid-billboard • Preserve the arguments and command identifiers.
+invalid-billboard: 'Billboard namotabare'
+# errors.invalid-button • Preserve the arguments and command identifiers.
+invalid-button: 'Dokme nadoroste • '
+# errors.invalid-companion • Preserve the arguments and command identifiers.
+invalid-companion: 'Hamrah namotabare'
+# errors.invalid-configuration-layout • Preserve the arguments and command identifiers.
+invalid-configuration-layout: 'Chideshe tanzimat ghalate'
+# errors.invalid-editor-cancel-word • Preserve the arguments and command identifiers.
+invalid-editor-cancel-word: 'Editor.cancel-word ghalate'
+# errors.invalid-handbook-icon • Preserve the arguments and command identifiers.
+invalid-handbook-icon: 'Icon rahnama ghalate'
+# errors.invalid-handbook-slot • Preserve the arguments and command identifiers.
+invalid-handbook-slot: 'Slot rahnama ghalate'
+# errors.invalid-item-amount • Preserve the arguments and command identifiers.
+invalid-item-amount: 'Tedad item ghalate'
+# errors.invalid-item • Preserve the arguments and command identifiers.
+invalid-item: 'Item namotabar • '
+# errors.invalid-join-tutorial • Preserve the arguments and command identifiers.
+invalid-join-tutorial: 'Darse vorud eshtebahe'
+# errors.invalid-layer-offset • Preserve the arguments and command identifiers.
+invalid-layer-offset: 'Fasele layer eshtebahe'
+# errors.invalid-layout • Preserve the arguments and command identifiers.
+invalid-layout: 'Chidesh eshtebahe • '
+# errors.invalid-menu-icon • Preserve the arguments and command identifiers.
+invalid-menu-icon: 'Icon menu eshtebahe • '
+# errors.invalid-mode-for • Preserve the arguments and command identifiers.
+invalid-mode-for: 'Mode eshtebahe baraye '
+# errors.invalid-party-command • Preserve the arguments and command identifiers.
+invalid-party-command: 'Dastoore goruh ghalate'
+# errors.invalid-period • Preserve the arguments and command identifiers.
+invalid-period: 'Doreye zamani ghalate'
+# errors.invalid-pool-chance • Preserve the arguments and command identifiers.
+invalid-pool-chance: 'Shanse jayeze ghalate'
+# errors.invalid-prerequisite • Preserve the arguments and command identifiers.
+invalid-prerequisite: 'Pishniaz ghalate • '
+# errors.invalid-target • Preserve the arguments and command identifiers.
+invalid-target: 'Hadaf namotabare'
+# errors.invalid-text-animation • Preserve the arguments and command identifiers.
+invalid-text-animation: 'Animation ghalate'
+# errors.invalid-tutorial • Preserve the arguments and command identifiers.
+invalid-tutorial: 'Dars namotabare • '
+# errors.invalid-view-anchor • Preserve the arguments and command identifiers.
+invalid-view-anchor: 'Jaygahe matn namotabare'
+# errors.inventory-full • Preserve the arguments and command identifiers.
+inventory-full: 'Inventory pore'
+# errors.leader-co-op-lesson-required • Preserve the arguments and command identifiers.
+leader-co-op-lesson-required: 'Rahbar va darse goruh lazeme'
+# errors.look-at-a-block-within • Preserve the arguments and command identifiers.
+look-at-a-block-within: 'Be bloki dar in fasele negah kon • '
+# errors.luckperms • Preserve the arguments and command identifiers.
+luckperms: 'LuckPerms'
+# errors.luckperms-unavailable • Preserve the arguments and command identifiers.
+luckperms-unavailable: 'LuckPerms dar dastres nist'
+# errors.maximum-54-answers • Preserve the arguments and command identifiers.
+maximum-54-answers: 'Hadaksar 54 javab'
+# errors.missing • Preserve the arguments and command identifiers.
+missing: 'Peyda nashod • '
+# errors.missing-answer-for-a-branch • Preserve the arguments and command identifiers.
+missing-answer-for-a-branch: 'Baraye shakhe javab nist'
+# errors.missing-branch • Preserve the arguments and command identifiers.
+missing-branch: 'Shakhe peyda nashod • '
+# errors.missing-config • Preserve the arguments and command identifiers.
+missing-config: 'Tanzim peyda nashod • '
+# errors.missing-lesson • Preserve the arguments and command identifiers.
+missing-lesson: 'Dars nist'
+# errors.missing-lines-for • Preserve the arguments and command identifiers.
+missing-lines-for: 'Matn nist baraye '
+# errors.missing-stage • Preserve the arguments and command identifiers.
+missing-stage: 'Marhale nist • '
+# errors.missing-storage • Preserve the arguments and command identifiers.
+missing-storage: 'Zakhire nist'
+# errors.missing-tutorials • Preserve the arguments and command identifiers.
+missing-tutorials: 'Darsi nist'
+# errors.missing-value • Preserve the arguments and command identifiers.
+missing-value: 'Meghdar ro vared kon'
+# errors.missing-value-see-hg-help • Preserve the arguments and command identifiers.
+missing-value-see-hg-help: 'Meghdar nist. /hg help ro bebin'
+# errors.npc-spawn-was-denied • Preserve the arguments and command identifiers.
+npc-spawn-was-denied: 'NPC spawn nashod. Mogheiat, chunk va ghavanine region ro check kon'
+# errors.npc-unavailable • Preserve the arguments and command identifiers.
+npc-unavailable: 'NPC dar dastres nist'
+# errors.npc-was-removed • Preserve the arguments and command identifiers.
+npc-was-removed: 'NPC hazf shod'
+# errors.next • Preserve the arguments and command identifiers.
+next: 'Badi • '
+# errors.no-active-question • Preserve the arguments and command identifiers.
+no-active-question: 'Soale faal nadari'
+# errors.no-active-tutorial • Preserve the arguments and command identifiers.
+no-active-tutorial: 'Darse faal nadari'
+# errors.no-pending-invite • Preserve the arguments and command identifiers.
+no-pending-invite: 'Davati nadari'
+# errors.no-skip-pending • Preserve the arguments and command identifiers.
+no-skip-pending: 'Darkhaste rad kardan nadari'
+# errors.no-stages • Preserve the arguments and command identifiers.
+no-stages: 'Marhale nadari'
+# errors.no-walkable-route-add-intermediate-waypoints • Preserve the arguments and command identifiers.
+no-walkable-route-add-intermediate-waypoints: 'Masir peyda nashod. Noghteye miyani bezar'
+# errors.player-requires-citizens • Preserve the arguments and command identifiers.
+player-requires-citizens: 'PLAYER be Citizens niaz dare'
+# errors.packet-model-unavailable • Preserve the arguments and command identifiers.
+packet-model-unavailable: 'Model packet nist • '
+# errors.pause-disabled • Preserve the arguments and command identifiers.
+pause-disabled: 'Tavaghof gheyr faale'
+# errors.permission-denied • Preserve the arguments and command identifiers.
+permission-denied: 'Dastresi nadari'
+# errors.player-unavailable • Preserve the arguments and command identifiers.
+player-unavailable: 'Bazikon dar dastres nist'
+# errors.points-deposit-rejected • Preserve the arguments and command identifiers.
+points-deposit-rejected: 'Pardakhte emtiaz rad shod'
+# errors.pool-entry-50-diamond-1 • Preserve the arguments and command identifiers.
+pool-entry-50-diamond-1: 'Mesale pool • 50 DIAMOND 1'
+# errors.read-only-schema • Preserve the arguments and command identifiers.
+read-only-schema: 'Schema faghat khandaniye'
+# errors.record-at-least-two-samples • Preserve the arguments and command identifiers.
+record-at-least-two-samples: 'Hadaghal 2 noghte zabt kon'
+# errors.recovery-teleport-was-rejected • Preserve the arguments and command identifiers.
+recovery-teleport-was-rejected: 'Teleport bazyabi rad shod'
+# errors.recursive-workflow • Preserve the arguments and command identifiers.
+recursive-workflow: 'Zanjire nemitune khodesh ro ejra kone'
+# errors.refusing-to-overwrite • Preserve the arguments and command identifiers.
+refusing-to-overwrite: 'File mojood avaz nemishe • '
+# errors.requirements-unmet • Preserve the arguments and command identifiers.
+requirements-unmet: 'Pishniazha kamel nistan'
+# errors.reserved-name • Preserve the arguments and command identifiers.
+reserved-name: 'Esme rezerv shode • '
+# errors.return-teleport-was-denied • Preserve the arguments and command identifiers.
+return-teleport-was-denied: 'Teleport bargasht rad shod'
+# errors.select-the-active-source-and-a-different • Preserve the arguments and command identifiers.
+select-the-active-source-and-a-different: 'Mabdae faal va maghsade motefavet entekhab kon'
+# errors.skipping-disabled • Preserve the arguments and command identifiers.
+skipping-disabled: 'Rad kardan gheyr faale'
+# errors.slots-start-at-1 • Preserve the arguments and command identifiers.
+slots-start-at-1: 'Slot az 1 shoroo mishe'
+# errors.spectator-mode-was-denied • Preserve the arguments and command identifiers.
+spectator-mode-was-denied: 'Spectator rad shod'
+# errors.stage-already-exists • Preserve the arguments and command identifiers.
+stage-already-exists: 'Marhale ghablan sakhte shode'
+# errors.stage-cancelled • Preserve the arguments and command identifiers.
+stage-cancelled: 'Marhale laghv shod'
+# errors.stage-requirements-unmet • Preserve the arguments and command identifiers.
+stage-requirements-unmet: 'Pishniaze marhale kamel nist'
+# errors.start-a-preview-first • Preserve the arguments and command identifiers.
+start-a-preview-first: 'Aval pishnamayesh ro shoroo kon'
+# errors.start-cancelled • Preserve the arguments and command identifiers.
+start-cancelled: 'Shoroo laghv shod'
+# errors.target-exists • Preserve the arguments and command identifiers.
+target-exists: 'Maghsad vojud dare'
+# errors.this-action-needs-a-player • Preserve the arguments and command identifiers.
+this-action-needs-a-player: 'Baraye in kar vared bazi sho'
+# errors.this-page-is-full • Preserve the arguments and command identifiers.
+this-page-is-full: 'Safhe pore'
+# errors.tutorial-removed • Preserve the arguments and command identifiers.
+tutorial-removed: 'Dars hazf shod'
+# errors.two-controls-use-the-same-slot • Preserve the arguments and command identifiers.
+two-controls-use-the-same-slot: 'Do dokme ye slot daran'
+# errors.unexpected-link • Preserve the arguments and command identifiers.
+unexpected-link: 'Link gheyr mojaz • '
+# errors.unknown • Preserve the arguments and command identifiers.
+unknown: 'Nashenakhte • '
+# errors.unknown-action • Preserve the arguments and command identifiers.
+unknown-action: 'Amal nashenakhte ast'
+# errors.unknown-action-see-hg-help • Preserve the arguments and command identifiers.
+unknown-action-see-hg-help: 'Amal nashenakhte ast. /hg help ro bebin'
+# errors.unknown-bookmark • Preserve the arguments and command identifiers.
+unknown-bookmark: 'Neshane nist'
+# errors.unknown-field • Preserve the arguments and command identifiers.
+unknown-field: 'Field nashenakhte • '
+# errors.unknown-lesson • Preserve the arguments and command identifiers.
+unknown-lesson: 'Dars peyda nashod'
+# errors.unknown-menu-material • Preserve the arguments and command identifiers.
+unknown-menu-material: 'Material menu nashenakhte • '
+# errors.unknown-pool • Preserve the arguments and command identifiers.
+unknown-pool: 'Pool peyda nashod • '
+# errors.unknown-revision • Preserve the arguments and command identifiers.
+unknown-revision: 'Noskhe peyda nashod'
+# errors.unknown-reward-command • Preserve the arguments and command identifiers.
+unknown-reward-command: 'Dastoore jayeze nashenakhte • '
+# errors.unknown-reward-pool • Preserve the arguments and command identifiers.
+unknown-reward-pool: 'Majmueye jayeze nist • '
+# errors.unknown-setting • Preserve the arguments and command identifiers.
+unknown-setting: 'Tanzim peyda nashod • '
+# errors.unknown-stage • Preserve the arguments and command identifiers.
+unknown-stage: 'Marhale peyda nashod'
+# errors.unknown-stage-mode • Preserve the arguments and command identifiers.
+unknown-stage-mode: 'Mode marhale nashenakhte ast'
+# errors.unknown-tool • Preserve the arguments and command identifiers.
+unknown-tool: 'Abzar nashenakhte ast'
+# errors.unknown-tutorial • Preserve the arguments and command identifiers.
+unknown-tutorial: 'Amuzesh peyda nashod'
+# errors.use-1-40-lowercase-letters-digits-or • Preserve the arguments and command identifiers.
+use-1-40-lowercase-letters-digits-or: '1 ta 40 harfe koochik, adad, _ ya -'
+# errors.use-auto-true-or-false • Preserve the arguments and command identifiers.
+use-auto-true-or-false: 'Auto, true ya false ro entekhab kon'
+# errors.use-help-mode-id-yml • Preserve the arguments and command identifiers.
+use-help-mode-id-yml: 'Az help/<mode>/<id>.yml estefade kon'
+# errors.use-options-only-with-compact-stages • Preserve the arguments and command identifiers.
+use-options-only-with-compact-stages: 'Options faghat baraye stages ast'
+# errors.use-true-or-false • Preserve the arguments and command identifiers.
+use-true-or-false: 'True ya false ro benevis'
+# errors.vertical • Preserve the arguments and command identifiers.
+vertical: 'VERTICAL'
+# errors.vault-deposit-failed • Preserve the arguments and command identifiers.
+vault-deposit-failed: 'Pardakhte Vault nashod'
+# errors.vault-economy-provider-unavailable • Preserve the arguments and command identifiers.
+vault-economy-provider-unavailable: 'Economy baraye Vault faal nist'
+# errors.world-unavailable • Preserve the arguments and command identifiers.
+world-unavailable: 'Donya dar dastres nist • '
+# errors.worldguard-adapter-failed • Preserve the arguments and command identifiers.
+worldguard-adapter-failed: 'Etesale WorldGuard khata dad'
+# errors.wrong-mode-for • Preserve the arguments and command identifiers.
+wrong-mode-for: 'Mode ghalate baraye '
+# errors.wrong-origin • Preserve the arguments and command identifiers.
+wrong-origin: 'Mabda ghalate'
+# errors.wrong-stage-index • Preserve the arguments and command identifiers.
+wrong-stage-index: 'Shomareye marhale ghalate'
+# errors.operator • Preserve the arguments and command identifiers.
+operator: 'Bayad OP bashi'
+# errors.invalid-language • Preserve the arguments and command identifiers.
+invalid-language: 'Esme zaban ghalate'
+# errors.unknown-language • Preserve the arguments and command identifiers.
+unknown-language: 'Zaban nashenakhte • '
+# errors.position • Preserve the arguments and command identifiers.
+position: 'Jaygah bayad bashe 1..'
+# errors.expected-world • Preserve the arguments and command identifiers.
+expected-world: 'World x y z yaw pitch ro vared kon'
+# errors.invalid-number • Preserve the arguments and command identifiers.
+invalid-number: 'Adad ghalate'
+# errors.expected-list • Preserve the arguments and command identifiers.
+expected-list: 'List lazeme'
+# errors.read-only • Preserve the arguments and command identifiers.
+read-only: 'In tanzim faghat khandaniye'
+# errors.wrong-mode • Preserve the arguments and command identifiers.
+wrong-mode: 'Mode eshtebahe'
+# errors.complete-stage • Preserve the arguments and command identifiers.
+complete-stage: 'Aval tamrinaye marhale ro anjam bede'
+# errors.menu-cancelled • Preserve the arguments and command identifiers.
+menu-cancelled: 'Baz shodane menu laghv shod'
+# errors.preview-cancelled • Preserve the arguments and command identifiers.
+preview-cancelled: 'Pishnamayesh shoroo nashod'

@@ -1,0 +1,73 @@
+# Global settings. Each section in the editor has its own file under this directory.
+# Start /tutorial docs or use /hg lab view to build your first draft.
+# Keep the existing schema number for migration.
+schema: 3
+# Set server-wide behavior. Individual lessons live in help/<mode>/.
+settings:
+  # Create language/<id>/ with translated YAML files, then use /hg lang <id> as OP.
+  # Use the ID of an installed language folder. Operators can run /hg lang en.
+  language: en
+  # Convert Latin prose to small capitals. Disable for standard text.
+  small-caps: true
+  # Set true to enable this feature or false to turn it off.
+  enabled: true
+  # Enter an automatic lesson ID or leave empty for manual starts.
+  join: ''
+  # Only start the join lesson on the first visit.
+  first-join-only: true
+  # Use a duration such as 2s or 0.5s before automatic playback.
+  join-delay: 2s
+  # Add a slash-free shortcut to /tutorial on each line.
+  aliases:
+  # Entry 1 for aliases. Keep entries in the intended order.
+  - learn
+  # Override the chat prefix. The stock value follows the active language.
+  prefix: '&3HelpGen &8» &r'
+  # Set the success message. Keep {name} to insert the lesson ID.
+  finish: '&aCompleted {name}!'
+  # Set the reply when a viewer exits early.
+  stopped: '&eTutorial stopped.'
+  # Explain why a restricted lesson cannot start.
+  locked: '&cThis tutorial is locked.'
+  # Explain how to leave an active session before starting another.
+  busy: '&eUse /tutorial stop first.'
+  # Set the reply for unavailable or unpublished lessons.
+  unavailable: '&cThis tutorial is unavailable.'
+  # Refresh placeholders and animations every 1 to 100 ticks. View follows separately.
+  refresh-ticks: 5
+  # Keep 1 to 1000 configuration snapshots.
+  backups: 30
+  # Set the checkpoint interval in seconds with an s suffix.
+  autosave: 15s
+  # List the caption languages accepted by /tutorial language.
+  languages:
+  # Entry 1 for languages. Keep entries in the intended order.
+  - en
+  # Entry 2 for languages. Keep entries in the intended order.
+  - fa
+  # Enable proxy transfers when player records are shared.
+  network: false
+  # Enter the unique proxy name for this server.
+  server-name: local
+  # Choose the lesson started by /tutorial assistant.
+  assistant: docs_player
+  # Offer related tutorials after matching events.
+  suggestions: true
+  # Set the number of failed interactions before a suggestion.
+  failed-attempts: 3
+  # Use an installed PacketEvents provider for private visuals.
+  private-packets: false
+  # Configure the optional local web editor below.
+  web:
+    # Enable the optional loopback editor only when needed.
+    enabled: false
+    # Choose a free loopback port between 1024 and 65535.
+    port: 8787
+  # Supply a hosted resource pack URL or leave empty.
+  resource-pack: ''
+  # Use the glyph mapped to the overlay in the cinematic pack.
+  bar-glyph: 
+  # Restore player state after interrupted sessions.
+  recovery: true
+# Leave empty in the bootstrap. Put lessons under help/.
+tutorials: {}

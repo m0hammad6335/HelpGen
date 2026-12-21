@@ -1,0 +1,60 @@
+# home.language • Preserve the arguments and command identifiers.
+language: '&dLanguage'
+# home.run • Preserve the arguments and command identifiers.
+run: '&cCommand console'
+# home.languageLore • Preserve the arguments and command identifiers.
+languageLore: '&7Active pack &8› &f{0}/n&d▸ &fChoose a language pack'
+# home.runLore • Preserve the arguments and command identifiers.
+runLore: '&7Run a command from the studio./n&c▸ &fEnter a command in chat'
+# home.title • Preserve the arguments and command identifiers.
+title: '&8&lHelpGen &4◆ &8v1.0.0'
+# home.studio-tools • Preserve the arguments and command identifiers.
+studio-tools: '&6Studio tools'
+# home.spect • Preserve the arguments and command identifiers.
+spect: '&b&lSpect &8· &fCamera'
+# home.camera-tours • Preserve the arguments and command identifiers.
+camera-tours: '&7Set camera angles and keyframes./n&b▸ &fBrowse camera tours'
+# home.view • Preserve the arguments and command identifiers.
+view: '&d&lView &8· &fLabels'
+# home.floating-lessons • Preserve the arguments and command identifiers.
+floating-lessons: '&7Style text, lighting and placement./n&d▸ &fBrowse floating lessons'
+# home.npc • Preserve the arguments and command identifiers.
+npc: '&6&lNPC &8· &fGuides'
+# home.guided-routes • Preserve the arguments and command identifiers.
+guided-routes: '&7Record routes and meeting points./n&6▸ &fBrowse walking guides'
+# home.settings • Preserve the arguments and command identifiers.
+settings: '&bConfiguration'
+# home.player-menu • Preserve the arguments and command identifiers.
+player-menu: '&aPlayer menu'
+# home.right-click-to-edit-layout • Preserve the arguments and command identifiers.
+right-click-to-edit-layout: '&aLeft click &8· &fPreview the catalog/n&6Right click &8· &fEdit its layout'
+# home.workflows • Preserve the arguments and command identifiers.
+workflows: '&eWorkflows'
+# home.help • Preserve the arguments and command identifiers.
+help: '&bHelp'
+# home.reload • Preserve the arguments and command identifiers.
+reload: '&cValidate & reload'
+# home.click-for-a-chat-suggestion • Preserve the arguments and command identifiers.
+click-for-a-chat-suggestion: '&e▸ &fInsert this command in chat'
+# home.back • Preserve the arguments and command identifiers.
+back: '&eBack'
+# home.helpgen-workflows • Preserve the arguments and command identifiers.
+helpgen-workflows: '&3HelpGen • Workflows'
+# home.click-to-run-right-click-to-edit • Preserve the arguments and command identifiers.
+click-to-run-right-click-to-edit: '&eClick to run, right click to edit'
+# home.new-workflow • Preserve the arguments and command identifiers.
+new-workflow: '&aNew workflow'
+# home.previous • Preserve the arguments and command identifiers.
+previous: 'Previous'
+# home.next • Preserve the arguments and command identifiers.
+next: 'Next'
+# home.helpgen • Preserve the arguments and command identifiers.
+helpgen: '&3HelpGen • '
+# home.click-to-edit-right-click-to-preview • Preserve the arguments and command identifiers.
+click-to-edit-right-click-to-preview: '&bLeft click &8· &fEdit this lesson/n&dRight click &8· &fPreview it'
+# home.previous-label • Preserve the arguments and command identifiers.
+previous-label: '&ePrevious'
+# home.next-label • Preserve the arguments and command identifiers.
+next-label: '&eNext'
+# home.create • Preserve the arguments and command identifiers.
+create: '&aCreate'

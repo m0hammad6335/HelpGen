@@ -1,0 +1,13 @@
+# /hg config get messages  |  /hg menu > messages
+# List the required actions in order. Each event satisfies at most one entry.
+tasks:
+  # Set prompt here. Keep {index}, {size}, {task}, {count}, {required}.
+  prompt: '&6[{index}/{size}] &f{task} &7({count}/{required})'
+  # Set done here.
+  done: '&aAll tasks completed.'
+  # Set failed here. Keep {failure}.
+  failed: '&cChallenge failed • {failure}'
+  # Set timer here. Keep {seconds}.
+  timer: '&e⏱ {seconds}s'
+  # Set progress here. Keep {kind}, {count}, {required}.
+  progress: '&b{kind} {count}/{required}'

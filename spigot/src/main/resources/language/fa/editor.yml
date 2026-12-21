@@ -1,0 +1,108 @@
+# editor.newKey • Preserve the arguments and command identifiers.
+newKey: '&aEzafe kardan'
+# editor.deleteKey • Preserve the arguments and command identifiers.
+deleteKey: '&cHazfe mored'
+# editor.list • Preserve the arguments and command identifiers.
+list: '&7Click rast baraye virayeshe yek mored'
+# editor.listTitle • Preserve the arguments and command identifiers.
+listTitle: '&8List • '
+# editor.append • Preserve the arguments and command identifiers.
+append: '&aEzafe be akhar'
+# editor.change • Preserve the arguments and command identifiers.
+change: '&7Chap baraye taghir, rast baraye hazf'
+# editor.move • Preserve the arguments and command identifiers.
+move: '&eJabejai'
+# editor.insert • Preserve the arguments and command identifiers.
+insert: '&aDarj'
+# editor.back • Preserve the arguments and command identifiers.
+back: '&fBargasht'
+# editor.next • Preserve the arguments and command identifiers.
+next: '&fBadi'
+# editor.previous • Preserve the arguments and command identifiers.
+previous: '&fGhabli'
+# editor.authoring-tools • Preserve the arguments and command identifiers.
+authoring-tools: '&3Abzare sakht'
+# editor.new-pool • Preserve the arguments and command identifiers.
+new-pool: '&aMajmueye jayeze'
+# editor.translate-caption • Preserve the arguments and command identifiers.
+translate-caption: '&aTarjomeye zirnevis'
+# editor.record-camera • Preserve the arguments and command identifiers.
+record-camera: '&aZabte doorbin'
+# editor.back-label • Preserve the arguments and command identifiers.
+back-label: '&eBargasht'
+# editor.migrate-source-target-url • Preserve the arguments and command identifiers.
+migrate-source-target-url: '&7migrate <mabda> <maghsad> [url]'
+# editor.jump-pause-resume-back-seek-speed-value • Preserve the arguments and command identifiers.
+jump-pause-resume-back-seek-speed-value: '&7jump|pause|resume|back|seek|speed [meghdar]'
+# editor.name-username • Preserve the arguments and command identifiers.
+name-username: '&7<esm> <username>'
+# editor.type-name • Preserve the arguments and command identifiers.
+type-name: '&7<noe> <esm> '
+# editor.name-revision • Preserve the arguments and command identifiers.
+name-revision: '&7<esm> <noskhe>'
+# editor.name-copy • Preserve the arguments and command identifiers.
+name-copy: '&7<esm> <copy>'
+# editor.lesson-steps-stage • Preserve the arguments and command identifiers.
+lesson-steps-stage: '&7<dars>[.steps.stage]'
+# editor.lesson-stage • Preserve the arguments and command identifiers.
+lesson-stage: '&7<dars> [marhale]'
+# editor.lesson • Preserve the arguments and command identifiers.
+lesson: '&7<dars>'
+# editor.favorites • Preserve the arguments and command identifiers.
+favorites: '&3Alaghemandiha'
+# editor.search • Preserve the arguments and command identifiers.
+search: '&3Jostoju'
+# editor.right-click-to-bookmark • Preserve the arguments and command identifiers.
+right-click-to-bookmark: '&eBaraye neshane click rast kon'
+# editor.next-label • Preserve the arguments and command identifiers.
+next-label: '&7Badi'
+# editor.studio • Preserve the arguments and command identifiers.
+studio: '&7Studio'
+# editor.configuration • Preserve the arguments and command identifiers.
+configuration: '&7Tanzimat'
+# editor.open-section • Preserve the arguments and command identifiers.
+open-section: '&7Baz kardane bakhsh'
+# editor.right-click-use-current-pose • Preserve the arguments and command identifiers.
+right-click-use-current-pose: '&7Click rast baraye sabte inja'
+# editor.click-to-edit • Preserve the arguments and command identifiers.
+click-to-edit: '&bClick baraye virayesh'
+# editor.previous-label • Preserve the arguments and command identifiers.
+previous-label: '&7Ghabli'
+# editor.add-stage • Preserve the arguments and command identifiers.
+add-stage: '&aEzafe kardane marhale'
+# editor.preview • Preserve the arguments and command identifiers.
+preview: '&aPishnamayesh'
+# editor.rewards • Preserve the arguments and command identifiers.
+rewards: '&eJavayez'
+# editor.timeline • Preserve the arguments and command identifiers.
+timeline: '&eKhatte zaman'
+# editor.delete-tutorial • Preserve the arguments and command identifiers.
+delete-tutorial: '&cHazfe dars'
+# editor.swap-with-stage-number • Preserve the arguments and command identifiers.
+swap-with-stage-number: '&7Shomareye marhaleye jaygozin'
+# editor.ordered-task • Preserve the arguments and command identifiers.
+ordered-task: '&bTamrine tartibi'
+# editor.route-wand • Preserve the arguments and command identifiers.
+route-wand: '&6Choobe masir'
+# editor.remove-stage • Preserve the arguments and command identifiers.
+remove-stage: '&cHazfe marhale'
+# editor.timeline-label • Preserve the arguments and command identifiers.
+timeline-label: '&3Khatte zaman • '
+# editor.pick-up-then-click-another-stage • Preserve the arguments and command identifiers.
+pick-up-then-click-another-stage: '&7Entekhab kon, bad rooye marhaleye dige click kon'
+# editor.right-click-to-edit • Preserve the arguments and command identifiers.
+right-click-to-edit: '&7Click rast baraye virayesh'
+# editor.preview-label • Preserve the arguments and command identifiers.
+preview-label: '&ePishnamayesh'
+# editor.frames • Preserve the arguments and command identifiers.
+frames: '&7Frameha • '
+# editor.captions • Preserve the arguments and command identifiers.
+captions: '&7Zirnevisha • '
+# editor.effects • Preserve the arguments and command identifiers.
+effects: '&7Efektha'
+# editor.toolbox • Preserve the arguments and command identifiers.
+toolbox: '&7Jabe abzar'
+# editor.show-path • Preserve the arguments and command identifiers.
+show-path: '&7Namayeshe masir'
+# editor.editor • Preserve the arguments and command identifiers.
+editor: '&7Virayeshgar'

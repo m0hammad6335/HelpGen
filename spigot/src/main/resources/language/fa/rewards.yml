@@ -1,0 +1,32 @@
+# rewards.rewards • Preserve the arguments and command identifiers.
+rewards: '&3Javayez • '
+# rewards.previous • Preserve the arguments and command identifiers.
+previous: '&bGhabli'
+# rewards.next • Preserve the arguments and command identifiers.
+next: '&bBadi'
+# rewards.slot • Preserve the arguments and command identifiers.
+slot: '&7Khane '
+# rewards.back • Preserve the arguments and command identifiers.
+back: '&eBargasht'
+# rewards.enabled • Preserve the arguments and command identifiers.
+enabled: '&aFaal '
+# rewards.money • Preserve the arguments and command identifiers.
+money: '&6Pool '
+# rewards.all-reward-settings • Preserve the arguments and command identifiers.
+all-reward-settings: '&eHame tanzimate javayez'
+# rewards.copy-from-your-inventory • Preserve the arguments and command identifiers.
+copy-from-your-inventory: '&7Az inventory khodet copy kon'
+# rewards.right-click-a-reward-to-remove • Preserve the arguments and command identifiers.
+right-click-a-reward-to-remove: '&7Baraye hazf click rast kon'
+# rewards.reward-mailbox • Preserve the arguments and command identifiers.
+reward-mailbox: '&3Sandoghe javayez'
+# rewards.collect • Preserve the arguments and command identifiers.
+collect: '&aDaryaft '
+# rewards.next-label • Preserve the arguments and command identifiers.
+next-label: '&eBadi'
+# rewards.pick-one-per-choice-group • Preserve the arguments and command identifiers.
+pick-one-per-choice-group: '&bAz har goruh yeki ro entekhab kon'
+# rewards.collect-item • Preserve the arguments and command identifiers.
+collect-item: '&cDaryaft in item'
+# rewards.choose-item • Preserve the arguments and command identifiers.
+choose-item: '&cEntekhab in item • Faghat yeki az har goruh'

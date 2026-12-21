@@ -1,0 +1,17 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>ir.devwebs</groupId>
+    <artifactId>helpgen-parent</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>helpgen-core</artifactId>
+  <dependencies>
+    <dependency>
+      <groupId>ir.devwebs</groupId><artifactId>helpgen-api</artifactId><version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>com.zaxxer</groupId><artifactId>HikariCP</artifactId><version>4.0.3</version>
+    </dependency>
+  </dependencies>
+</project>

@@ -1,0 +1,37 @@
+name: HelpGen
+version: '1.0.0'
+main: ir.devwebs.helpgen.spigot.HelpGen
+api-version: '1.16'
+author: Mohamad Nikkhah
+authors: [m0hammad1, m0hammad6335]
+website: https://devwebs.ir
+description: Personal camera tours, floating lessons and NPC guides
+softdepend: [Citizens, PlaceholderAPI, Vault, WorldGuard, LuckPerms, ItemsAdder, Oraxen, MythicMobs, PlayerPoints, Skript, packetevents]
+folia-supported: true
+
+# Plugin descriptor field commands. Keep it consistent with the server and Java entry point.
+commands:
+  # Plugin descriptor field helpgen. Keep it consistent with the server and Java entry point.
+  helpgen:
+    # Plugin descriptor field aliases. Keep it consistent with the server and Java entry point.
+    aliases: [hg]
+    # Plugin descriptor field description. Keep it consistent with the server and Java entry point.
+    description: Manage HelpGen tutorials
+    # Plugin descriptor field permission. Keep it consistent with the server and Java entry point.
+    permission: helpgen.admin
+  # Plugin descriptor field tutorial. Keep it consistent with the server and Java entry point.
+  tutorial:
+    # Plugin descriptor field description. Keep it consistent with the server and Java entry point.
+    description: Browse, start or stop a tutorial
+    # Plugin descriptor field permission. Keep it consistent with the server and Java entry point.
+    permission: helpgen.use
+# Plugin descriptor field permissions. Keep it consistent with the server and Java entry point.
+permissions:
+  # Plugin descriptor field helpgen.admin. Keep it consistent with the server and Java entry point.
+  helpgen.admin:
+    # Plugin descriptor field default. Keep it consistent with the server and Java entry point.
+    default: op
+  # Plugin descriptor field helpgen.use. Keep it consistent with the server and Java entry point.
+  helpgen.use:
+    # Plugin descriptor field default. Keep it consistent with the server and Java entry point.
+    default: true

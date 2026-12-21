@@ -1,0 +1,34 @@
+# chat.prefix • Preserve the arguments and command identifiers.
+prefix: '&c&lH&f&lG &8┃ &r'
+# chat.ok • Preserve the arguments and command identifiers.
+ok: '&a&l✔ &fChanges applied to &b{0}'
+# chat.error • Preserve the arguments and command identifiers.
+error: '&c&l✕ &f{0}'
+# chat.reloaded • Preserve the arguments and command identifiers.
+reloaded: '&a&l✔ &fConfiguration, lessons and languages &areloaded.'
+# chat.language • Preserve the arguments and command identifiers.
+language: '&fInterface language &8› &b{0}'
+# chat.captions • Preserve the arguments and command identifiers.
+captions: '&fCaption language &8› &b{0}'
+# chat.speed • Preserve the arguments and command identifiers.
+speed: '&fPlayback speed &8› &b{0}×'
+# chat.invite • Preserve the arguments and command identifiers.
+invite: '&f{0} &7invited you &8· &b/tutorial party accept'
+# chat.party • Preserve the arguments and command identifiers.
+party: '&fParty &8› &b{0}'
+# chat.auto • Preserve the arguments and command identifiers.
+auto: '&fAuto-start &8› &b{0}'
+# chat.answer • Preserve the arguments and command identifiers.
+answer: '&c{0} &8› &f{1}'
+# chat.action • Preserve the arguments and command identifiers.
+action: '&c&l[ &f{0} &c&l]'
+# chat.input • Preserve the arguments and command identifiers.
+input: '&b✎ &f{0}/n&7Type &c{1} &7to cancel without saving.'
+# chat.picked • Preserve the arguments and command identifiers.
+picked: '&bSelected &f{0} &8· &7Click a second stage to swap their positions.'
+# chat.web • Preserve the arguments and command identifiers.
+web: '&bhttp://127.0.0.1:{0}/&7/nPrivate session key &8› &f{1}'
+# chat.disabled • Preserve the arguments and command identifiers.
+disabled: '&eStudio is offline. &7Enable it with &f/hg config set settings.web.enabled true &7{0}'
+# chat.operator • Preserve the arguments and command identifiers.
+operator: '&cOnly a server operator can change the language.'

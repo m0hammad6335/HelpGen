@@ -1,0 +1,34 @@
+# Console entry for ready. Keep {0}, {1}.
+ready: 'Ready • tutorials {0} • storage {1}'
+# Console entry for failed.
+failed: 'Could not start HelpGen'
+# Console entry for analytics. Keep {0}.
+analytics: 'Analytics save failed • {0}'
+# Console entry for listener. Keep {0}.
+listener: 'External event handler failed • {0}'
+# Console entry for skript. Keep {0}.
+skript: 'Skript integration failed • {0}'
+# Console entry for network. Keep {0}.
+network: 'Network request failed • {0}'
+# Console entry for citizens. Keep {0}.
+citizens: 'Citizens cleanup failed • {0}'
+# Console entry for scheduler. Keep {0}.
+scheduler: 'Scheduled task failed • {0}'
+# Console entry for recovery. Keep {0}, {1}.
+recovery: 'Recovery failed for {0} • {1}'
+# Console entry for restore. Keep {0}.
+restore: 'Restoring player {0}'
+# Console entry for complete.
+complete: 'Completion listener failed'
+# Console entry for tutorial. Keep {0}.
+tutorial: 'Tutorial failed for {0}'
+# Console entry for storage.
+storage: 'Closing storage'
+# Console entry for pending. Keep {0}.
+pending: 'Pending record {0}'
+# Console entry for flush.
+flush: 'Storage flush failed'
+# Console entry for papi.
+papi: 'HelpGen • incompatible PlaceholderAPI'
+# Console entry for web. Keep {0}.
+web: 'Web editor failed • {0}'

@@ -1,0 +1,68 @@
+# hints.x • Preserve the arguments and command identifiers.
+x: '[x]'
+# hints.y • Preserve the arguments and command identifiers.
+y: '[y]'
+# hints.z • Preserve the arguments and command identifiers.
+z: '[z]'
+# hints.yaw • Preserve the arguments and command identifiers.
+yaw: '[yaw]'
+# hints.pitch • Preserve the arguments and command identifiers.
+pitch: '[pitch]'
+# hints.world • Preserve the arguments and command identifiers.
+world: '[world]'
+# hints.enter • Preserve the arguments and command identifiers.
+enter: '[enter]'
+# hints.name • Preserve the arguments and command identifiers.
+name: '[name]'
+# hints.stage • Preserve the arguments and command identifiers.
+stage: '[stage]'
+# hints.index • Preserve the arguments and command identifiers.
+index: '[index]'
+# hints.message • Preserve the arguments and command identifiers.
+message: '[message]'
+# hints.value • Preserve the arguments and command identifiers.
+value: '[value]'
+# hints.seconds • Preserve the arguments and command identifiers.
+seconds: '[seconds]'
+# hints.amount • Preserve the arguments and command identifiers.
+amount: '[amount]'
+# hints.key • Preserve the arguments and command identifiers.
+key: '[key]'
+# hints.text • Preserve the arguments and command identifiers.
+text: '[text]'
+# hints.url • Preserve the arguments and command identifiers.
+url: '[url]'
+# hints.revision • Preserve the arguments and command identifiers.
+revision: '[revision]'
+# hints.target • Preserve the arguments and command identifiers.
+target: '[target]'
+# hints.username • Preserve the arguments and command identifiers.
+username: '[username]'
+# hints.player • Preserve the arguments and command identifiers.
+player: '[player]'
+# hints.filter • Preserve the arguments and command identifiers.
+filter: '[filter]'
+# hints.position • Preserve the arguments and command identifiers.
+position: '[position]'
+# hints.command • Preserve the arguments and command identifiers.
+command: '[command]'
+# hints.material • Preserve the arguments and command identifiers.
+material: '[material]'
+# hints.radius • Preserve the arguments and command identifiers.
+radius: '[radius]'
+# hints.language • Preserve the arguments and command identifiers.
+language: '[language]'
+# hints.rule • Preserve the arguments and command identifiers.
+rule: '[rule]'
+# hints.query • Preserve the arguments and command identifiers.
+query: '[query]'
+# hints.format • Preserve the arguments and command identifiers.
+format: '[format]'
+# hints.number • Preserve the arguments and command identifiers.
+number: '[number]'
+# hints.category • Preserve the arguments and command identifiers.
+category: '[category]'
+# hints.source • Preserve the arguments and command identifiers.
+source: '[source]'
+# hints.destination • Preserve the arguments and command identifiers.
+destination: '[destination]'

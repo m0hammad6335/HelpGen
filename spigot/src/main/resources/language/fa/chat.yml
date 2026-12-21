@@ -1,0 +1,34 @@
+# chat.prefix • Preserve the arguments and command identifiers.
+prefix: '&c&lH&f&lG &8┃ &r'
+# chat.ok • Preserve the arguments and command identifiers.
+ok: '&a&l✔ &fTaghirate &b{0} &azakhire shod.'
+# chat.error • Preserve the arguments and command identifiers.
+error: '&c&l✕ &f{0}'
+# chat.reloaded • Preserve the arguments and command identifiers.
+reloaded: '&a&l✔ &fTanzimat, dars ha va zaban &adobare load shodan.'
+# chat.language • Preserve the arguments and command identifiers.
+language: '&fZabane server &8› &b{0}'
+# chat.captions • Preserve the arguments and command identifiers.
+captions: '&fZabane zirnevis &8› &b{0}'
+# chat.speed • Preserve the arguments and command identifiers.
+speed: '&fSorate ejra &8› &b{0}×'
+# chat.invite • Preserve the arguments and command identifiers.
+invite: '&f{0} &7davated kard &8· &b/tutorial party accept'
+# chat.party • Preserve the arguments and command identifiers.
+party: '&fGoruh &8› &b{0}'
+# chat.auto • Preserve the arguments and command identifiers.
+auto: '&fShoroo khodkar &8› &b{0}'
+# chat.answer • Preserve the arguments and command identifiers.
+answer: '&c{0} &8› &f{1}'
+# chat.action • Preserve the arguments and command identifiers.
+action: '&c&l[ &f{0} &c&l]'
+# chat.input • Preserve the arguments and command identifiers.
+input: '&f{0} &8· &7Baraye enseraf benevis &c{1}'
+# chat.picked • Preserve the arguments and command identifiers.
+picked: '&f{0} &8· &7Marhaleye maghsad ro entekhab kon'
+# chat.web • Preserve the arguments and command identifiers.
+web: '&bhttp://127.0.0.1:{0}/ &8· &7Kelide khosusi &f{1}'
+# chat.disabled • Preserve the arguments and command identifiers.
+disabled: '&eBaraye web &fsettings.web.enabled &7ro roshan kon &c{0}'
+# chat.operator • Preserve the arguments and command identifiers.
+operator: '&cFaghat OP mitune zabane server ro avaz kone.'

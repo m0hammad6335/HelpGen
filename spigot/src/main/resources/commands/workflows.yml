@@ -1,0 +1,15 @@
+# /hg config get workflows  |  /hg menu > workflows
+# Run these HelpGen commands in order with /hg workflow check.
+check:
+# Entry 1 for check. Keep entries in the intended order.
+- validate
+# Entry 2 for check. Keep entries in the intended order.
+- list
+# Entry 3 for check. Keep entries in the intended order.
+- performance
+# Run these HelpGen commands in order with /hg workflow review.
+review:
+# Entry 1 for review. Keep entries in the intended order.
+- backup
+# Entry 2 for review. Keep entries in the intended order.
+- validate

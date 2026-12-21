@@ -1,0 +1,34 @@
+# logs.ready • Preserve the arguments and command identifiers.
+ready: 'Amade • tedade dars {0} • zakhire {1}'
+# logs.failed • Preserve the arguments and command identifiers.
+failed: 'HelpGen ejra nashod'
+# logs.analytics • Preserve the arguments and command identifiers.
+analytics: 'Amar zakhire nashod • {0}'
+# logs.listener • Preserve the arguments and command identifiers.
+listener: 'Khataye handler • {0}'
+# logs.skript • Preserve the arguments and command identifiers.
+skript: 'Skript vasl nashod • {0}'
+# logs.network • Preserve the arguments and command identifiers.
+network: 'Khataye shabake • {0}'
+# logs.citizens • Preserve the arguments and command identifiers.
+citizens: 'Paksazie Citizens nashod • {0}'
+# logs.scheduler • Preserve the arguments and command identifiers.
+scheduler: 'Khataye zamanbandi • {0}'
+# logs.recovery • Preserve the arguments and command identifiers.
+recovery: 'Bazyabie {0} nashod • {1}'
+# logs.restore • Preserve the arguments and command identifiers.
+restore: 'Bazyabie bazikon {0}'
+# logs.complete • Preserve the arguments and command identifiers.
+complete: 'Khataye payane dars'
+# logs.tutorial • Preserve the arguments and command identifiers.
+tutorial: 'Darse {0} khata dad'
+# logs.storage • Preserve the arguments and command identifiers.
+storage: 'Bastane zakhire'
+# logs.pending • Preserve the arguments and command identifiers.
+pending: 'Record dar entezar {0}'
+# logs.flush • Preserve the arguments and command identifiers.
+flush: 'Zakhire anjam nashod'
+# logs.papi • Preserve the arguments and command identifiers.
+papi: 'PlaceholderAPI nasazgare'
+# logs.web • Preserve the arguments and command identifiers.
+web: 'Virayeshgare web ejra nashod • {0}'

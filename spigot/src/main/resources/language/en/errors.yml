@@ -1,0 +1,348 @@
+# Error text for a pending session must be restored first.
+a-pending-session-must-be-restored-first: 'A pending session must be restored first'
+# Error text for already collected.
+already-collected: 'Already collected'
+# Error text for already exists.
+already-exists: 'Already exists'
+# Error text for available.
+available: 'Available: '
+# Error text for center.
+center: 'CENTER'
+# Error text for camera teleport was denied.
+camera-teleport-was-denied: 'Camera teleport was denied'
+# Error text for cancelled.
+cancelled: 'Cancelled'
+# Error text for cannot hide tutorial entities.
+cannot-hide-tutorial-entities: 'Cannot hide tutorial entities'
+# Error text for cannot load.
+cannot-load: 'Cannot load '
+# Error text for cannot mix stages and steps.
+cannot-mix-stages-and-steps: 'Cannot mix stages and steps'
+# Error text for choose a lesson or section.
+choose-a-lesson-or-section: 'Choose a lesson or section'
+# Error text for citizens.
+citizens: 'Citizens'
+# Error text for citizens spawn failed.
+citizens-spawn-failed: 'Citizens spawn failed'
+# Error text for clipboard empty.
+clipboard-empty: 'Clipboard empty'
+# Error text for currency command failed.
+currency-command-failed: 'Currency command failed'
+# Error text for duplicate.
+duplicate: 'Duplicate '
+# Error text for duplicate alias.
+duplicate-alias: 'Duplicate alias: '
+# Error text for duplicate extension.
+duplicate-extension: 'Duplicate extension '
+# Error text for duplicate lesson.
+duplicate-lesson: 'Duplicate lesson '
+# Error text for duplicate steps.
+duplicate-steps: 'Duplicate steps'
+# Error text for duplicate tutorial id.
+duplicate-tutorial-id: 'Duplicate tutorial ID'
+# Error text for empty or unknown workflow.
+empty-or-unknown-workflow: 'Empty or unknown workflow'
+# Error text for expected a list of task strings.
+expected-a-list-of-task-strings: 'Expected a list of task strings'
+# Error text for expected a mapping at.
+expected-a-mapping-at: 'Expected a mapping at '
+# Error text for expected a mapping for.
+expected-a-mapping-for: 'Expected a mapping for '
+# Error text for expected a name and a pool.
+expected-a-name-and-a-pool: 'Expected a name and a pool'
+# Error text for expected a skin name.
+expected-a-skin-name: 'Expected a skin name'
+# Error text for expected a stage name.
+expected-a-stage-name: 'Expected a stage name'
+# Error text for expected a stages mapping.
+expected-a-stages-mapping: 'Expected a stages mapping'
+# Error text for expected a steps mapping.
+expected-a-steps-mapping: 'Expected a steps mapping'
+# Error text for expected boolean accessibility.
+expected-boolean-accessibility: 'Expected boolean: accessibility.'
+# Error text for expected effect name 2s.
+expected-effect-name-2s: 'Expected effect NAME 2s'
+# Error text for expected index and duration e g 1.
+expected-index-and-duration-e-g-1: 'Expected index and duration, e.g. 1 0.5s'
+# Error text for expected layer x y z message.
+expected-layer-x-y-z-message: 'Expected layer x y z message'
+# Error text for expected lesson.
+expected-lesson: 'Expected lesson'
+# Error text for expected lesson folder help.
+expected-lesson-folder-help: 'Expected lesson-folder: help'
+# Error text for expected living npc.
+expected-living-npc: 'Expected living NPC'
+# Error text for expected schema 3.
+expected-schema-3: 'Expected schema 3'
+# Error text for expected setting and value.
+expected-setting-and-value: 'Expected setting and value'
+# Error text for expected spect view or npc.
+expected-spect-view-or-npc: 'Expected spect, view or npc'
+# Error text for expected stage.
+expected-stage: 'Expected stage'
+# Error text for expected start stop or save.
+expected-start-stop-or-save: 'Expected start, stop or save'
+# Error text for expected task index and rule or clear.
+expected-task-index-and-rule-or-clear: 'Expected task index and rule or clear'
+# Error text for fixed.
+fixed: 'FIXED'
+# Error text for form too large.
+form-too-large: 'Form too large'
+# Error text for free 9 inventory slots.
+free-9-inventory-slots: 'Free 9 inventory slots'
+# Error text for horizontal.
+horizontal: 'HORIZONTAL'
+# Error text for hidden.
+hidden: 'Hidden'
+# Error text for history is empty.
+history-is-empty: 'History is empty'
+# Error text for hold an item.
+hold-an-item: 'Hold an item'
+# Error text for incomplete translation.
+incomplete-translation: 'Incomplete translation'
+# Error text for install luckperms for permission rewards.
+install-luckperms-for-permission-rewards: 'Install LuckPerms for permission rewards'
+# Error text for invalid.
+invalid: 'Invalid '
+# Error text for invalid yaml in.
+invalid-yaml-in: 'Invalid YAML in '
+# Error text for invalid billboard.
+invalid-billboard: 'Invalid billboard'
+# Error text for invalid button.
+invalid-button: 'Invalid button '
+# Error text for invalid companion.
+invalid-companion: 'Invalid companion'
+# Error text for invalid configuration layout.
+invalid-configuration-layout: 'Invalid configuration layout'
+# Error text for invalid editor cancel word.
+invalid-editor-cancel-word: 'Invalid editor.cancel-word'
+# Error text for invalid handbook icon.
+invalid-handbook-icon: 'Invalid handbook icon'
+# Error text for invalid handbook slot.
+invalid-handbook-slot: 'Invalid handbook slot'
+# Error text for invalid item amount.
+invalid-item-amount: 'Invalid item amount'
+# Error text for invalid item.
+invalid-item: 'Invalid item: '
+# Error text for invalid join tutorial.
+invalid-join-tutorial: 'Invalid join tutorial'
+# Error text for invalid layer offset.
+invalid-layer-offset: 'Invalid layer offset'
+# Error text for invalid layout.
+invalid-layout: 'Invalid layout '
+# Error text for invalid menu icon.
+invalid-menu-icon: 'Invalid menu icon: '
+# Error text for invalid mode for.
+invalid-mode-for: 'Invalid mode for '
+# Error text for invalid party command.
+invalid-party-command: 'Invalid party command'
+# Error text for invalid period.
+invalid-period: 'Invalid period'
+# Error text for invalid pool chance.
+invalid-pool-chance: 'Invalid pool chance'
+# Error text for invalid prerequisite.
+invalid-prerequisite: 'Invalid prerequisite: '
+# Error text for invalid target.
+invalid-target: 'Invalid target'
+# Error text for invalid text animation.
+invalid-text-animation: 'Invalid text animation'
+# Error text for invalid tutorial.
+invalid-tutorial: 'Invalid tutorial '
+# Error text for invalid view anchor.
+invalid-view-anchor: 'Invalid view anchor'
+# Error text for inventory full.
+inventory-full: 'Inventory full'
+# Error text for leader co op lesson required.
+leader-co-op-lesson-required: 'Leader / co-op lesson required'
+# Error text for look at a block within.
+look-at-a-block-within: 'Look at a block within '
+# Error text for luckperms.
+luckperms: 'LuckPerms'
+# Error text for luckperms unavailable.
+luckperms-unavailable: 'LuckPerms unavailable'
+# Error text for maximum 54 answers.
+maximum-54-answers: 'Maximum 54 answers'
+# Error text for missing.
+missing: 'Missing '
+# Error text for missing answer for a branch.
+missing-answer-for-a-branch: 'Missing answer for a branch'
+# Error text for missing branch.
+missing-branch: 'Missing branch '
+# Error text for missing config.
+missing-config: 'Missing config '
+# Error text for missing lesson.
+missing-lesson: 'Missing lesson'
+# Error text for missing lines for.
+missing-lines-for: 'Missing lines for '
+# Error text for missing stage.
+missing-stage: 'Missing stage '
+# Error text for missing storage.
+missing-storage: 'Missing storage'
+# Error text for missing tutorials.
+missing-tutorials: 'Missing tutorials'
+# Error text for missing value.
+missing-value: 'Missing value'
+# Error text for missing value see hg help.
+missing-value-see-hg-help: 'Missing value. See /hg help'
+# Error text for npc spawn was denied.
+npc-spawn-was-denied: 'NPC spawn was denied'
+# Error text for npc unavailable.
+npc-unavailable: 'NPC unavailable'
+# Error text for npc was removed.
+npc-was-removed: 'NPC was removed'
+# Error text for next.
+next: 'Next: '
+# Error text for no active question.
+no-active-question: 'No active question'
+# Error text for no active tutorial.
+no-active-tutorial: 'No active tutorial'
+# Error text for no pending invite.
+no-pending-invite: 'No pending invite'
+# Error text for no skip pending.
+no-skip-pending: 'No skip pending'
+# Error text for no stages.
+no-stages: 'No stages'
+# Error text for no walkable route add intermediate waypoints.
+no-walkable-route-add-intermediate-waypoints: 'No walkable route. Add intermediate waypoints.'
+# Error text for player requires citizens.
+player-requires-citizens: 'PLAYER requires Citizens'
+# Error text for packet model unavailable.
+packet-model-unavailable: 'Packet model unavailable: '
+# Error text for pause disabled.
+pause-disabled: 'Pause disabled'
+# Error text for permission denied.
+permission-denied: 'Permission denied'
+# Error text for player unavailable.
+player-unavailable: 'Player unavailable'
+# Error text for points deposit rejected.
+points-deposit-rejected: 'Points deposit rejected'
+# Error text for pool entry 50 diamond 1.
+pool-entry-50-diamond-1: 'Pool entry: 50 DIAMOND 1'
+# Error text for read only schema.
+read-only-schema: 'Read-only schema'
+# Error text for record at least two samples.
+record-at-least-two-samples: 'Record at least two samples'
+# Error text for recovery teleport was rejected.
+recovery-teleport-was-rejected: 'Recovery teleport was rejected'
+# Error text for recursive workflow.
+recursive-workflow: 'Recursive workflow'
+# Error text for refusing to overwrite.
+refusing-to-overwrite: 'Refusing to overwrite '
+# Error text for requirements unmet.
+requirements-unmet: 'Requirements unmet'
+# Error text for reserved name.
+reserved-name: 'Reserved name: '
+# Error text for return teleport was denied.
+return-teleport-was-denied: 'Return teleport was denied'
+# Error text for select the active source and a different.
+select-the-active-source-and-a-different: 'Select the active source and a different target'
+# Error text for skipping disabled.
+skipping-disabled: 'Skipping disabled'
+# Error text for slots start at 1.
+slots-start-at-1: 'Slots start at 1'
+# Error text for spectator mode was denied.
+spectator-mode-was-denied: 'Spectator mode was denied'
+# Error text for stage already exists.
+stage-already-exists: 'Stage already exists'
+# Error text for stage cancelled.
+stage-cancelled: 'Stage cancelled'
+# Error text for stage requirements unmet.
+stage-requirements-unmet: 'Stage requirements unmet'
+# Error text for start a preview first.
+start-a-preview-first: 'Start a preview first'
+# Error text for start cancelled.
+start-cancelled: 'Start cancelled'
+# Error text for target exists.
+target-exists: 'Target exists'
+# Error text for this action needs a player.
+this-action-needs-a-player: 'This action needs a player'
+# Error text for this page is full.
+this-page-is-full: 'This page is full'
+# Error text for tutorial removed.
+tutorial-removed: 'Tutorial removed'
+# Error text for two controls use the same slot.
+two-controls-use-the-same-slot: 'Two controls use the same slot'
+# Error text for unexpected link.
+unexpected-link: 'Unexpected link '
+# Error text for unknown.
+unknown: 'Unknown '
+# Error text for unknown action.
+unknown-action: 'Unknown action'
+# Error text for unknown action see hg help.
+unknown-action-see-hg-help: 'Unknown action. See /hg help'
+# Error text for unknown bookmark.
+unknown-bookmark: 'Unknown bookmark'
+# Error text for unknown field.
+unknown-field: 'Unknown field '
+# Error text for unknown lesson.
+unknown-lesson: 'Unknown lesson'
+# Error text for unknown menu material.
+unknown-menu-material: 'Unknown menu material '
+# Error text for unknown pool.
+unknown-pool: 'Unknown pool '
+# Error text for unknown revision.
+unknown-revision: 'Unknown revision'
+# Error text for unknown reward command.
+unknown-reward-command: 'Unknown reward command: '
+# Error text for unknown reward pool.
+unknown-reward-pool: 'Unknown reward pool '
+# Error text for unknown setting.
+unknown-setting: 'Unknown setting: '
+# Error text for unknown stage.
+unknown-stage: 'Unknown stage'
+# Error text for unknown stage mode.
+unknown-stage-mode: 'Unknown stage mode'
+# Error text for unknown tool.
+unknown-tool: 'Unknown tool'
+# Error text for unknown tutorial.
+unknown-tutorial: 'Unknown tutorial'
+# Error text for use 1 40 lowercase letters digits or.
+use-1-40-lowercase-letters-digits-or: 'Use 1-40 lowercase letters, digits, _ or -'
+# Error text for use auto true or false.
+use-auto-true-or-false: 'Use auto, true or false'
+# Error text for use help mode id yml.
+use-help-mode-id-yml: 'Use help/<mode>/<id>.yml'
+# Error text for use options only with compact stages.
+use-options-only-with-compact-stages: 'Use options only with compact stages'
+# Error text for use true or false.
+use-true-or-false: 'Use true or false'
+# Error text for vertical.
+vertical: 'VERTICAL'
+# Error text for vault deposit failed.
+vault-deposit-failed: 'Vault deposit failed'
+# Error text for vault economy provider unavailable.
+vault-economy-provider-unavailable: 'Vault economy provider unavailable'
+# Error text for world unavailable.
+world-unavailable: 'World unavailable: '
+# Error text for worldguard adapter failed.
+worldguard-adapter-failed: 'WorldGuard adapter failed'
+# Error text for wrong mode for.
+wrong-mode-for: 'Wrong mode for '
+# Error text for wrong origin.
+wrong-origin: 'Wrong origin'
+# Error text for wrong stage index.
+wrong-stage-index: 'Wrong stage index'
+# Error text for operator.
+operator: 'Operator required'
+# Error text for invalid language.
+invalid-language: 'Invalid language name'
+# Error text for unknown language.
+unknown-language: 'Unknown language: '
+# Error text for position.
+position: 'Position must be 1..'
+# Error text for expected world.
+expected-world: 'Expected world x y z yaw pitch'
+# Error text for invalid number.
+invalid-number: 'Invalid number'
+# Error text for expected list.
+expected-list: 'Expected a list'
+# Error text for read only.
+read-only: 'Read-only setting'
+# Error text for wrong mode.
+wrong-mode: 'Wrong mode'
+# Error text for complete stage.
+complete-stage: 'Complete the stage requirements first'
+# Error text for menu cancelled.
+menu-cancelled: 'Menu open cancelled'
+# Error text for preview cancelled.
+preview-cancelled: 'Preview could not start'

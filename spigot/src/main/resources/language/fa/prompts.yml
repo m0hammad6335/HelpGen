@@ -1,0 +1,46 @@
+# prompts.add • Preserve the arguments and command identifiers.
+add: 'Kelid va meghdar ro vared kon'
+# prompts.remove • Preserve the arguments and command identifiers.
+remove: 'Kelide hazf ro benevis'
+# prompts.move • Preserve the arguments and command identifiers.
+move: 'Jaygahe ghabli va jadid ro benevis'
+# prompts.insert • Preserve the arguments and command identifiers.
+insert: 'Jaygah va meghdar ro benevis'
+# prompts.value • Preserve the arguments and command identifiers.
+value: 'Meghdar ro vared kon'
+# prompts.command • Preserve the arguments and command identifiers.
+command: 'Dastoor ro ba /hg ya /tutorial benevis'
+# prompts.language • Preserve the arguments and command identifiers.
+language: 'Zaban ro entekhab kon'
+# prompts.delete • Preserve the arguments and command identifiers.
+delete: 'Baraye hazf {0} ro benevis'
+# prompts.removeStage • Preserve the arguments and command identifiers.
+removeStage: 'Baraye bardashtan {0} ro benevis'
+# prompts.item-diamond-2-hand-or-clear • Preserve the arguments and command identifiers.
+item-diamond-2-hand-or-clear: 'Item mesle DIAMOND 2, hand ya clear'
+# prompts.amount • Preserve the arguments and command identifiers.
+amount: 'Meghdar'
+# prompts.search-settings-or-values • Preserve the arguments and command identifiers.
+search-settings-or-values: 'Jostoju dar tanzimat'
+# prompts.name-100-diamond-1-50-gold-ingot • Preserve the arguments and command identifiers.
+name-100-diamond-1-50-gold-ingot: 'esm 100 DIAMOND 1|50 GOLD_INGOT 2'
+# prompts.lesson-stage-caption-number-language-text • Preserve the arguments and command identifiers.
+lesson-stage-caption-number-language-text: 'dars marhale shomare zaban matn'
+# prompts.lesson-start-stop-save-stage • Preserve the arguments and command identifiers.
+lesson-start-stop-save-stage: 'dars start|stop|save [marhale]'
+# prompts.name-command-command • Preserve the arguments and command identifiers.
+name-command-command: 'esm dastoor|dastoor'
+# prompts.tutorial-name • Preserve the arguments and command identifiers.
+tutorial-name: 'Esme dars'
+# prompts.list-a-b-empty-or • Preserve the arguments and command identifiers.
+list-a-b-empty-or: ' • List a|b • khali [] ya '''''
+# prompts.stage-name • Preserve the arguments and command identifiers.
+stage-name: 'Esme marhale'
+# prompts.index-and-time-1-0-5s-0s • Preserve the arguments and command identifiers.
+index-and-time-1-0-5s-0s: 'Shomare va zaman • 1 0.5s • hazf 0s'
+# prompts.index-time-message-1-3s-hello-0s • Preserve the arguments and command identifiers.
+index-time-message-1-3s-hello-0s: 'Shomare zaman matn • 1 3s Salam • hazf 0s'
+# prompts.index-and-rule-1-open-chest-target • Preserve the arguments and command identifiers.
+index-and-rule-1-open-chest-target: 'Shomare va ghanoon • 1 open CHEST @target • 1 clear'
+# prompts.route • Preserve the arguments and command identifiers.
+route: '@here, undo, clear ya world x y z yaw pitch'

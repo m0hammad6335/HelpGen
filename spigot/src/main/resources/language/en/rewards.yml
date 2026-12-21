@@ -1,0 +1,32 @@
+# rewards.rewards • Preserve the arguments and command identifiers.
+rewards: '&3Rewards • '
+# rewards.previous • Preserve the arguments and command identifiers.
+previous: '&bPrevious'
+# rewards.next • Preserve the arguments and command identifiers.
+next: '&bNext'
+# rewards.slot • Preserve the arguments and command identifiers.
+slot: '&7Slot '
+# rewards.back • Preserve the arguments and command identifiers.
+back: '&eBack'
+# rewards.enabled • Preserve the arguments and command identifiers.
+enabled: '&aEnabled: '
+# rewards.money • Preserve the arguments and command identifiers.
+money: '&6Money: '
+# rewards.all-reward-settings • Preserve the arguments and command identifiers.
+all-reward-settings: '&eAll reward settings'
+# rewards.copy-from-your-inventory • Preserve the arguments and command identifiers.
+copy-from-your-inventory: '&7Click an inventory item to copy its metadata.'
+# rewards.right-click-a-reward-to-remove • Preserve the arguments and command identifiers.
+right-click-a-reward-to-remove: '&7Right-click a copied reward to remove it.'
+# rewards.reward-mailbox • Preserve the arguments and command identifiers.
+reward-mailbox: '&3Reward mailbox'
+# rewards.collect • Preserve the arguments and command identifiers.
+collect: '&aCollect '
+# rewards.next-label • Preserve the arguments and command identifiers.
+next-label: '&eNext'
+# rewards.pick-one-per-choice-group • Preserve the arguments and command identifiers.
+pick-one-per-choice-group: '&bPick one per choice group'
+# rewards.collect-item • Preserve the arguments and command identifiers.
+collect-item: '&c› &fCollect this item'
+# rewards.choose-item • Preserve the arguments and command identifiers.
+choose-item: '&c› &fChoose this item &8· &7One choice per group'
